@@ -93,3 +93,45 @@ def test_parse_empty_page(tmp_path: Path):
     assert len(document.pages) == 1
     assert document.pages[0].text == ""
     assert document.pages[0].metadata["blocks"] == []
+
+
+def create_pdf_with_text(path, lines):
+    doc = pymupdf.open()
+    page = doc.new_page()
+
+    page.insert_text(
+        (72, 72),
+        "\n".join(lines),
+        fontsize=12,
+    )
+
+    doc.save(path)
+    doc.close()
+
+
+def test_parser_repairs_split_word(tmp_path):
+    pdf_path = tmp_path / "split_word.pdf"
+    create_pdf_with_text(
+        pdf_path,
+        ["transduc-", "tion"],
+    )
+
+    document = PDFParser().parse(pdf_path)
+
+    assert "transduction" in document.pages[0].text
+    assert "transduc-\ntion" not in document.pages[0].text
+
+
+def test_parser_preserves_real_hyphenated_word(tmp_path):
+    pdf_path = tmp_path / "hyphenated_word.pdf"
+    create_pdf_with_text(
+        pdf_path,
+        [
+            "sequence-aligned",
+            "The sequence-aligned architecture is useful.",
+        ],
+    )
+
+    document = PDFParser().parse(pdf_path)
+
+    assert "sequence-aligned" in document.pages[0].text

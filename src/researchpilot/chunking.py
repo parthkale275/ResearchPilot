@@ -1,5 +1,6 @@
 
 import hashlib
+from collections.abc import Callable
 
 from researchpilot.models import Chunk, Document
 
@@ -8,6 +9,8 @@ def chunk_document(
     document: Document,
     chunk_size: int = 500,
     overlap: int = 50,
+    count_tokens: Callable[[str], int] | None = None,
+    max_tokens: int | None = None,
 ) -> list[Chunk]:
 
     if chunk_size <= 0:
@@ -18,6 +21,12 @@ def chunk_document(
 
     if overlap >= chunk_size:
         raise ValueError("overlap must be smaller than chunk_size")
+
+    if (count_tokens is None) != (max_tokens is None):
+        raise ValueError("Pass both count_tokens and max_tokens, or neither")
+
+    if max_tokens is not None and max_tokens <= 0:
+        raise ValueError("max_tokens must be positive")
 
     # Combine all pages while retaining the page number of each word.
     words = []
@@ -36,6 +45,15 @@ def chunk_document(
 
     while start < len(words):
         end = min(start + chunk_size, len(words))
+
+        if count_tokens is not None:
+            end = _fit_to_tokens(
+                words,
+                start,
+                end,
+                count_tokens,
+                max_tokens,
+            )
 
         chunk_text = " ".join(words[start:end])
 
@@ -71,6 +89,37 @@ def chunk_document(
         if end == len(words):
             break
 
-        start = end - overlap
+        start = max(end - overlap, start + 1)
 
     return chunks
+
+
+def _fit_to_tokens(
+    words: list[str],
+    start: int,
+    end: int,
+    count_tokens: Callable[[str], int],
+    max_tokens: int,
+) -> int:
+    """Find the largest end position that fits within the token budget."""
+
+    first_word_tokens = count_tokens(words[start])
+
+    if first_word_tokens > max_tokens:
+        raise ValueError(
+            f"A single word exceeds the token limit of {max_tokens}"
+        )
+
+    low = start + 1
+    high = end
+
+    while low < high:
+        middle = (low + high + 1) // 2
+        text = " ".join(words[start:middle])
+
+        if count_tokens(text) <= max_tokens:
+            low = middle
+        else:
+            high = middle - 1
+
+    return low

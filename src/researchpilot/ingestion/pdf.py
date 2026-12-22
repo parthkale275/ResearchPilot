@@ -5,6 +5,10 @@ from pathlib import Path
 import pymupdf
 
 from researchpilot.ingestion.base import DocumentParser
+from researchpilot.ingestion.cleaning import (
+    build_vocabulary,
+    repair_hyphenation,
+)
 from researchpilot.models import Document, ParsedPage
 
 
@@ -26,7 +30,6 @@ class PDFParser(DocumentParser):
             pages = []
 
             with pymupdf.open(file_path) as pdf:
-
                 for page_index, page in enumerate(pdf):
                     page_dict = page.get_text("dict")
 
@@ -63,6 +66,12 @@ class PDFParser(DocumentParser):
                             },
                         )
                     )
+
+            # Repair words split across line breaks.
+            vocabulary = build_vocabulary([page.text for page in pages])
+
+            for page in pages:
+                page.text = repair_hyphenation(page.text, vocabulary)
 
         except Exception as exc:
             raise RuntimeError(

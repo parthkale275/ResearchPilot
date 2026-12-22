@@ -2,24 +2,22 @@
 import json
 from pathlib import Path
 
-from researchpilot.chunking import chunk_document
 from researchpilot.evaluation.metrics import (
     mrr_at_k,
     precision_at_k,
     recall_at_k,
 )
-from researchpilot.ingestion.pdf import PDFParser
+from researchpilot.pipeline import load_chunks
 from researchpilot.retrieval.sparse import BM25Retriever
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
-PDF_PATH = PROJECT_ROOT / "data/documents/Attention Is All You Need.pdf"
 EVALUATION_DIR = PROJECT_ROOT / "data/evaluation/custom"
 
+CHUNKS_PATH = EVALUATION_DIR / "chunks_token_cleaned.jsonl"
 QUERIES_PATH = EVALUATION_DIR / "queries.json"
-QRELS_PATH = EVALUATION_DIR / "qrels.json"
+QRELS_PATH = EVALUATION_DIR / "qrels_token_cleaned.json"
 
-OUTPUT_PATH = EVALUATION_DIR / "sparse_results.json"
+OUTPUT_PATH = EVALUATION_DIR / "sparse_token_cleaned_results.json"
 
 K_VALUES = [1, 3, 5, 10]
 
@@ -35,14 +33,9 @@ def load_evaluation_data():
 
 
 def build_retriever():
-    parser = PDFParser()
-    document = parser.parse(PDF_PATH)
+    chunks = load_chunks(CHUNKS_PATH)
 
-    chunks = chunk_document(document)
-
-    retriever = BM25Retriever(chunks)
-
-    return retriever
+    return BM25Retriever(chunks)
 
 
 def evaluate_queries(queries, qrels, retriever):

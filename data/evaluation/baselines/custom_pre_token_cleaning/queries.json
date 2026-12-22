@@ -1,0 +1,82 @@
+[
+  {
+    "query_id": "q1",
+    "question": "What is the main motivation behind the Transformer architecture?"
+  },
+  {
+    "query_id": "q2",
+    "question": "How does scaled dot-product attention calculate attention weights?"
+  },
+  {
+    "query_id": "q3",
+    "question": "Why does the Transformer use positional encoding?"
+  },
+  {
+    "query_id": "q4",
+    "question": "How does multi-head attention work?"
+  },
+  {
+    "query_id": "q5",
+    "question": "What are the advantages of self-attention over recurrent layers?"
+  },
+  {
+    "query_id": "q6",
+    "question": "What is the role of the feed-forward network in each encoder and decoder layer?"
+  },
+  {
+    "query_id": "q7",
+    "question": "How does the Transformer handle the masking of future positions in the decoder?"
+  },
+  {
+    "query_id": "q8",
+    "question": "What dataset and tasks were used to evaluate the Transformer?"
+  },
+  {
+    "query_id": "q9",
+    "question": "How does the Transformer achieve parallelization during training?"
+  },
+  {
+    "query_id": "q10",
+    "question": "What are the limitations of self-attention for long sequences?"
+  },
+  {
+    "query_id": "q11",
+    "question": "What formula does the Transformer use for positional encoding and why were sinusoidal functions chosen?"
+  },
+  {
+    "query_id": "q12",
+    "question": "How does the Transformer share weights between the embedding layers and the pre-softmax linear transformation?"
+  },
+  {
+    "query_id": "q13",
+    "question": "What optimizer and learning rate schedule were used to train the Transformer?"
+  },
+  {
+    "query_id": "q14",
+    "question": "What regularization methods were applied during Transformer training and with what hyperparameter values?"
+  },
+  {
+    "query_id": "q15",
+    "question": "What hardware, training steps, and training duration were used for the base and big Transformer models?"
+  },
+  {
+    "query_id": "q16",
+    "question": "How were checkpoints averaged and what beam search settings were used during machine translation inference?"
+  },
+  {
+    "query_id": "q17",
+    "question": "How do varying the number of attention heads and the key dimension dk affect model performance?"
+  },
+  {
+    "query_id": "q18",
+    "question": "How did the Transformer perform on English constituency parsing compared to previous models?"
+  },
+  {
+    "query_id": "q19",
+    "question": "What future research directions do the authors propose in the conclusion?"
+  },
+  {
+    "query_id": "q20",
+    "question": "What syntactic and semantic behaviors do individual attention heads exhibit in the attention visualizations?"
+  }
+]

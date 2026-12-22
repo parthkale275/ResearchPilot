@@ -3,14 +3,13 @@ import json
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
 EVALUATION_DIR = PROJECT_ROOT / "data/evaluation/custom"
 
-DENSE_PATH = EVALUATION_DIR / "dense_results.json"
-SPARSE_PATH = EVALUATION_DIR / "sparse_results.json"
-QRELS_PATH = EVALUATION_DIR / "qrels.json"
+DENSE_PATH = EVALUATION_DIR / "dense_token_cleaned_results.json"
+SPARSE_PATH = EVALUATION_DIR / "sparse_token_cleaned_results.json"
+QRELS_PATH = EVALUATION_DIR / "qrels_token_cleaned.json"
 
-OUTPUT_PATH = EVALUATION_DIR / "retriever_comparison.json"
+OUTPUT_PATH = EVALUATION_DIR / "retriever_comparison_token_cleaned.json"
 
 K = 5
 

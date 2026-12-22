@@ -44,3 +44,16 @@ class SentenceTransformerEmbedder:
             raise ValueError("Query must be a non-empty string")
 
         return self.embed_texts([query])[0]
+
+    @property
+    def max_tokens(self) -> int:
+        return int(self.model.max_seq_length)
+
+    def count_tokens(self, text: str) -> int:
+        """Count tokens including special tokens added by the tokenizer."""
+        encoded = self.model.tokenizer(
+            text,
+            truncation=False,
+            verbose=False,
+        )
+        return len(encoded["input_ids"])

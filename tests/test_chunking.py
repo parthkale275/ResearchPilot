@@ -132,3 +132,50 @@ def test_overlap_must_be_smaller_than_chunk_size():
 
     with pytest.raises(ValueError, match="overlap must be smaller"):
         chunk_document(document, chunk_size=3, overlap=3)
+
+
+def test_token_limit_splits_chunks():
+    document = make_document([
+        "one two three four five six seven eight"
+    ])
+
+    def count_tokens(text: str) -> int:
+        return len(text.split())
+
+    chunks = chunk_document(
+        document,
+        chunk_size=8,
+        overlap=1,
+        count_tokens=count_tokens,
+        max_tokens=3,
+    )
+
+    assert [chunk.text for chunk in chunks] == [
+        "one two three",
+        "three four five",
+        "five six seven",
+        "seven eight",
+    ]
+
+    assert all(count_tokens(chunk.text) <= 3 for chunk in chunks)
+
+
+def test_token_counter_and_max_tokens_must_be_passed_together():
+    document = make_document(["one two three"])
+
+    with pytest.raises(ValueError, match="Pass both"):
+        chunk_document(
+            document,
+            count_tokens=lambda text: len(text.split()),
+        )
+
+
+def test_max_tokens_must_be_positive():
+    document = make_document(["one two three"])
+
+    with pytest.raises(ValueError, match="max_tokens must be positive"):
+        chunk_document(
+            document,
+            count_tokens=lambda text: len(text.split()),
+            max_tokens=0,
+        )

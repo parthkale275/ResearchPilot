@@ -1,0 +1,640 @@
+{
+    "retrieval_method": "dense",
+    "total_queries": 20,
+    "per_query_results": [
+        {
+            "query_id": "q1",
+            "question": "What is the main motivation behind the Transformer architecture?",
+            "relevant_chunks": 4,
+            "retrieved_chunks": [
+                "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+                "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb",
+                "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6",
+                "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+                "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.0,
+                "precision@3": 0.0,
+                "mrr@3": 0.0,
+                "recall@5": 0.0,
+                "precision@5": 0.0,
+                "mrr@5": 0.0,
+                "recall@10": 0.25,
+                "precision@10": 0.1,
+                "mrr@10": 0.14285714285714285
+            }
+        },
+        {
+            "query_id": "q2",
+            "question": "How does scaled dot-product attention calculate attention weights?",
+            "relevant_chunks": 3,
+            "retrieved_chunks": [
+                "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+                "1e2a24df78ab9ae8350c7d123b0c115df6aace25cea2982212b3813917fd2db0",
+                "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+                "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+                "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+                "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087",
+                "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+                "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9"
+            ],
+            "metrics": {
+                "recall@1": 0.3333333333333333,
+                "precision@1": 1.0,
+                "mrr@1": 1.0,
+                "recall@3": 1.0,
+                "precision@3": 1.0,
+                "mrr@3": 1.0,
+                "recall@5": 1.0,
+                "precision@5": 0.6,
+                "mrr@5": 1.0,
+                "recall@10": 1.0,
+                "precision@10": 0.3,
+                "mrr@10": 1.0
+            }
+        },
+        {
+            "query_id": "q3",
+            "question": "Why does the Transformer use positional encoding?",
+            "relevant_chunks": 1,
+            "retrieved_chunks": [
+                "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+                "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+                "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+                "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.0,
+                "precision@3": 0.0,
+                "mrr@3": 0.0,
+                "recall@5": 1.0,
+                "precision@5": 0.2,
+                "mrr@5": 0.2,
+                "recall@10": 1.0,
+                "precision@10": 0.1,
+                "mrr@10": 0.2
+            }
+        },
+        {
+            "query_id": "q4",
+            "question": "How does multi-head attention work?",
+            "relevant_chunks": 2,
+            "retrieved_chunks": [
+                "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "84d4950ed57b93560c8055b0853cf7cf63a61e30aec98b8759d6a1349523bd32",
+                "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+                "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+                "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
+                "1e2a24df78ab9ae8350c7d123b0c115df6aace25cea2982212b3813917fd2db0",
+                "2a9cf0d084196bb2b634a20a06513e8995bff0b3d01c1165d509d872766cffb6",
+                "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+                "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7"
+            ],
+            "metrics": {
+                "recall@1": 0.5,
+                "precision@1": 1.0,
+                "mrr@1": 1.0,
+                "recall@3": 0.5,
+                "precision@3": 0.3333333333333333,
+                "mrr@3": 1.0,
+                "recall@5": 1.0,
+                "precision@5": 0.4,
+                "mrr@5": 1.0,
+                "recall@10": 1.0,
+                "precision@10": 0.2,
+                "mrr@10": 1.0
+            }
+        },
+        {
+            "query_id": "q5",
+            "question": "What are the advantages of self-attention over recurrent layers?",
+            "relevant_chunks": 4,
+            "retrieved_chunks": [
+                "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+                "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c",
+                "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
+                "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+                "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+                "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+                "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b"
+            ],
+            "metrics": {
+                "recall@1": 0.25,
+                "precision@1": 1.0,
+                "mrr@1": 1.0,
+                "recall@3": 0.5,
+                "precision@3": 0.6666666666666666,
+                "mrr@3": 1.0,
+                "recall@5": 0.75,
+                "precision@5": 0.6,
+                "mrr@5": 1.0,
+                "recall@10": 1.0,
+                "precision@10": 0.4,
+                "mrr@10": 1.0
+            }
+        },
+        {
+            "query_id": "q6",
+            "question": "What is the role of the feed-forward network in each encoder and decoder layer?",
+            "relevant_chunks": 3,
+            "retrieved_chunks": [
+                "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+                "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+                "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+                "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c",
+                "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+                "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+                "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9"
+            ],
+            "metrics": {
+                "recall@1": 0.3333333333333333,
+                "precision@1": 1.0,
+                "mrr@1": 1.0,
+                "recall@3": 0.6666666666666666,
+                "precision@3": 0.6666666666666666,
+                "mrr@3": 1.0,
+                "recall@5": 0.6666666666666666,
+                "precision@5": 0.4,
+                "mrr@5": 1.0,
+                "recall@10": 1.0,
+                "precision@10": 0.3,
+                "mrr@10": 1.0
+            }
+        },
+        {
+            "query_id": "q7",
+            "question": "How does the Transformer handle the masking of future positions in the decoder?",
+            "relevant_chunks": 2,
+            "retrieved_chunks": [
+                "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+                "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+                "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+                "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+                "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+                "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+                "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb",
+                "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.0,
+                "precision@3": 0.0,
+                "mrr@3": 0.0,
+                "recall@5": 1.0,
+                "precision@5": 0.4,
+                "mrr@5": 0.25,
+                "recall@10": 1.0,
+                "precision@10": 0.2,
+                "mrr@10": 0.25
+            }
+        },
+        {
+            "query_id": "q8",
+            "question": "What dataset and tasks were used to evaluate the Transformer?",
+            "relevant_chunks": 4,
+            "retrieved_chunks": [
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "1f2937906d8303ef55d1ab23ebb338cd69d5cbc2b8c3ab91f32a57d8c12003a5",
+                "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6",
+                "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+                "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+                "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+                "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.0,
+                "precision@3": 0.0,
+                "mrr@3": 0.0,
+                "recall@5": 0.25,
+                "precision@5": 0.2,
+                "mrr@5": 0.2,
+                "recall@10": 0.25,
+                "precision@10": 0.1,
+                "mrr@10": 0.2
+            }
+        },
+        {
+            "query_id": "q9",
+            "question": "How does the Transformer achieve parallelization during training?",
+            "relevant_chunks": 4,
+            "retrieved_chunks": [
+                "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+                "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb",
+                "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+                "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f"
+            ],
+            "metrics": {
+                "recall@1": 0.25,
+                "precision@1": 1.0,
+                "mrr@1": 1.0,
+                "recall@3": 0.25,
+                "precision@3": 0.3333333333333333,
+                "mrr@3": 1.0,
+                "recall@5": 0.25,
+                "precision@5": 0.2,
+                "mrr@5": 1.0,
+                "recall@10": 0.5,
+                "precision@10": 0.2,
+                "mrr@10": 1.0
+            }
+        },
+        {
+            "query_id": "q10",
+            "question": "What are the limitations of self-attention for long sequences?",
+            "relevant_chunks": 2,
+            "retrieved_chunks": [
+                "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c",
+                "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+                "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+                "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087",
+                "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+                "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+                "893e0f92336bad494122bd0a52ebeba3a2982803f0ff89d8b4315fe6a681888b"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.0,
+                "precision@3": 0.0,
+                "mrr@3": 0.0,
+                "recall@5": 0.5,
+                "precision@5": 0.2,
+                "mrr@5": 0.2,
+                "recall@10": 1.0,
+                "precision@10": 0.2,
+                "mrr@10": 0.2
+            }
+        },
+        {
+            "query_id": "q11",
+            "question": "What formula does the Transformer use for positional encoding and why were sinusoidal functions chosen?",
+            "relevant_chunks": 3,
+            "retrieved_chunks": [
+                "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+                "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+                "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6",
+                "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+                "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7"
+            ],
+            "metrics": {
+                "recall@1": 0.3333333333333333,
+                "precision@1": 1.0,
+                "mrr@1": 1.0,
+                "recall@3": 0.6666666666666666,
+                "precision@3": 0.6666666666666666,
+                "mrr@3": 1.0,
+                "recall@5": 0.6666666666666666,
+                "precision@5": 0.4,
+                "mrr@5": 1.0,
+                "recall@10": 1.0,
+                "precision@10": 0.3,
+                "mrr@10": 1.0
+            }
+        },
+        {
+            "query_id": "q12",
+            "question": "How does the Transformer share weights between the embedding layers and the pre-softmax linear transformation?",
+            "relevant_chunks": 2,
+            "retrieved_chunks": [
+                "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+                "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+                "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+                "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+                "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+                "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+                "1e2a24df78ab9ae8350c7d123b0c115df6aace25cea2982212b3813917fd2db0",
+                "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.5,
+                "precision@3": 0.3333333333333333,
+                "mrr@3": 0.5,
+                "recall@5": 1.0,
+                "precision@5": 0.4,
+                "mrr@5": 0.5,
+                "recall@10": 1.0,
+                "precision@10": 0.2,
+                "mrr@10": 0.5
+            }
+        },
+        {
+            "query_id": "q13",
+            "question": "What optimizer and learning rate schedule were used to train the Transformer?",
+            "relevant_chunks": 2,
+            "retrieved_chunks": [
+                "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+                "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "1f2937906d8303ef55d1ab23ebb338cd69d5cbc2b8c3ab91f32a57d8c12003a5",
+                "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+                "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+                "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c"
+            ],
+            "metrics": {
+                "recall@1": 0.5,
+                "precision@1": 1.0,
+                "mrr@1": 1.0,
+                "recall@3": 1.0,
+                "precision@3": 0.6666666666666666,
+                "mrr@3": 1.0,
+                "recall@5": 1.0,
+                "precision@5": 0.4,
+                "mrr@5": 1.0,
+                "recall@10": 1.0,
+                "precision@10": 0.2,
+                "mrr@10": 1.0
+            }
+        },
+        {
+            "query_id": "q14",
+            "question": "What regularization methods were applied during Transformer training and with what hyperparameter values?",
+            "relevant_chunks": 3,
+            "retrieved_chunks": [
+                "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+                "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "1f2937906d8303ef55d1ab23ebb338cd69d5cbc2b8c3ab91f32a57d8c12003a5",
+                "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+                "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+                "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+                "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.0,
+                "precision@3": 0.0,
+                "mrr@3": 0.0,
+                "recall@5": 0.0,
+                "precision@5": 0.0,
+                "mrr@5": 0.0,
+                "recall@10": 1.0,
+                "precision@10": 0.3,
+                "mrr@10": 0.16666666666666666
+            }
+        },
+        {
+            "query_id": "q15",
+            "question": "What hardware, training steps, and training duration were used for the base and big Transformer models?",
+            "relevant_chunks": 2,
+            "retrieved_chunks": [
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+                "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+                "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+                "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6",
+                "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.5,
+                "precision@3": 0.3333333333333333,
+                "mrr@3": 0.3333333333333333,
+                "recall@5": 0.5,
+                "precision@5": 0.2,
+                "mrr@5": 0.3333333333333333,
+                "recall@10": 0.5,
+                "precision@10": 0.1,
+                "mrr@10": 0.3333333333333333
+            }
+        },
+        {
+            "query_id": "q16",
+            "question": "How were checkpoints averaged and what beam search settings were used during machine translation inference?",
+            "relevant_chunks": 1,
+            "retrieved_chunks": [
+                "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+                "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+                "e3f2058da425cb05deb84b1a6de06ca97bb38c131122271d2efac39697a253c1",
+                "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+                "c60092eecffbf92b0b996e281f351e96ab9f800a758ce6e336239787e8999802",
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8",
+                "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+                "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+                "b6009b05a1072f90b3bdaaba8d9ba9a68c7b61abd4f2772c1d521cc8258d5320"
+            ],
+            "metrics": {
+                "recall@1": 1.0,
+                "precision@1": 1.0,
+                "mrr@1": 1.0,
+                "recall@3": 1.0,
+                "precision@3": 0.3333333333333333,
+                "mrr@3": 1.0,
+                "recall@5": 1.0,
+                "precision@5": 0.2,
+                "mrr@5": 1.0,
+                "recall@10": 1.0,
+                "precision@10": 0.1,
+                "mrr@10": 1.0
+            }
+        },
+        {
+            "query_id": "q17",
+            "question": "How do varying the number of attention heads and the key dimension dk affect model performance?",
+            "relevant_chunks": 3,
+            "retrieved_chunks": [
+                "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+                "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+                "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+                "1e2a24df78ab9ae8350c7d123b0c115df6aace25cea2982212b3813917fd2db0",
+                "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
+                "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+                "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
+                "84d4950ed57b93560c8055b0853cf7cf63a61e30aec98b8759d6a1349523bd32"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.0,
+                "precision@3": 0.0,
+                "mrr@3": 0.0,
+                "recall@5": 0.0,
+                "precision@5": 0.0,
+                "mrr@5": 0.0,
+                "recall@10": 0.3333333333333333,
+                "precision@10": 0.1,
+                "mrr@10": 0.1111111111111111
+            }
+        },
+        {
+            "query_id": "q18",
+            "question": "How did the Transformer perform on English constituency parsing compared to previous models?",
+            "relevant_chunks": 3,
+            "retrieved_chunks": [
+                "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8",
+                "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+                "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
+                "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+                "c60092eecffbf92b0b996e281f351e96ab9f800a758ce6e336239787e8999802",
+                "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+                "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+                "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.3333333333333333,
+                "precision@3": 0.3333333333333333,
+                "mrr@3": 0.5,
+                "recall@5": 0.3333333333333333,
+                "precision@5": 0.2,
+                "mrr@5": 0.5,
+                "recall@10": 0.6666666666666666,
+                "precision@10": 0.2,
+                "mrr@10": 0.5
+            }
+        },
+        {
+            "query_id": "q19",
+            "question": "What future research directions do the authors propose in the conclusion?",
+            "relevant_chunks": 1,
+            "retrieved_chunks": [
+                "84d4950ed57b93560c8055b0853cf7cf63a61e30aec98b8759d6a1349523bd32",
+                "d3d0095b9e04056fc30b90cdd3afb8c439716e43b545dd34800898efa0657d6d",
+                "c60092eecffbf92b0b996e281f351e96ab9f800a758ce6e336239787e8999802",
+                "2a9cf0d084196bb2b634a20a06513e8995bff0b3d01c1165d509d872766cffb6",
+                "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+                "4965f793c08197c2cfaae085ccf749f27faf1914604f36fbe1bebe562c8cfe23",
+                "328fc1855809e04533ffb9adf805da8786d8262221ad109c333cfe30971dc6a9",
+                "4f15ca81245a339dd8f80e3fa3bb1102f6a73e428ffb0cd84b8e4500ffa408f3",
+                "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+                "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.0,
+                "precision@3": 0.0,
+                "mrr@3": 0.0,
+                "recall@5": 0.0,
+                "precision@5": 0.0,
+                "mrr@5": 0.0,
+                "recall@10": 1.0,
+                "precision@10": 0.1,
+                "mrr@10": 0.1111111111111111
+            }
+        },
+        {
+            "query_id": "q20",
+            "question": "What syntactic and semantic behaviors do individual attention heads exhibit in the attention visualizations?",
+            "relevant_chunks": 4,
+            "retrieved_chunks": [
+                "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+                "2a9cf0d084196bb2b634a20a06513e8995bff0b3d01c1165d509d872766cffb6",
+                "84d4950ed57b93560c8055b0853cf7cf63a61e30aec98b8759d6a1349523bd32",
+                "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
+                "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+                "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+                "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+                "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+                "328fc1855809e04533ffb9adf805da8786d8262221ad109c333cfe30971dc6a9",
+                "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9"
+            ],
+            "metrics": {
+                "recall@1": 0.0,
+                "precision@1": 0.0,
+                "mrr@1": 0.0,
+                "recall@3": 0.5,
+                "precision@3": 0.6666666666666666,
+                "mrr@3": 0.5,
+                "recall@5": 0.75,
+                "precision@5": 0.6,
+                "mrr@5": 0.5,
+                "recall@10": 0.75,
+                "precision@10": 0.3,
+                "mrr@10": 0.5
+            }
+        }
+    ],
+    "averages": {
+        "recall@1": 0.175,
+        "recall@3": 0.37083333333333335,
+        "recall@5": 0.5833333333333333,
+        "recall@10": 0.8125,
+        "precision@1": 0.4,
+        "precision@3": 0.31666666666666665,
+        "precision@5": 0.28,
+        "precision@10": 0.2,
+        "mrr@1": 0.4,
+        "mrr@3": 0.4916666666666667,
+        "mrr@5": 0.5341666666666667,
+        "mrr@10": 0.5607539682539683
+    }
+}

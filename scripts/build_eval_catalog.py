@@ -2,18 +2,23 @@
 import json
 from pathlib import Path
 
-from researchpilot.chunking import chunk_document
-from researchpilot.ingestion.pdf import PDFParser
+from researchpilot.embeddings import SentenceTransformerEmbedder
+from researchpilot.pipeline import build_chunks
 
-PDF_PATH = Path("data/documents/Attention Is All You Need.pdf")
-OUTPUT_PATH = Path("data/evaluation/custom/chunks.jsonl")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+PDF_PATH = PROJECT_ROOT / "data/documents/Attention Is All You Need.pdf"
+
+# Temporary output: do not overwrite the old catalogue yet.
+OUTPUT_PATH = (
+    PROJECT_ROOT
+    / "data/evaluation/custom/chunks_token_cleaned.jsonl"
+)
 
 
 def main():
-    parser = PDFParser()
-    document = parser.parse(PDF_PATH)
-
-    chunks = chunk_document(document)
+    embedder = SentenceTransformerEmbedder()
+    chunks = build_chunks(PDF_PATH, embedder)
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
 
@@ -28,8 +33,16 @@ def main():
 
             file.write(json.dumps(record, ensure_ascii=False) + "\n")
 
-    print(f"Document: {document.source.name}")
+    token_counts = [
+        embedder.count_tokens(chunk.text)
+        for chunk in chunks
+    ]
+
+    print(f"PDF: {PDF_PATH.name}")
     print(f"Total chunks: {len(chunks)}")
+    print(f"Maximum tokens: {max(token_counts)}")
+    print(f"Minimum tokens: {min(token_counts)}")
+    print(f"Average tokens: {sum(token_counts) / len(token_counts):.2f}")
     print(f"Saved catalogue: {OUTPUT_PATH}")
 
 

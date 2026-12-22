@@ -15,7 +15,6 @@ from researchpilot.evaluation.metrics import (
 from researchpilot.retrieval.sparse import BM25Retriever
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
 DEFAULT_DATASET_DIR = PROJECT_ROOT / "data/evaluation/qasper/train_100"
 
 K_VALUES = [1, 3, 5, 10]
@@ -25,19 +24,8 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Evaluate BM25 retrieval on QASPER with oracle paper filtering."
     )
-
-    parser.add_argument(
-        "--dataset-dir",
-        type=Path,
-        default=DEFAULT_DATASET_DIR,
-    )
-
-    parser.add_argument(
-        "--output",
-        type=Path,
-        default=None,
-    )
-
+    parser.add_argument("--dataset-dir", type=Path, default=DEFAULT_DATASET_DIR)
+    parser.add_argument("--output", type=Path, default=None)
     return parser.parse_args()
 
 
@@ -48,7 +36,6 @@ def get_chunk_id(result) -> str:
     if isinstance(result, dict):
         if "chunk_id" in result:
             return result["chunk_id"]
-
         if "chunk" in result:
             return get_chunk_id(result["chunk"])
 
@@ -62,9 +49,7 @@ def get_chunk_id(result) -> str:
     if hasattr(result, "chunk"):
         return get_chunk_id(result.chunk)
 
-    raise TypeError(
-        f"Cannot extract chunk ID from result: {type(result)}"
-    )
+    raise TypeError(f"Cannot extract chunk ID from result: {type(result)}")
 
 
 def calculate_metrics(
@@ -74,30 +59,14 @@ def calculate_metrics(
     metrics = {}
 
     for k in K_VALUES:
-        metrics[f"recall@{k}"] = recall_at_k(
-            retrieved_ids,
-            relevant_ids,
-            k,
-        )
-
-        metrics[f"precision@{k}"] = precision_at_k(
-            retrieved_ids,
-            relevant_ids,
-            k,
-        )
-
-        metrics[f"mrr@{k}"] = mrr_at_k(
-            retrieved_ids,
-            relevant_ids,
-            k,
-        )
+        metrics[f"recall@{k}"] = recall_at_k(retrieved_ids, relevant_ids, k)
+        metrics[f"precision@{k}"] = precision_at_k(retrieved_ids, relevant_ids, k)
+        metrics[f"mrr@{k}"] = mrr_at_k(retrieved_ids, relevant_ids, k)
 
     return metrics
 
 
-def calculate_averages(
-    per_query_results: list[dict],
-) -> dict[str, float]:
+def calculate_averages(per_query_results: list[dict]) -> dict[str, float]:
     if not per_query_results:
         raise ValueError("No query results available")
 
@@ -105,12 +74,7 @@ def calculate_averages(
 
     return {
         metric: float(
-            np.mean(
-                [
-                    result["metrics"][metric]
-                    for result in per_query_results
-                ]
-            )
+            np.mean([result["metrics"][metric] for result in per_query_results])
         )
         for metric in metric_names
     }
@@ -118,9 +82,7 @@ def calculate_averages(
 
 def main() -> None:
     args = parse_args()
-
     dataset_dir = args.dataset_dir.resolve()
-
     output_path = (
         args.output.resolve()
         if args.output
@@ -128,7 +90,6 @@ def main() -> None:
     )
 
     print("===== Loading QASPER dataset =====")
-
     dataset = load_qasper_dataset(dataset_dir)
 
     chunks = dataset.chunks
@@ -140,21 +101,15 @@ def main() -> None:
     print(f"Total queries: {len(queries)}")
     print(f"Total papers: {len(chunks_by_paper)}")
 
-    # Build one BM25 retriever per paper
     print("\n===== Building paper-level BM25 retrievers =====")
-
     retrievers_by_paper = {}
 
     for paper_id, paper_chunks in chunks_by_paper.items():
-        retrievers_by_paper[paper_id] = BM25Retriever(
-            paper_chunks
-        )
+        retrievers_by_paper[paper_id] = BM25Retriever(paper_chunks)
 
     print(f"Built {len(retrievers_by_paper)} paper-level retrievers")
 
-    # Evaluate
     print("\n===== Evaluating BM25 retrieval =====")
-
     per_query_results = []
     retrieval_times = []
 
@@ -164,37 +119,27 @@ def main() -> None:
         paper_id = query["paper_id"]
 
         if paper_id not in retrievers_by_paper:
-            raise ValueError(
-                f"No retriever found for paper {paper_id}"
-            )
+            raise ValueError(f"No retriever found for paper {paper_id}")
 
         if query_id not in qrels:
-            raise ValueError(
-                f"No qrels found for query {query_id}"
-            )
+            raise ValueError(f"No qrels found for query {query_id}")
 
         retriever = retrievers_by_paper[paper_id]
         relevant_ids = set(qrels[query_id])
 
         retrieval_start = time.perf_counter()
-
         results = retriever.search(
             question,
             top_k=max(K_VALUES),
         )
-
         retrieval_time = time.perf_counter() - retrieval_start
+
+        # BM25 has no query-embedding step, so retrieval time is
+        # also the complete per-query processing time.
         retrieval_times.append(retrieval_time)
 
-        retrieved_ids = [
-            get_chunk_id(result)
-            for result in results
-        ]
-
-        metrics = calculate_metrics(
-            retrieved_ids,
-            relevant_ids,
-        )
+        retrieved_ids = [get_chunk_id(result) for result in results]
+        metrics = calculate_metrics(retrieved_ids, relevant_ids)
 
         per_query_results.append(
             {
@@ -205,21 +150,16 @@ def main() -> None:
                 "retrieved_chunks": retrieved_ids,
                 "metrics": metrics,
                 "retrieval_time_ms": retrieval_time * 1000,
+                "total_query_time_ms": retrieval_time * 1000,
             }
         )
 
         if query_index % 25 == 0 or query_index == len(queries):
-            print(
-                f"Evaluated {query_index}/{len(queries)} queries"
-            )
+            print(f"Evaluated {query_index}/{len(queries)} queries")
 
     averages = calculate_averages(per_query_results)
+    average_retrieval_time_ms = float(np.mean(retrieval_times) * 1000)
 
-    average_retrieval_time_ms = float(
-        np.mean(retrieval_times) * 1000
-    )
-
-    # Save results
     output = {
         "retrieval_method": "bm25",
         "dataset": "qasper",
@@ -229,17 +169,16 @@ def main() -> None:
         "total_chunks": len(chunks),
         "total_queries": len(queries),
         "average_retrieval_time_ms": average_retrieval_time_ms,
+        "average_total_query_time_ms": average_retrieval_time_ms,
         "k_values": K_VALUES,
         "averages": averages,
         "per_query": per_query_results,
     }
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
-
     with output_path.open("w", encoding="utf-8") as file:
         json.dump(output, file, indent=2)
 
-    # Print summary
     print("\n===== BM25 Retrieval Results =====")
     print(f"Dataset: QASPER ({dataset_dir.name})")
     print("Paper filtering: Oracle")
@@ -248,18 +187,14 @@ def main() -> None:
     print(f"Queries: {len(queries)}")
 
     print("\n===== Macro-Averaged Metrics =====")
-
     for k in K_VALUES:
         print(f"Recall@{k}:    {averages[f'recall@{k}']:.4f}")
         print(f"Precision@{k}: {averages[f'precision@{k}']:.4f}")
         print(f"MRR@{k}:       {averages[f'mrr@{k}']:.4f}")
         print()
 
-    print(
-        f"Average retrieval latency: "
-        f"{average_retrieval_time_ms:.2f} ms"
-    )
-
+    print(f"Average retrieval latency: {average_retrieval_time_ms:.2f} ms")
+    print(f"Average end-to-end query latency: {average_retrieval_time_ms:.2f} ms")
     print(f"\nResults saved to: {output_path}")
 
 
