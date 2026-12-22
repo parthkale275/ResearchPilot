@@ -5,7 +5,6 @@ from pathlib import Path
 from researchpilot.chunking import chunk_document
 from researchpilot.ingestion.pdf import PDFParser
 
-
 PDF_PATH = Path("data/documents/Attention Is All You Need.pdf")
 OUTPUT_PATH = Path("data/evaluation/custom/chunks.jsonl")
 

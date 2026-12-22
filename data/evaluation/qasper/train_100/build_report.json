@@ -1,0 +1,69 @@
+{
+  "selected_papers": 100,
+  "total_questions": 296,
+  "included_questions": 233,
+  "excluded_questions": 63,
+  "corpus_paragraphs": 5629,
+  "answerable_annotations": 265,
+  "unanswerable_annotations": 37,
+  "annotations_with_evidence": 255,
+  "matched_evidence_items": 428,
+  "unmatched_evidence_items": 9,
+  "float_evidence_items": 36,
+  "excluded_reasons": {
+    "no_answerable_annotation": 37,
+    "no_matched_text_evidence": 26
+  },
+  "unmatched_examples": [
+    {
+      "query_id": "qasper:1605.04655:62613aca3d7c7d534c9f6d8cb91ff55626bb8695",
+      "question": "what datasets did they use?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 2,
+      "unmatched_evidence_items": 3,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1902.09087:76377e5bb7d0a374b0aefc54697ac9cd89d2eba8",
+      "question": "How do they obtain word lattices from words?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 1,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1902.09087:4b128f9e94d242a8e926bdcb240ece279d725729",
+      "question": "Which dataset(s) do they evaluate on?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 3,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1909.02776:aecd09a817c38cf7606e2888d0df7f14e5a74b95",
+      "question": "What features of the document are integrated into vectors of every sentence?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 15,
+      "unmatched_evidence_items": 3,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1911.13087:eb5ed1dd26fd9adb587d29225c7951a476c6ec28",
+      "question": "What are the results of the experiment?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 1,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    }
+  ]
+}

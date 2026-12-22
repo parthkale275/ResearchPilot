@@ -2,7 +2,6 @@
 import json
 from pathlib import Path
 
-
 QUERIES_PATH = Path("data/evaluation/custom/queries.json")
 QRELS_PATH = Path("data/evaluation/custom/qrels.json")
 CHUNKS_PATH = Path("data/evaluation/custom/chunks.jsonl")

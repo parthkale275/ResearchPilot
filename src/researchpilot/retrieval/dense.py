@@ -72,10 +72,13 @@ class DenseRetriever:
 
         scores = self.embeddings @ query_embedding
 
-        top_indices = np.argpartition(scores, -top_k)[-top_k:]
-        ranked_indices = top_indices[
-            np.argsort(scores[top_indices])[::-1]
-        ]
+        chunk_ids = np.asarray(
+            [chunk.chunk_id for chunk in self.chunks]
+        )
+
+        ranked_indices = np.lexsort(
+            (chunk_ids, -scores)
+        )[:top_k]
 
         return [
             (self.chunks[index], float(scores[index]))

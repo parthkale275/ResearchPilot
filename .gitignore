@@ -28,3 +28,7 @@ dist/
 # Dataset and documents
 data/documents/*
 !data/documents/.gitkeep
+data/raw/
+
+# Generated experiment outputs (optional)
+# data/evaluation/qasper/

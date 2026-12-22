@@ -140,8 +140,10 @@ class BM25Retriever:
 
         ranked_documents = sorted(
             scores,
-            key=lambda item: item[1],
-            reverse=True,
+            key=lambda item: (
+                -item[1],
+                self.chunks[item[0]].chunk_id,
+            ),
         )
 
         return [

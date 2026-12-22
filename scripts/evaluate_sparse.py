@@ -4,13 +4,12 @@ from pathlib import Path
 
 from researchpilot.chunking import chunk_document
 from researchpilot.evaluation.metrics import (
-    recall_at_k,
-    precision_at_k,
     mrr_at_k,
+    precision_at_k,
+    recall_at_k,
 )
 from researchpilot.ingestion.pdf import PDFParser
 from researchpilot.retrieval.sparse import BM25Retriever
-
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 

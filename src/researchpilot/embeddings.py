@@ -4,7 +4,6 @@ from sentence_transformers import SentenceTransformer
 
 from researchpilot.models import Chunk
 
-
 DEFAULT_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 
 

@@ -1,6 +1,7 @@
 
-import pytest
 from pathlib import Path
+
+import pytest
 
 from researchpilot.chunking import chunk_document
 from researchpilot.models import Document, ParsedPage
