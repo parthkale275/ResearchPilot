@@ -8,12 +8,12 @@
   "total_queries": 233,
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
   "embedding_dimension": 384,
-  "embedding_time_seconds": 159.36218731800182,
+  "embedding_time_seconds": 164.31102227600059,
   "rrf_k": 60,
-  "candidate_k": 20,
-  "average_query_embedding_time_ms": 11.094826772538477,
-  "average_retrieval_time_ms": 0.550568480656783,
-  "average_total_query_time_ms": 11.64539525319526,
+  "candidate_k": 100,
+  "average_query_embedding_time_ms": 16.09699264804964,
+  "average_retrieval_time_ms": 0.6978489357728037,
+  "average_total_query_time_ms": 16.794841583822443,
   "k_values": [
     1,
     3,
@@ -24,15 +24,15 @@
     "recall@1": 0.1813629860840161,
     "precision@1": 0.23605150214592274,
     "mrr@1": 0.23605150214592274,
-    "recall@3": 0.3628365197034725,
-    "precision@3": 0.17310443490701,
-    "mrr@3": 0.3397711015736766,
-    "recall@5": 0.48429574717128365,
-    "precision@5": 0.1407725321888412,
-    "mrr@5": 0.3698140200286123,
-    "recall@10": 0.6476719989595527,
-    "precision@10": 0.0982832618025751,
-    "mrr@10": 0.3892039648477416
+    "recall@3": 0.36712836519703473,
+    "precision@3": 0.17453505007153078,
+    "mrr@3": 0.34120171673819744,
+    "recall@5": 0.49173494602679146,
+    "precision@5": 0.14163090128755365,
+    "mrr@5": 0.37103004291845487,
+    "recall@10": 0.6727077643386656,
+    "precision@10": 0.09914163090128755,
+    "mrr@10": 0.39210096055589616
   },
   "per_query": [
     {
@@ -47,12 +47,12 @@
         "qasper:1605.04655:4:2",
         "qasper:1605.04655:2:2",
         "qasper:1605.04655:11:2",
+        "qasper:1605.04655:8:2",
         "qasper:1605.04655:7:2",
+        "qasper:1605.04655:8:1",
+        "qasper:1605.04655:12:4",
         "qasper:1605.04655:8:3",
-        "qasper:1605.04655:2:5",
-        "qasper:1605.04655:13:0",
-        "qasper:1605.04655:0:2",
-        "qasper:1605.04655:8:2"
+        "qasper:1605.04655:9:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -68,9 +68,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 23.06988100099261,
-      "retrieval_time_ms": 0.948295997659443,
-      "total_query_time_ms": 24.018176998652052
+      "query_embedding_time_ms": 28.687663001619512,
+      "retrieval_time_ms": 1.3488100012182258,
+      "total_query_time_ms": 30.036473002837738
     },
     {
       "query_id": "qasper:1605.04655:35b10e0dc2cb4a1a31d5692032dc3fbda933bf7d",
@@ -84,12 +84,12 @@
         "qasper:1605.04655:9:1",
         "qasper:1605.04655:0:2",
         "qasper:1605.04655:4:0",
-        "qasper:1605.04655:2:0",
-        "qasper:1605.04655:5:0",
         "qasper:1605.04655:10:2",
+        "qasper:1605.04655:2:0",
         "qasper:1605.04655:4:2",
         "qasper:1605.04655:10:4",
-        "qasper:1605.04655:11:0"
+        "qasper:1605.04655:5:0",
+        "qasper:1605.04655:12:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -98,16 +98,16 @@
         "recall@3": 0.0,
         "precision@3": 0.0,
         "mrr@3": 0.0,
-        "recall@5": 0.0,
-        "precision@5": 0.0,
-        "mrr@5": 0.0,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@5": 0.2,
         "recall@10": 1.0,
         "precision@10": 0.1,
-        "mrr@10": 0.14285714285714285
+        "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 21.02004700282123,
-      "retrieval_time_ms": 0.9387139980390202,
-      "total_query_time_ms": 21.95876100086025
+      "query_embedding_time_ms": 41.41761299979407,
+      "retrieval_time_ms": 2.312730000994634,
+      "total_query_time_ms": 43.73034300078871
     },
     {
       "query_id": "qasper:1605.04655:62613aca3d7c7d534c9f6d8cb91ff55626bb8695",
@@ -123,11 +123,11 @@
         "qasper:1605.04655:3:2",
         "qasper:1605.04655:10:2",
         "qasper:1605.04655:0:2",
-        "qasper:1605.04655:4:1",
-        "qasper:1605.04655:2:7",
         "qasper:1605.04655:7:4",
-        "qasper:1605.04655:2:2",
-        "qasper:1605.04655:6:0"
+        "qasper:1605.04655:5:2",
+        "qasper:1605.04655:12:3",
+        "qasper:1605.04655:11:3",
+        "qasper:1605.04655:0:5"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -143,9 +143,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 19.09444199918653,
-      "retrieval_time_ms": 0.887664999027038,
-      "total_query_time_ms": 19.982106998213567
+      "query_embedding_time_ms": 49.7771449990978,
+      "retrieval_time_ms": 1.7193990024679806,
+      "total_query_time_ms": 51.49654400156578
     },
     {
       "query_id": "qasper:1606.01404:f4e17b14318b9f67d60a8a2dad1f6b506a10ab36",
@@ -180,9 +180,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.14285714285714285
       },
-      "query_embedding_time_ms": 22.798660000262316,
-      "retrieval_time_ms": 1.2486609994084574,
-      "total_query_time_ms": 24.047320999670774
+      "query_embedding_time_ms": 43.06560099939816,
+      "retrieval_time_ms": 0.9546200017211959,
+      "total_query_time_ms": 44.02022100111935
     },
     {
       "query_id": "qasper:1606.02006:102a0439739428aac80ac11795e73ce751b93ea1",
@@ -197,11 +197,11 @@
         "qasper:1606.02006:11:0",
         "qasper:1606.02006:14:0",
         "qasper:1606.02006:8:0",
-        "qasper:1606.02006:10:8",
-        "qasper:1606.02006:1:7",
-        "qasper:1606.02006:11:4",
         "qasper:1606.02006:11:5",
-        "qasper:1606.02006:10:5"
+        "qasper:1606.02006:6:0",
+        "qasper:1606.02006:1:7",
+        "qasper:1606.02006:1:2",
+        "qasper:1606.02006:3:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -217,9 +217,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 25.271658996643964,
-      "retrieval_time_ms": 0.9560599974065553,
-      "total_query_time_ms": 26.22771899405052
+      "query_embedding_time_ms": 36.55494399936288,
+      "retrieval_time_ms": 0.434067002061056,
+      "total_query_time_ms": 36.98901100142393
     },
     {
       "query_id": "qasper:1606.02006:d9c26c1bfb3830c9f3dbcccf4c8ecbcd3cb54404",
@@ -237,8 +237,8 @@
         "qasper:1606.02006:10:6",
         "qasper:1606.02006:14:1",
         "qasper:1606.02006:10:8",
-        "qasper:1606.02006:11:0",
-        "qasper:1606.02006:11:5"
+        "qasper:1606.02006:4:5",
+        "qasper:1606.02006:11:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -254,9 +254,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 24.259494999569142,
-      "retrieval_time_ms": 1.0683850014174823,
-      "total_query_time_ms": 25.327880000986625
+      "query_embedding_time_ms": 12.949212003150024,
+      "retrieval_time_ms": 1.0273090010741726,
+      "total_query_time_ms": 13.976521004224196
     },
     {
       "query_id": "qasper:1607.05408:7d300176afa04947ac847135ac6ea2929908c0b0",
@@ -291,9 +291,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 24.654603999806568,
-      "retrieval_time_ms": 0.5735410013585351,
-      "total_query_time_ms": 25.228145001165103
+      "query_embedding_time_ms": 15.523355999903288,
+      "retrieval_time_ms": 0.2672499977052212,
+      "total_query_time_ms": 15.790605997608509
     },
     {
       "query_id": "qasper:1607.05408:df9d16a2c4983a0ff46081e3ff4d6e7ef3338264",
@@ -328,9 +328,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 14.972869998018723,
-      "retrieval_time_ms": 0.2638260011735838,
-      "total_query_time_ms": 15.236695999192307
+      "query_embedding_time_ms": 15.667284002120141,
+      "retrieval_time_ms": 0.2602889981062617,
+      "total_query_time_ms": 15.927573000226403
     },
     {
       "query_id": "qasper:1607.05408:8c35caf3772637e6297009ceab38f7f5be38ea9d",
@@ -365,9 +365,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.972331001743441,
-      "retrieval_time_ms": 0.38329000017256476,
-      "total_query_time_ms": 12.355621001916006
+      "query_embedding_time_ms": 13.570066999818664,
+      "retrieval_time_ms": 0.29221500153653324,
+      "total_query_time_ms": 13.862282001355197
     },
     {
       "query_id": "qasper:1607.06275:ba48c095c496d01c7717eaa271470c3406bf2d7c",
@@ -381,12 +381,12 @@
         "qasper:1607.06275:12:0",
         "qasper:1607.06275:8:3",
         "qasper:1607.06275:0:2",
+        "qasper:1607.06275:9:3",
         "qasper:1607.06275:13:0",
         "qasper:1607.06275:0:0",
         "qasper:1607.06275:17:0",
-        "qasper:1607.06275:10:6",
-        "qasper:1607.06275:5:1",
-        "qasper:1607.06275:9:3"
+        "qasper:1607.06275:0:5",
+        "qasper:1607.06275:1:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -402,9 +402,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.768385000119451,
-      "retrieval_time_ms": 0.497327000630321,
-      "total_query_time_ms": 11.265712000749772
+      "query_embedding_time_ms": 13.750060999882407,
+      "retrieval_time_ms": 0.4592180011968594,
+      "total_query_time_ms": 14.209279001079267
     },
     {
       "query_id": "qasper:1607.06275:42a61773aa494f7b12838f71a949034c12084de1",
@@ -422,10 +422,10 @@
         "qasper:1607.06275:8:4",
         "qasper:1607.06275:5:8",
         "qasper:1607.06275:8:3",
-        "qasper:1607.06275:10:5",
-        "qasper:1607.06275:19:0",
         "qasper:1607.06275:3:1",
-        "qasper:1607.06275:10:0"
+        "qasper:1607.06275:19:0",
+        "qasper:1607.06275:11:0",
+        "qasper:1607.06275:10:7"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -441,9 +441,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 10.950019001029432,
-      "retrieval_time_ms": 0.677379997796379,
-      "total_query_time_ms": 11.62739899882581
+      "query_embedding_time_ms": 11.954732002777746,
+      "retrieval_time_ms": 0.9342449993710034,
+      "total_query_time_ms": 12.88897700214875
     },
     {
       "query_id": "qasper:1607.06275:48c3e61b2ed7b3f97706e2a522172bf9b51ec467",
@@ -456,13 +456,13 @@
         "qasper:1607.06275:15:0",
         "qasper:1607.06275:5:2",
         "qasper:1607.06275:5:4",
-        "qasper:1607.06275:13:3",
-        "qasper:1607.06275:4:2",
-        "qasper:1607.06275:11:2",
-        "qasper:1607.06275:10:6",
         "qasper:1607.06275:2:0",
-        "qasper:1607.06275:8:3",
-        "qasper:1607.06275:11:3"
+        "qasper:1607.06275:13:3",
+        "qasper:1607.06275:14:0",
+        "qasper:1607.06275:4:2",
+        "qasper:1607.06275:11:3",
+        "qasper:1607.06275:8:1",
+        "qasper:1607.06275:8:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -474,13 +474,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.0,
-        "precision@10": 0.0,
-        "mrr@10": 0.0
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "mrr@10": 0.1111111111111111
       },
-      "query_embedding_time_ms": 11.506323000503471,
-      "retrieval_time_ms": 0.47907299813232385,
-      "total_query_time_ms": 11.985395998635795
+      "query_embedding_time_ms": 13.731690996792167,
+      "retrieval_time_ms": 1.1119669979962055,
+      "total_query_time_ms": 14.843657994788373
     },
     {
       "query_id": "qasper:1611.09441:eced6a6dffe43c28e6d06ab87eed98c135f285a3",
@@ -498,10 +498,10 @@
         "qasper:1611.09441:7:6",
         "qasper:1611.09441:11:0",
         "qasper:1611.09441:15:0",
-        "qasper:1611.09441:0:0",
-        "qasper:1611.09441:1:1",
+        "qasper:1611.09441:2:2",
+        "qasper:1611.09441:7:3",
         "qasper:1611.09441:8:0",
-        "qasper:1611.09441:11:1"
+        "qasper:1611.09441:7:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -517,9 +517,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.864163003338035,
-      "retrieval_time_ms": 0.6134789982752409,
-      "total_query_time_ms": 12.477642001613276
+      "query_embedding_time_ms": 14.216712999768788,
+      "retrieval_time_ms": 0.7639089999429416,
+      "total_query_time_ms": 14.98062199971173
     },
     {
       "query_id": "qasper:1611.09441:7fdeef2b1c8f6bd5d7c3a44e533d8aae2bbc155f",
@@ -534,11 +534,11 @@
         "qasper:1611.09441:1:3",
         "qasper:1611.09441:7:12",
         "qasper:1611.09441:1:0",
+        "qasper:1611.09441:13:0",
         "qasper:1611.09441:0:0",
+        "qasper:1611.09441:10:1",
         "qasper:1611.09441:2:0",
-        "qasper:1611.09441:4:1",
-        "qasper:1611.09441:5:1",
-        "qasper:1611.09441:10:1"
+        "qasper:1611.09441:14:0"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -554,9 +554,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 11.002211002050899,
-      "retrieval_time_ms": 0.4555470004561357,
-      "total_query_time_ms": 11.457758002507035
+      "query_embedding_time_ms": 14.832077999017201,
+      "retrieval_time_ms": 0.6656939985987265,
+      "total_query_time_ms": 15.497771997615928
     },
     {
       "query_id": "qasper:1611.09441:be074c880263f56e0d4a8f42d9a95d2d77ac2280",
@@ -575,7 +575,7 @@
         "qasper:1611.09441:15:0",
         "qasper:1611.09441:5:0",
         "qasper:1611.09441:7:3",
-        "qasper:1611.09441:8:1"
+        "qasper:1611.09441:8:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -591,9 +591,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.14285714285714285
       },
-      "query_embedding_time_ms": 9.862434002570808,
-      "retrieval_time_ms": 0.4435190021467861,
-      "total_query_time_ms": 10.305953004717594
+      "query_embedding_time_ms": 16.42709799853037,
+      "retrieval_time_ms": 0.6778620008844882,
+      "total_query_time_ms": 17.10495999941486
     },
     {
       "query_id": "qasper:1611.09441:2a57fdc7e985311989b6829c1ceb201096e5c809",
@@ -621,9 +621,9 @@
         "qasper:1611.09441:13:0",
         "qasper:1611.09441:7:2",
         "qasper:1611.09441:8:0",
+        "qasper:1611.09441:6:0",
         "qasper:1611.09441:7:4",
-        "qasper:1611.09441:8:2",
-        "qasper:1611.09441:2:2"
+        "qasper:1611.09441:10:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -639,9 +639,9 @@
         "precision@10": 0.5,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 9.541364001051988,
-      "retrieval_time_ms": 0.39941400245879777,
-      "total_query_time_ms": 9.940778003510786
+      "query_embedding_time_ms": 12.435669999831589,
+      "retrieval_time_ms": 0.573818997509079,
+      "total_query_time_ms": 13.009488997340668
     },
     {
       "query_id": "qasper:1612.05270:cebf3e07057339047326cb2f8863ee633a62f49f",
@@ -658,9 +658,9 @@
         "qasper:1612.05270:8:6",
         "qasper:1612.05270:9:1",
         "qasper:1612.05270:6:0",
+        "qasper:1612.05270:8:0",
         "qasper:1612.05270:8:2",
-        "qasper:1612.05270:8:8",
-        "qasper:1612.05270:4:0"
+        "qasper:1612.05270:8:8"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -674,11 +674,11 @@
         "mrr@5": 0.0,
         "recall@10": 1.0,
         "precision@10": 0.1,
-        "mrr@10": 0.1111111111111111
+        "mrr@10": 0.1
       },
-      "query_embedding_time_ms": 9.675129000243032,
-      "retrieval_time_ms": 0.42851499893004075,
-      "total_query_time_ms": 10.103643999173073
+      "query_embedding_time_ms": 15.355247000115924,
+      "retrieval_time_ms": 0.5798860001959838,
+      "total_query_time_ms": 15.935133000311907
     },
     {
       "query_id": "qasper:1612.05270:ef8099e2bc0ac4abc4f8216740e80f2fa22f41f6",
@@ -695,9 +695,9 @@
         "qasper:1612.05270:9:0",
         "qasper:1612.05270:8:3",
         "qasper:1612.05270:2:0",
+        "qasper:1612.05270:8:6",
         "qasper:1612.05270:8:8",
-        "qasper:1612.05270:8:7",
-        "qasper:1612.05270:6:0"
+        "qasper:1612.05270:8:7"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -713,9 +713,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 8.22530799996457,
-      "retrieval_time_ms": 0.326119003148051,
-      "total_query_time_ms": 8.551427003112622
+      "query_embedding_time_ms": 12.08019499972579,
+      "retrieval_time_ms": 0.4688400003942661,
+      "total_query_time_ms": 12.549035000120057
     },
     {
       "query_id": "qasper:1612.05270:1e68a1232ab09b6bff506e442acc8ad742972102",
@@ -750,9 +750,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.1111111111111111
       },
-      "query_embedding_time_ms": 10.684883000067202,
-      "retrieval_time_ms": 0.5071409977972507,
-      "total_query_time_ms": 11.192023997864453
+      "query_embedding_time_ms": 13.383155001065461,
+      "retrieval_time_ms": 0.6759930001862813,
+      "total_query_time_ms": 14.059148001251742
     },
     {
       "query_id": "qasper:1701.02877:94e0cf44345800ef46a8c7d52902f074a1139e1a",
@@ -769,9 +769,9 @@
         "qasper:1701.02877:8:0",
         "qasper:1701.02877:7:18",
         "qasper:1701.02877:4:15",
+        "qasper:1701.02877:4:1",
         "qasper:1701.02877:1:4",
-        "qasper:1701.02877:7:11",
-        "qasper:1701.02877:0:2"
+        "qasper:1701.02877:1:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -787,9 +787,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 11.545059001946356,
-      "retrieval_time_ms": 1.5534689991909545,
-      "total_query_time_ms": 13.09852800113731
+      "query_embedding_time_ms": 15.552292999927886,
+      "retrieval_time_ms": 1.548760999867227,
+      "total_query_time_ms": 17.101053999795113
     },
     {
       "query_id": "qasper:1701.03051:6b55b558ed581759425ede5d3a6fcdf44b8082ac",
@@ -803,12 +803,12 @@
         "qasper:1701.03051:1:1",
         "qasper:1701.03051:8:17",
         "qasper:1701.03051:7:1",
-        "qasper:1701.03051:9:4",
-        "qasper:1701.03051:5:0",
-        "qasper:1701.03051:0:0",
         "qasper:1701.03051:8:18",
+        "qasper:1701.03051:9:4",
+        "qasper:1701.03051:0:1",
         "qasper:1701.03051:8:0",
-        "qasper:1701.03051:8:7"
+        "qasper:1701.03051:7:0",
+        "qasper:1701.03051:10:15"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -820,13 +820,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.0,
-        "precision@10": 0.0,
-        "mrr@10": 0.0
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "mrr@10": 0.1111111111111111
       },
-      "query_embedding_time_ms": 10.16880899987882,
-      "retrieval_time_ms": 0.5766899994341657,
-      "total_query_time_ms": 10.745498999312986
+      "query_embedding_time_ms": 16.048041001340607,
+      "retrieval_time_ms": 0.6132359994808212,
+      "total_query_time_ms": 16.66127700082143
     },
     {
       "query_id": "qasper:1701.03051:3e3f5254b729beb657310a5561950085fa690e83",
@@ -847,7 +847,7 @@
         "qasper:1701.03051:5:0",
         "qasper:1701.03051:0:2",
         "qasper:1701.03051:6:3",
-        "qasper:1701.03051:1:1"
+        "qasper:1701.03051:6:7"
       ],
       "metrics": {
         "recall@1": 0.3333333333333333,
@@ -863,9 +863,9 @@
         "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.431708000192884,
-      "retrieval_time_ms": 0.5363450000004377,
-      "total_query_time_ms": 9.968053000193322
+      "query_embedding_time_ms": 15.911993999907281,
+      "retrieval_time_ms": 0.5122709990246221,
+      "total_query_time_ms": 16.424264998931903
     },
     {
       "query_id": "qasper:1702.02363:4670e1be9d6a260140d055c7685bce365781d82b",
@@ -881,10 +881,10 @@
         "qasper:1702.02363:0:2",
         "qasper:1702.02363:1:1",
         "qasper:1702.02363:1:6",
+        "qasper:1702.02363:9:2",
         "qasper:1702.02363:0:3",
-        "qasper:1702.02363:8:1",
-        "qasper:1702.02363:7:0",
-        "qasper:1702.02363:6:2"
+        "qasper:1702.02363:9:1",
+        "qasper:1702.02363:7:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -900,9 +900,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 9.992485000111628,
-      "retrieval_time_ms": 0.4912549993605353,
-      "total_query_time_ms": 10.483739999472164
+      "query_embedding_time_ms": 16.743841999414144,
+      "retrieval_time_ms": 0.7933380002214108,
+      "total_query_time_ms": 17.537179999635555
     },
     {
       "query_id": "qasper:1702.06777:0d755ff58a7e22eb4d02fca45d4a7a3920f4e725",
@@ -937,9 +937,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.18994600235601,
-      "retrieval_time_ms": 0.36782200186280534,
-      "total_query_time_ms": 10.557768004218815
+      "query_embedding_time_ms": 15.418963997944957,
+      "retrieval_time_ms": 0.6355289988277946,
+      "total_query_time_ms": 16.05449299677275
     },
     {
       "query_id": "qasper:1702.06777:ff2bcf2d8ffee586751ce91cf15176301267b779",
@@ -974,9 +974,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 9.969258000637637,
-      "retrieval_time_ms": 0.39095099782571197,
-      "total_query_time_ms": 10.36020899846335
+      "query_embedding_time_ms": 12.56254400141188,
+      "retrieval_time_ms": 0.47005300075397827,
+      "total_query_time_ms": 13.032597002165858
     },
     {
       "query_id": "qasper:1702.06777:55588ae77496e7753bff18763a21ca07d9f93240",
@@ -1011,9 +1011,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 11.461533002147917,
-      "retrieval_time_ms": 0.4803749980055727,
-      "total_query_time_ms": 11.94190800015349
+      "query_embedding_time_ms": 15.52701699984027,
+      "retrieval_time_ms": 0.6495029992947821,
+      "total_query_time_ms": 16.176519999135053
     },
     {
       "query_id": "qasper:1703.02507:09a993756d2781a89f7ec5d7992f812d60e24232",
@@ -1031,9 +1031,9 @@
         "qasper:1703.02507:11:10",
         "qasper:1703.02507:11:2",
         "qasper:1703.02507:11:1",
-        "qasper:1703.02507:11:8",
         "qasper:1703.02507:0:0",
-        "qasper:1703.02507:11:6"
+        "qasper:1703.02507:7:0",
+        "qasper:1703.02507:11:8"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -1049,9 +1049,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 13.547351998568047,
-      "retrieval_time_ms": 0.4567400028463453,
-      "total_query_time_ms": 14.004092001414392
+      "query_embedding_time_ms": 14.018621001014253,
+      "retrieval_time_ms": 1.220801001181826,
+      "total_query_time_ms": 15.23942200219608
     },
     {
       "query_id": "qasper:1703.02507:37eba8c3cfe23778498d95a7dfddf8dfb725f8e2",
@@ -1077,10 +1077,10 @@
         "qasper:1703.02507:11:10",
         "qasper:1703.02507:11:7",
         "qasper:1703.02507:11:2",
+        "qasper:1703.02507:11:3",
         "qasper:1703.02507:0:2",
         "qasper:1703.02507:5:0",
-        "qasper:1703.02507:1:0",
-        "qasper:1703.02507:0:0"
+        "qasper:1703.02507:1:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -1096,9 +1096,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 12.089822001144057,
-      "retrieval_time_ms": 0.6041389970050659,
-      "total_query_time_ms": 12.693960998149123
+      "query_embedding_time_ms": 14.429614999244222,
+      "retrieval_time_ms": 1.140959000622388,
+      "total_query_time_ms": 15.57057399986661
     },
     {
       "query_id": "qasper:1703.02507:cdf1bf4b202576c39e063921f6b63dc9e4d6b1ff",
@@ -1118,8 +1118,8 @@
         "qasper:1703.02507:11:13",
         "qasper:1703.02507:13:7",
         "qasper:1703.02507:3:1",
-        "qasper:1703.02507:1:2",
-        "qasper:1703.02507:10:1"
+        "qasper:1703.02507:13:0",
+        "qasper:1703.02507:1:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -1131,13 +1131,13 @@
         "recall@5": 0.3333333333333333,
         "precision@5": 0.2,
         "mrr@5": 0.5,
-        "recall@10": 0.6666666666666666,
-        "precision@10": 0.2,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.22271599888336,
-      "retrieval_time_ms": 0.5647100006171968,
-      "total_query_time_ms": 11.787425999500556
+      "query_embedding_time_ms": 12.678169001446804,
+      "retrieval_time_ms": 0.6012840021867305,
+      "total_query_time_ms": 13.279453003633535
     },
     {
       "query_id": "qasper:1703.02507:03f4e5ac5a9010191098d6d66ed9bbdfafcbd013",
@@ -1156,8 +1156,8 @@
         "qasper:1703.02507:11:13",
         "qasper:1703.02507:11:1",
         "qasper:1703.02507:7:0",
-        "qasper:1703.02507:7:1",
-        "qasper:1703.02507:2:0"
+        "qasper:1703.02507:2:0",
+        "qasper:1703.02507:3:0"
       ],
       "metrics": {
         "recall@1": 0.5,
@@ -1173,9 +1173,9 @@
         "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.307021999324206,
-      "retrieval_time_ms": 0.4921629988530185,
-      "total_query_time_ms": 10.799184998177225
+      "query_embedding_time_ms": 14.416280999284936,
+      "retrieval_time_ms": 0.5991450016153976,
+      "total_query_time_ms": 15.015426000900334
     },
     {
       "query_id": "qasper:1703.05916:7aaaf7bff9947c6d3b954ae25be87e6e1c49db6d",
@@ -1210,9 +1210,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 10.463108999829274,
-      "retrieval_time_ms": 0.35051899976679124,
-      "total_query_time_ms": 10.813627999596065
+      "query_embedding_time_ms": 13.4010900001158,
+      "retrieval_time_ms": 0.3997330022684764,
+      "total_query_time_ms": 13.800823002384277
     },
     {
       "query_id": "qasper:1703.05916:4a2248e1c71c0b0183ab0d225440cae2da396b8d",
@@ -1247,9 +1247,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.1
       },
-      "query_embedding_time_ms": 12.74161100081983,
-      "retrieval_time_ms": 0.2995629984070547,
-      "total_query_time_ms": 13.041173999226885
+      "query_embedding_time_ms": 12.859525999374455,
+      "retrieval_time_ms": 0.47074599933694117,
+      "total_query_time_ms": 13.330271998711396
     },
     {
       "query_id": "qasper:1703.09684:cf93a209c8001ffb4ef505d306b6ced5936c6b63",
@@ -1266,9 +1266,9 @@
         "qasper:1703.09684:18:0",
         "qasper:1703.09684:1:4",
         "qasper:1703.09684:1:1",
+        "qasper:1703.09684:10:0",
         "qasper:1703.09684:14:0",
-        "qasper:1703.09684:3:0",
-        "qasper:1703.09684:8:0"
+        "qasper:1703.09684:3:0"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -1284,9 +1284,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.192038000241155,
-      "retrieval_time_ms": 0.4677159995480906,
-      "total_query_time_ms": 10.659753999789245
+      "query_embedding_time_ms": 12.030032001348445,
+      "retrieval_time_ms": 0.6693770010315347,
+      "total_query_time_ms": 12.69940900237998
     },
     {
       "query_id": "qasper:1704.00177:4e4d377b140c149338446ba69737ea191c4328d9",
@@ -1321,9 +1321,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 8.486706999974558,
-      "retrieval_time_ms": 0.2547410003899131,
-      "total_query_time_ms": 8.741448000364471
+      "query_embedding_time_ms": 14.82449099785299,
+      "retrieval_time_ms": 0.4370799979369622,
+      "total_query_time_ms": 15.261570995789953
     },
     {
       "query_id": "qasper:1704.00177:828ce5faed7783297cf9ce202364f999b8d4a1f6",
@@ -1358,9 +1358,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.03023000137182,
-      "retrieval_time_ms": 0.2532439975766465,
-      "total_query_time_ms": 9.283473998948466
+      "query_embedding_time_ms": 17.531273002532544,
+      "retrieval_time_ms": 0.3407829972275067,
+      "total_query_time_ms": 17.87205599976005
     },
     {
       "query_id": "qasper:1704.08424:b686e10a725254695821e330a277c900792db69f",
@@ -1375,10 +1375,10 @@
         "qasper:1704.08424:13:0",
         "qasper:1704.08424:11:4",
         "qasper:1704.08424:14:3",
-        "qasper:1704.08424:1:4",
         "qasper:1704.08424:11:5",
-        "qasper:1704.08424:9:0",
-        "qasper:1704.08424:11:1",
+        "qasper:1704.08424:1:4",
+        "qasper:1704.08424:10:4",
+        "qasper:1704.08424:4:0",
         "qasper:1704.08424:3:3"
       ],
       "metrics": {
@@ -1395,9 +1395,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.622622997994768,
-      "retrieval_time_ms": 0.4978769975423347,
-      "total_query_time_ms": 10.120499995537102
+      "query_embedding_time_ms": 17.78141600152594,
+      "retrieval_time_ms": 0.9220729989465326,
+      "total_query_time_ms": 18.703489000472473
     },
     {
       "query_id": "qasper:1705.10586:2df2f6e4efd19023434c84f5b4f29a2f00bfc9fb",
@@ -1414,11 +1414,11 @@
         "qasper:1705.10586:2:6",
         "qasper:1705.10586:0:2",
         "qasper:1705.10586:9:4",
+        "qasper:1705.10586:9:3",
         "qasper:1705.10586:0:1",
         "qasper:1705.10586:0:0",
-        "qasper:1705.10586:5:3",
-        "qasper:1705.10586:9:2",
-        "qasper:1705.10586:1:3"
+        "qasper:1705.10586:6:0",
+        "qasper:1705.10586:5:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -1434,9 +1434,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.575014999427367,
-      "retrieval_time_ms": 0.4048179980600253,
-      "total_query_time_ms": 9.979832997487392
+      "query_embedding_time_ms": 16.186089000257198,
+      "retrieval_time_ms": 0.8640279993414879,
+      "total_query_time_ms": 17.050116999598686
     },
     {
       "query_id": "qasper:1707.03764:157b9f6f8fb5d370fa23df31de24ae7efb75d6f3",
@@ -1471,9 +1471,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.1
       },
-      "query_embedding_time_ms": 12.514637001004303,
-      "retrieval_time_ms": 0.5631870008073747,
-      "total_query_time_ms": 13.077824001811678
+      "query_embedding_time_ms": 20.934653002768755,
+      "retrieval_time_ms": 0.646264998067636,
+      "total_query_time_ms": 21.58091800083639
     },
     {
       "query_id": "qasper:1707.03764:9bcc1df7ad103c7a21d69761c452ad3cd2951bda",
@@ -1492,7 +1492,7 @@
         "qasper:1707.03764:4:8",
         "qasper:1707.03764:3:0",
         "qasper:1707.03764:1:2",
-        "qasper:1707.03764:7:1"
+        "qasper:1707.03764:7:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -1508,9 +1508,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 10.810507999849506,
-      "retrieval_time_ms": 0.365703999705147,
-      "total_query_time_ms": 11.176211999554653
+      "query_embedding_time_ms": 16.79812299698824,
+      "retrieval_time_ms": 0.49628499982645735,
+      "total_query_time_ms": 17.294407996814698
     },
     {
       "query_id": "qasper:1707.03764:8427988488b5ecdbe4b57b3813b3f981b07f53a5",
@@ -1545,9 +1545,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.76527799887117,
-      "retrieval_time_ms": 0.4076149998581968,
-      "total_query_time_ms": 11.172892998729367
+      "query_embedding_time_ms": 20.523347000562353,
+      "retrieval_time_ms": 0.5111629980092403,
+      "total_query_time_ms": 21.034509998571593
     },
     {
       "query_id": "qasper:1708.02267:4d844c9453203069363173243e409698782bac3f",
@@ -1583,9 +1583,9 @@
         "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 11.310533998766914,
-      "retrieval_time_ms": 0.4654639997170307,
-      "total_query_time_ms": 11.775997998483945
+      "query_embedding_time_ms": 22.035236997908214,
+      "retrieval_time_ms": 0.5666370016115252,
+      "total_query_time_ms": 22.60187399951974
     },
     {
       "query_id": "qasper:1708.02267:5633d93ef356aca02592bae3dfc1b3ec8fce27dc",
@@ -1620,9 +1620,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.125
       },
-      "query_embedding_time_ms": 10.786744001961779,
-      "retrieval_time_ms": 0.39199800085043535,
-      "total_query_time_ms": 11.178742002812214
+      "query_embedding_time_ms": 17.293280998273985,
+      "retrieval_time_ms": 0.5369270002120174,
+      "total_query_time_ms": 17.830207998486003
     },
     {
       "query_id": "qasper:1708.02267:134598831939a3ae20d177cec7033d133625a88e",
@@ -1658,9 +1658,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.125
       },
-      "query_embedding_time_ms": 9.633901998313377,
-      "retrieval_time_ms": 0.34346599932177924,
-      "total_query_time_ms": 9.977367997635156
+      "query_embedding_time_ms": 15.376753002783516,
+      "retrieval_time_ms": 0.41835199954221025,
+      "total_query_time_ms": 15.795105002325727
     },
     {
       "query_id": "qasper:1708.05873:a2103e7fe613549a9db5e65008f33cf2ee0403bd",
@@ -1696,9 +1696,9 @@
         "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 11.978009999438655,
-      "retrieval_time_ms": 0.6743310004821979,
-      "total_query_time_ms": 12.652340999920852
+      "query_embedding_time_ms": 20.31172500210232,
+      "retrieval_time_ms": 0.6383089967130218,
+      "total_query_time_ms": 20.950033998815343
     },
     {
       "query_id": "qasper:1708.05873:13b36644357870008d70e5601f394ec3c6c07048",
@@ -1714,10 +1714,10 @@
         "qasper:1708.05873:3:24",
         "qasper:1708.05873:2:0",
         "qasper:1708.05873:1:0",
-        "qasper:1708.05873:2:1",
-        "qasper:1708.05873:3:22",
-        "qasper:1708.05873:4:3",
-        "qasper:1708.05873:0:3"
+        "qasper:1708.05873:4:5",
+        "qasper:1708.05873:4:6",
+        "qasper:1708.05873:0:2",
+        "qasper:1708.05873:3:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -1733,9 +1733,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 10.699543003283907,
-      "retrieval_time_ms": 0.48047499876702204,
-      "total_query_time_ms": 11.180018002050929
+      "query_embedding_time_ms": 14.883669999107951,
+      "retrieval_time_ms": 0.5523310028365813,
+      "total_query_time_ms": 15.436001001944533
     },
     {
       "query_id": "qasper:1708.05873:e4a19b91b57c006a9086ae07f2d6d6471a8cf0ce",
@@ -1771,9 +1771,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 13.395758000115165,
-      "retrieval_time_ms": 0.5168930001673289,
-      "total_query_time_ms": 13.912651000282494
+      "query_embedding_time_ms": 19.09016300123767,
+      "retrieval_time_ms": 1.0467880019859876,
+      "total_query_time_ms": 20.136951003223658
     },
     {
       "query_id": "qasper:1708.08615:95d8368b1055d97250df38d1e8c4a2b283d2b57e",
@@ -1808,9 +1808,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.815296998771373,
-      "retrieval_time_ms": 0.3083519986830652,
-      "total_query_time_ms": 11.123648997454438
+      "query_embedding_time_ms": 16.547702998650493,
+      "retrieval_time_ms": 0.32323699997505173,
+      "total_query_time_ms": 16.870939998625545
     },
     {
       "query_id": "qasper:1709.05413:915cf3d481164217290d7b1eb9d48ed3e249196d",
@@ -1828,9 +1828,9 @@
         "qasper:1709.05413:0:6",
         "qasper:1709.05413:5:0",
         "qasper:1709.05413:13:1",
-        "qasper:1709.05413:10:3",
-        "qasper:1709.05413:9:0",
-        "qasper:1709.05413:2:0"
+        "qasper:1709.05413:9:1",
+        "qasper:1709.05413:3:4",
+        "qasper:1709.05413:10:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -1846,9 +1846,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 9.373583001433872,
-      "retrieval_time_ms": 0.5035310023231432,
-      "total_query_time_ms": 9.877114003757015
+      "query_embedding_time_ms": 15.251503999024862,
+      "retrieval_time_ms": 0.6495649977296125,
+      "total_query_time_ms": 15.901068996754475
     },
     {
       "query_id": "qasper:1709.05413:d6e8b32048ff83c052e978ff3b8f1cb097377786",
@@ -1883,9 +1883,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.122888998012058,
-      "retrieval_time_ms": 0.7375610002782196,
-      "total_query_time_ms": 10.860449998290278
+      "query_embedding_time_ms": 18.737342998065287,
+      "retrieval_time_ms": 0.8113240000966471,
+      "total_query_time_ms": 19.548666998161934
     },
     {
       "query_id": "qasper:1709.05413:e26e7e9bcd7e2cea561af596c59b98e823653a4b",
@@ -1920,9 +1920,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 9.916695998981595,
-      "retrieval_time_ms": 0.5583839993050788,
-      "total_query_time_ms": 10.475079998286674
+      "query_embedding_time_ms": 16.75484700172092,
+      "retrieval_time_ms": 0.5100050002511125,
+      "total_query_time_ms": 17.26485200197203
     },
     {
       "query_id": "qasper:1709.05413:b24767fe7e6620369063e646fd3048dc645a8348",
@@ -1938,10 +1938,10 @@
         "qasper:1709.05413:1:3",
         "qasper:1709.05413:0:4",
         "qasper:1709.05413:1:1",
+        "qasper:1709.05413:10:0",
         "qasper:1709.05413:14:0",
-        "qasper:1709.05413:0:1",
-        "qasper:1709.05413:1:2",
-        "qasper:1709.05413:4:5"
+        "qasper:1709.05413:4:4",
+        "qasper:1709.05413:4:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -1957,9 +1957,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 11.237151000386802,
-      "retrieval_time_ms": 0.7806200010236353,
-      "total_query_time_ms": 12.017771001410438
+      "query_embedding_time_ms": 21.75392000208376,
+      "retrieval_time_ms": 0.816397001472069,
+      "total_query_time_ms": 22.57031700355583
     },
     {
       "query_id": "qasper:1711.05568:e8c0fabae0d29491471e37dec34f652910302928",
@@ -1971,14 +1971,14 @@
       "retrieved_chunks": [
         "qasper:1711.05568:7:2",
         "qasper:1711.05568:0:1",
+        "qasper:1711.05568:11:3",
         "qasper:1711.05568:3:0",
+        "qasper:1711.05568:3:7",
         "qasper:1711.05568:3:11",
+        "qasper:1711.05568:10:10",
         "qasper:1711.05568:10:8",
         "qasper:1711.05568:3:1",
-        "qasper:1711.05568:10:9",
-        "qasper:1711.05568:11:3",
-        "qasper:1711.05568:2:1",
-        "qasper:1711.05568:14:2"
+        "qasper:1711.05568:11:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -1994,9 +1994,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 11.837072001071647,
-      "retrieval_time_ms": 0.4937529993185308,
-      "total_query_time_ms": 12.330825000390178
+      "query_embedding_time_ms": 15.541590000793803,
+      "retrieval_time_ms": 0.7835299984435551,
+      "total_query_time_ms": 16.32511999923736
     },
     {
       "query_id": "qasper:1711.05568:cafa6103e609acaf08274a2f6d8686475c6b8723",
@@ -2014,7 +2014,7 @@
         "qasper:1711.05568:7:2",
         "qasper:1711.05568:12:1",
         "qasper:1711.05568:0:1",
-        "qasper:1711.05568:10:12",
+        "qasper:1711.05568:10:13",
         "qasper:1711.05568:16:0"
       ],
       "metrics": {
@@ -2031,9 +2031,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 17.866037000203505,
-      "retrieval_time_ms": 0.892276999366004,
-      "total_query_time_ms": 18.75831399956951
+      "query_embedding_time_ms": 19.423449997702846,
+      "retrieval_time_ms": 0.8936019985412713,
+      "total_query_time_ms": 20.317051996244118
     },
     {
       "query_id": "qasper:1801.07537:99cf494714c67723692ad1279132212db29295f3",
@@ -2068,9 +2068,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.1111111111111111
       },
-      "query_embedding_time_ms": 15.12628499767743,
-      "retrieval_time_ms": 0.35277999995741993,
-      "total_query_time_ms": 15.47906499763485
+      "query_embedding_time_ms": 19.44792399808648,
+      "retrieval_time_ms": 0.45140600195736624,
+      "total_query_time_ms": 19.899330000043847
     },
     {
       "query_id": "qasper:1802.05574:63c0128935446e26eacc7418edbd9f50cba74455",
@@ -2089,10 +2089,10 @@
         "qasper:1802.05574:1:8",
         "qasper:1802.05574:0:5",
         "qasper:1802.05574:4:1",
+        "qasper:1802.05574:6:0",
+        "qasper:1802.05574:1:9",
         "qasper:1802.05574:7:0",
-        "qasper:1802.05574:6:1",
-        "qasper:1802.05574:5:2",
-        "qasper:1802.05574:5:0"
+        "qasper:1802.05574:6:1"
       ],
       "metrics": {
         "recall@1": 0.25,
@@ -2104,13 +2104,13 @@
         "recall@5": 0.5,
         "precision@5": 0.4,
         "mrr@5": 1.0,
-        "recall@10": 0.75,
-        "precision@10": 0.3,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.617318002914544,
-      "retrieval_time_ms": 0.5464159985422157,
-      "total_query_time_ms": 11.16373400145676
+      "query_embedding_time_ms": 17.026393001287943,
+      "retrieval_time_ms": 0.7460989982064348,
+      "total_query_time_ms": 17.772491999494378
     },
     {
       "query_id": "qasper:1802.05574:18e915b917c81056ceaaad5d6581781c0168dac9",
@@ -2125,11 +2125,11 @@
         "qasper:1802.05574:9:1",
         "qasper:1802.05574:5:0",
         "qasper:1802.05574:3:1",
+        "qasper:1802.05574:8:2",
         "qasper:1802.05574:1:7",
-        "qasper:1802.05574:8:1",
-        "qasper:1802.05574:7:0",
-        "qasper:1802.05574:6:1",
-        "qasper:1802.05574:10:0"
+        "qasper:1802.05574:10:0",
+        "qasper:1802.05574:6:0",
+        "qasper:1802.05574:2:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -2145,9 +2145,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.000522997870576,
-      "retrieval_time_ms": 0.5004839986213483,
-      "total_query_time_ms": 10.501006996491924
+      "query_embedding_time_ms": 14.628749999246793,
+      "retrieval_time_ms": 0.43934899804298766,
+      "total_query_time_ms": 15.06809899728978
     },
     {
       "query_id": "qasper:1802.05574:9c68d6d5451395199ca08757157fbfea27f00f69",
@@ -2182,9 +2182,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.729329999070615,
-      "retrieval_time_ms": 0.36526300027617253,
-      "total_query_time_ms": 12.094592999346787
+      "query_embedding_time_ms": 14.786793999519432,
+      "retrieval_time_ms": 0.48248099847114645,
+      "total_query_time_ms": 15.269274997990578
     },
     {
       "query_id": "qasper:1802.05574:372fbf2d120ca7a101f70d226057f9639bf1f9f2",
@@ -2219,9 +2219,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.14285714285714285
       },
-      "query_embedding_time_ms": 9.983914998883847,
-      "retrieval_time_ms": 0.468767000711523,
-      "total_query_time_ms": 10.45268199959537
+      "query_embedding_time_ms": 15.860781997616868,
+      "retrieval_time_ms": 0.759545000619255,
+      "total_query_time_ms": 16.620326998236123
     },
     {
       "query_id": "qasper:1803.03786:3d34a02ceebcc93ee79dc073c408651d25e538bc",
@@ -2236,11 +2236,11 @@
         "qasper:1803.03786:7:3",
         "qasper:1803.03786:7:4",
         "qasper:1803.03786:5:5",
+        "qasper:1803.03786:5:4",
+        "qasper:1803.03786:7:2",
         "qasper:1803.03786:7:0",
         "qasper:1803.03786:5:1",
-        "qasper:1803.03786:5:3",
-        "qasper:1803.03786:4:3",
-        "qasper:1803.03786:5:4"
+        "qasper:1803.03786:5:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -2256,9 +2256,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 8.95871299871942,
-      "retrieval_time_ms": 0.3676429987535812,
-      "total_query_time_ms": 9.326355997473001
+      "query_embedding_time_ms": 15.889862999756588,
+      "retrieval_time_ms": 0.4364080014056526,
+      "total_query_time_ms": 16.32627100116224
     },
     {
       "query_id": "qasper:1803.03786:96992460cfc5f0b8d065ee427067147293746b7a",
@@ -2293,9 +2293,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 8.783674998994684,
-      "retrieval_time_ms": 0.32958300289465114,
-      "total_query_time_ms": 9.113258001889335
+      "query_embedding_time_ms": 16.369094999390654,
+      "retrieval_time_ms": 0.3982190028182231,
+      "total_query_time_ms": 16.767314002208877
     },
     {
       "query_id": "qasper:1803.03786:363ddc06db5720786ed440927d7fbb7d0a8078ae",
@@ -2330,9 +2330,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 8.272199000202818,
-      "retrieval_time_ms": 0.34633500035852194,
-      "total_query_time_ms": 8.61853400056134
+      "query_embedding_time_ms": 17.998660998273408,
+      "retrieval_time_ms": 0.41672699808259495,
+      "total_query_time_ms": 18.415387996356003
     },
     {
       "query_id": "qasper:1803.03786:f12a282571f842b818d4bee86442751422b52337",
@@ -2350,8 +2350,8 @@
         "qasper:1803.03786:5:1",
         "qasper:1803.03786:4:2",
         "qasper:1803.03786:5:6",
-        "qasper:1803.03786:1:6",
-        "qasper:1803.03786:4:3"
+        "qasper:1803.03786:9:0",
+        "qasper:1803.03786:1:6"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -2367,9 +2367,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 8.540443999663694,
-      "retrieval_time_ms": 0.35396299790591,
-      "total_query_time_ms": 8.894406997569604
+      "query_embedding_time_ms": 14.722387000801973,
+      "retrieval_time_ms": 0.8146189975377638,
+      "total_query_time_ms": 15.537005998339737
     },
     {
       "query_id": "qasper:1803.03786:5b1cd21936aeec85233c978ba8d7282931522a3a",
@@ -2404,9 +2404,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 9.438623997994,
-      "retrieval_time_ms": 0.42598000072757713,
-      "total_query_time_ms": 9.864603998721577
+      "query_embedding_time_ms": 16.23118900170084,
+      "retrieval_time_ms": 0.8802539996395353,
+      "total_query_time_ms": 17.111443001340376
     },
     {
       "query_id": "qasper:1803.03786:964705a100e53a9181d1a5ac8150696de12ecaf0",
@@ -2423,9 +2423,9 @@
         "qasper:1803.03786:7:3",
         "qasper:1803.03786:5:6",
         "qasper:1803.03786:8:0",
-        "qasper:1803.03786:2:2",
-        "qasper:1803.03786:2:3",
-        "qasper:1803.03786:7:2"
+        "qasper:1803.03786:5:5",
+        "qasper:1803.03786:7:2",
+        "qasper:1803.03786:4:4"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -2441,9 +2441,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.455068997544004,
-      "retrieval_time_ms": 0.3848189990094397,
-      "total_query_time_ms": 10.839887996553443
+      "query_embedding_time_ms": 15.934657996695023,
+      "retrieval_time_ms": 0.4472149994398933,
+      "total_query_time_ms": 16.381872996134916
     },
     {
       "query_id": "qasper:1804.00520:3efc0981e7f959d916aa8bb32ab1c347b8474ff8",
@@ -2483,9 +2483,9 @@
         "precision@10": 0.5,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.858657002449036,
-      "retrieval_time_ms": 0.43185400136280805,
-      "total_query_time_ms": 12.290511003811844
+      "query_embedding_time_ms": 22.503083000628976,
+      "retrieval_time_ms": 0.4177549999440089,
+      "total_query_time_ms": 22.920838000572985
     },
     {
       "query_id": "qasper:1804.08186:626873982852ec83c59193dd2cf73769bf77b3ed",
@@ -2502,10 +2502,10 @@
         "qasper:1804.08186:28:0",
         "qasper:1804.08186:27:0",
         "qasper:1804.08186:28:8",
-        "qasper:1804.08186:31:5",
-        "qasper:1804.08186:4:0",
         "qasper:1804.08186:6:0",
-        "qasper:1804.08186:21:2"
+        "qasper:1804.08186:1:2",
+        "qasper:1804.08186:4:0",
+        "qasper:1804.08186:16:5"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -2521,9 +2521,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 9.486820999882184,
-      "retrieval_time_ms": 1.3869659996998962,
-      "total_query_time_ms": 10.87378699958208
+      "query_embedding_time_ms": 15.848384002310922,
+      "retrieval_time_ms": 1.1689210004988126,
+      "total_query_time_ms": 17.017305002809735
     },
     {
       "query_id": "qasper:1804.08186:b3a09d2e3156c51bd5fdc110a2a00a67bb8c0e42",
@@ -2545,13 +2545,13 @@
         "qasper:1804.08186:1:2",
         "qasper:1804.08186:3:4",
         "qasper:1804.08186:32:7",
-        "qasper:1804.08186:32:9",
         "qasper:1804.08186:0:5",
-        "qasper:1804.08186:32:0",
         "qasper:1804.08186:29:0",
-        "qasper:1804.08186:4:0",
-        "qasper:1804.08186:23:12",
-        "qasper:1804.08186:13:2"
+        "qasper:1804.08186:43:2",
+        "qasper:1804.08186:7:0",
+        "qasper:1804.08186:32:1",
+        "qasper:1804.08186:29:4",
+        "qasper:1804.08186:6:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -2560,16 +2560,16 @@
         "recall@3": 0.1,
         "precision@3": 0.3333333333333333,
         "mrr@3": 0.3333333333333333,
-        "recall@5": 0.2,
-        "precision@5": 0.4,
+        "recall@5": 0.1,
+        "precision@5": 0.2,
         "mrr@5": 0.3333333333333333,
         "recall@10": 0.2,
         "precision@10": 0.2,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.925577997113578,
-      "retrieval_time_ms": 1.8853370020224247,
-      "total_query_time_ms": 12.810914999136003
+      "query_embedding_time_ms": 16.974244001175975,
+      "retrieval_time_ms": 2.677586999197956,
+      "total_query_time_ms": 19.65183100037393
     },
     {
       "query_id": "qasper:1805.07513:5c4a2a3d6e02bcbeae784e439441524535916e85",
@@ -2586,9 +2586,9 @@
         "qasper:1805.07513:10:2",
         "qasper:1805.07513:9:0",
         "qasper:1805.07513:2:3",
+        "qasper:1805.07513:0:3",
         "qasper:1805.07513:9:1",
-        "qasper:1805.07513:8:1",
-        "qasper:1805.07513:2:9"
+        "qasper:1805.07513:8:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -2604,9 +2604,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 11.843827000120655,
-      "retrieval_time_ms": 0.4056329999002628,
-      "total_query_time_ms": 12.249460000020918
+      "query_embedding_time_ms": 16.51880699864705,
+      "retrieval_time_ms": 0.5467040027724579,
+      "total_query_time_ms": 17.06551100141951
     },
     {
       "query_id": "qasper:1807.05154:bb570d4a1b814f508a07e74baac735bf6ca0f040",
@@ -2641,9 +2641,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.125
       },
-      "query_embedding_time_ms": 10.599106997688068,
-      "retrieval_time_ms": 0.4277820007700939,
-      "total_query_time_ms": 11.026888998458162
+      "query_embedding_time_ms": 17.721705000440124,
+      "retrieval_time_ms": 0.6440629986173008,
+      "total_query_time_ms": 18.365767999057425
     },
     {
       "query_id": "qasper:1807.08447:a8e0796c1ac353d428d84f4506a92b51bce51b87",
@@ -2657,12 +2657,12 @@
         "qasper:1807.08447:9:0",
         "qasper:1807.08447:10:1",
         "qasper:1807.08447:12:0",
+        "qasper:1807.08447:11:0",
         "qasper:1807.08447:8:11",
         "qasper:1807.08447:18:2",
         "qasper:1807.08447:8:8",
-        "qasper:1807.08447:13:0",
-        "qasper:1807.08447:6:3",
-        "qasper:1807.08447:11:0"
+        "qasper:1807.08447:11:4",
+        "qasper:1807.08447:13:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -2678,9 +2678,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 8.78494700009469,
-      "retrieval_time_ms": 0.49918399963644333,
-      "total_query_time_ms": 9.284130999731133
+      "query_embedding_time_ms": 17.302885997196427,
+      "retrieval_time_ms": 1.124975002312567,
+      "total_query_time_ms": 18.427860999508994
     },
     {
       "query_id": "qasper:1808.03986:4698298d506bef02f02c80465867f2cd12d29182",
@@ -2697,9 +2697,9 @@
         "qasper:1808.03986:0:4",
         "qasper:1808.03986:14:0",
         "qasper:1808.03986:4:1",
-        "qasper:1808.03986:9:0",
-        "qasper:1808.03986:8:0",
-        "qasper:1808.03986:7:4"
+        "qasper:1808.03986:6:0",
+        "qasper:1808.03986:15:0",
+        "qasper:1808.03986:9:0"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -2715,9 +2715,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.783287001482677,
-      "retrieval_time_ms": 0.4374759992060717,
-      "total_query_time_ms": 10.220763000688748
+      "query_embedding_time_ms": 15.0347189992317,
+      "retrieval_time_ms": 0.4973169998265803,
+      "total_query_time_ms": 15.53203599905828
     },
     {
       "query_id": "qasper:1808.03986:4e2cb1677df949ee3d1d3cd10962b951da907105",
@@ -2733,10 +2733,10 @@
         "qasper:1808.03986:0:1",
         "qasper:1808.03986:1:1",
         "qasper:1808.03986:1:0",
+        "qasper:1808.03986:5:0",
         "qasper:1808.03986:1:2",
-        "qasper:1808.03986:10:0",
-        "qasper:1808.03986:0:4",
-        "qasper:1808.03986:5:1"
+        "qasper:1808.03986:0:0",
+        "qasper:1808.03986:10:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -2752,9 +2752,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.766438000951894,
-      "retrieval_time_ms": 0.3937420005968306,
-      "total_query_time_ms": 10.160180001548724
+      "query_embedding_time_ms": 17.53273100257502,
+      "retrieval_time_ms": 0.6710519992338959,
+      "total_query_time_ms": 18.203783001808915
     },
     {
       "query_id": "qasper:1808.03986:9cc0fd3721881bd8e246d20fff5d15bd32365655",
@@ -2772,8 +2772,8 @@
         "qasper:1808.03986:0:4",
         "qasper:1808.03986:7:2",
         "qasper:1808.03986:4:2",
-        "qasper:1808.03986:5:0",
-        "qasper:1808.03986:4:5"
+        "qasper:1808.03986:15:0",
+        "qasper:1808.03986:2:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -2789,9 +2789,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 10.358728999563027,
-      "retrieval_time_ms": 0.527068001247244,
-      "total_query_time_ms": 10.885797000810271
+      "query_embedding_time_ms": 15.823416997591266,
+      "retrieval_time_ms": 0.6411440008378122,
+      "total_query_time_ms": 16.46456099842908
     },
     {
       "query_id": "qasper:1808.03986:82c4863293a179fe5c0d9a1ff17d224bde952f54",
@@ -2812,7 +2812,7 @@
         "qasper:1808.03986:2:3",
         "qasper:1808.03986:15:0",
         "qasper:1808.03986:4:5",
-        "qasper:1808.03986:2:1"
+        "qasper:1808.03986:0:1"
       ],
       "metrics": {
         "recall@1": 0.3333333333333333,
@@ -2828,9 +2828,9 @@
         "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.253371001250343,
-      "retrieval_time_ms": 0.46990700138849206,
-      "total_query_time_ms": 9.723278002638835
+      "query_embedding_time_ms": 16.703561999747762,
+      "retrieval_time_ms": 0.5838840006617829,
+      "total_query_time_ms": 17.287446000409545
     },
     {
       "query_id": "qasper:1808.03986:88d9d32fb7a22943e1f4868263246731a1726e6e",
@@ -2866,9 +2866,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.805779998918297,
-      "retrieval_time_ms": 0.4250490019330755,
-      "total_query_time_ms": 11.230829000851372
+      "query_embedding_time_ms": 17.052470000635367,
+      "retrieval_time_ms": 0.47274700045818463,
+      "total_query_time_ms": 17.52521700109355
     },
     {
       "query_id": "qasper:1808.10113:e28a6e3d8f3aa303e1e0daff26b659a842aba97b",
@@ -2887,12 +2887,12 @@
         "qasper:1808.10113:11:2",
         "qasper:1808.10113:14:1",
         "qasper:1808.10113:12:5",
+        "qasper:1808.10113:1:1",
         "qasper:1808.10113:1:2",
         "qasper:1808.10113:9:3",
-        "qasper:1808.10113:11:0",
-        "qasper:1808.10113:9:1",
-        "qasper:1808.10113:12:0",
-        "qasper:1808.10113:12:7"
+        "qasper:1808.10113:10:0",
+        "qasper:1808.10113:1:0",
+        "qasper:1808.10113:11:0"
       ],
       "metrics": {
         "recall@1": 0.16666666666666666,
@@ -2904,13 +2904,13 @@
         "recall@5": 0.16666666666666666,
         "precision@5": 0.2,
         "mrr@5": 1.0,
-        "recall@10": 0.5,
-        "precision@10": 0.3,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 12.274274999072077,
-      "retrieval_time_ms": 0.6372979987645522,
-      "total_query_time_ms": 12.911572997836629
+      "query_embedding_time_ms": 20.028343999001663,
+      "retrieval_time_ms": 0.8053050005401019,
+      "total_query_time_ms": 20.833648999541765
     },
     {
       "query_id": "qasper:1808.10113:0fce128b8aaa327ac0d58ec30cd2ecbea2019baa",
@@ -2932,9 +2932,9 @@
         "qasper:1808.10113:11:2",
         "qasper:1808.10113:12:4",
         "qasper:1808.10113:13:0",
-        "qasper:1808.10113:4:0",
         "qasper:1808.10113:13:3",
-        "qasper:1808.10113:6:6"
+        "qasper:1808.10113:18:4",
+        "qasper:1808.10113:17:1"
       ],
       "metrics": {
         "recall@1": 0.16666666666666666,
@@ -2950,9 +2950,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 12.304356001550332,
-      "retrieval_time_ms": 0.45970700011821464,
-      "total_query_time_ms": 12.764063001668546
+      "query_embedding_time_ms": 15.381479999632575,
+      "retrieval_time_ms": 0.6657619996985886,
+      "total_query_time_ms": 16.047241999331163
     },
     {
       "query_id": "qasper:1809.01500:9e9e9e0a52563b42e96b8c89ea12f5a916daa7f0",
@@ -2987,9 +2987,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.16666666666666666
       },
-      "query_embedding_time_ms": 12.76487499853829,
-      "retrieval_time_ms": 0.3128580028715078,
-      "total_query_time_ms": 13.077733001409797
+      "query_embedding_time_ms": 14.878883001074428,
+      "retrieval_time_ms": 0.38145600046846084,
+      "total_query_time_ms": 15.260339001542889
     },
     {
       "query_id": "qasper:1811.05085:30db81df46474363d5749d7f6a94b7ef95cd3e01",
@@ -3007,8 +3007,8 @@
         "qasper:1811.05085:7:0",
         "qasper:1811.05085:12:1",
         "qasper:1811.05085:12:3",
-        "qasper:1811.05085:0:5",
-        "qasper:1811.05085:6:0"
+        "qasper:1811.05085:12:0",
+        "qasper:1811.05085:0:5"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -3024,9 +3024,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 11.18745200074045,
-      "retrieval_time_ms": 0.48063099893624894,
-      "total_query_time_ms": 11.668082999676699
+      "query_embedding_time_ms": 18.42681000198354,
+      "retrieval_time_ms": 0.6976110016694292,
+      "total_query_time_ms": 19.12442100365297
     },
     {
       "query_id": "qasper:1811.09529:b2254f9dd0e416ee37b577cef75ffa36cbcb8293",
@@ -3061,9 +3061,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 11.602257000049576,
-      "retrieval_time_ms": 0.36707899926113896,
-      "total_query_time_ms": 11.969335999310715
+      "query_embedding_time_ms": 17.39028400334064,
+      "retrieval_time_ms": 0.34862500251620077,
+      "total_query_time_ms": 17.73890900585684
     },
     {
       "query_id": "qasper:1901.00570:524abe0ab77db168d5b2f0b68dba0982ac5c1d8e",
@@ -3081,8 +3081,8 @@
         "qasper:1901.00570:12:0",
         "qasper:1901.00570:2:2",
         "qasper:1901.00570:8:0",
-        "qasper:1901.00570:2:1",
-        "qasper:1901.00570:1:0"
+        "qasper:1901.00570:10:1",
+        "qasper:1901.00570:3:4"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -3098,9 +3098,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.57019099991885,
-      "retrieval_time_ms": 0.6496550013253,
-      "total_query_time_ms": 12.21984600124415
+      "query_embedding_time_ms": 17.07624600021518,
+      "retrieval_time_ms": 0.7722199989075307,
+      "total_query_time_ms": 17.84846599912271
     },
     {
       "query_id": "qasper:1901.00570:7b2bf0c1a24a2aa01d49f3c7e1bdc7401162c116",
@@ -3136,9 +3136,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.16666666666666666
       },
-      "query_embedding_time_ms": 11.58719600061886,
-      "retrieval_time_ms": 0.6044840010872576,
-      "total_query_time_ms": 12.191680001706118
+      "query_embedding_time_ms": 18.020244002400432,
+      "retrieval_time_ms": 0.5322500001057051,
+      "total_query_time_ms": 18.552494002506137
     },
     {
       "query_id": "qasper:1901.03438:0716b481b78d80b012bca17c897c62efbe7f3731",
@@ -3151,14 +3151,14 @@
       "retrieved_chunks": [
         "qasper:1901.03438:7:0",
         "qasper:1901.03438:9:0",
+        "qasper:1901.03438:8:0",
         "qasper:1901.03438:6:0",
         "qasper:1901.03438:7:6",
-        "qasper:1901.03438:2:0",
-        "qasper:1901.03438:13:2",
-        "qasper:1901.03438:7:10",
-        "qasper:1901.03438:8:0",
-        "qasper:1901.03438:13:5",
-        "qasper:1901.03438:7:2"
+        "qasper:1901.03438:7:9",
+        "qasper:1901.03438:25:3",
+        "qasper:1901.03438:9:2",
+        "qasper:1901.03438:3:1",
+        "qasper:1901.03438:14:12"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -3174,9 +3174,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.477238000021316,
-      "retrieval_time_ms": 0.9516639984212816,
-      "total_query_time_ms": 11.428901998442598
+      "query_embedding_time_ms": 16.29256100204657,
+      "retrieval_time_ms": 1.3881790000596084,
+      "total_query_time_ms": 17.680740002106177
     },
     {
       "query_id": "qasper:1901.03438:fed0785d24375ebbde51fb0503b93f14da1d8583",
@@ -3212,9 +3212,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 11.388754999643425,
-      "retrieval_time_ms": 1.5466490003746003,
-      "total_query_time_ms": 12.935404000018025
+      "query_embedding_time_ms": 19.91366999936872,
+      "retrieval_time_ms": 1.401191002514679,
+      "total_query_time_ms": 21.3148610018834
     },
     {
       "query_id": "qasper:1901.03438:675d7c48541b6368df135f71f9fc13a398f0c8c6",
@@ -3231,9 +3231,9 @@
         "qasper:1901.03438:7:5",
         "qasper:1901.03438:8:0",
         "qasper:1901.03438:0:1",
+        "qasper:1901.03438:6:1",
         "qasper:1901.03438:9:0",
-        "qasper:1901.03438:7:4",
-        "qasper:1901.03438:7:9"
+        "qasper:1901.03438:7:4"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -3249,9 +3249,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.170637000555871,
-      "retrieval_time_ms": 1.0307109987479635,
-      "total_query_time_ms": 11.201347999303835
+      "query_embedding_time_ms": 19.093661998340394,
+      "retrieval_time_ms": 1.7726490004861262,
+      "total_query_time_ms": 20.86631099882652
     },
     {
       "query_id": "qasper:1901.03438:868c69c8f623e30b96df5b5c8336070994469f60",
@@ -3265,12 +3265,12 @@
         "qasper:1901.03438:7:10",
         "qasper:1901.03438:0:1",
         "qasper:1901.03438:6:1",
+        "qasper:1901.03438:10:0",
         "qasper:1901.03438:7:9",
         "qasper:1901.03438:5:0",
-        "qasper:1901.03438:10:0",
-        "qasper:1901.03438:24:5",
-        "qasper:1901.03438:7:1",
-        "qasper:1901.03438:18:3"
+        "qasper:1901.03438:4:1",
+        "qasper:1901.03438:0:0",
+        "qasper:1901.03438:1:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -3282,13 +3282,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.0,
-        "precision@10": 0.0,
-        "mrr@10": 0.0
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "mrr@10": 0.1111111111111111
       },
-      "query_embedding_time_ms": 10.354710997489747,
-      "retrieval_time_ms": 0.8454050002910662,
-      "total_query_time_ms": 11.200115997780813
+      "query_embedding_time_ms": 15.947133000736358,
+      "retrieval_time_ms": 1.7010330011544283,
+      "total_query_time_ms": 17.648166001890786
     },
     {
       "query_id": "qasper:1901.03438:f809fd0d3acfaccbe6c8abb4a9d951a83eec9a32",
@@ -3305,8 +3305,8 @@
         "qasper:1901.03438:7:10",
         "qasper:1901.03438:7:9",
         "qasper:1901.03438:5:0",
+        "qasper:1901.03438:4:1",
         "qasper:1901.03438:7:2",
-        "qasper:1901.03438:18:6",
         "qasper:1901.03438:18:5"
       ],
       "metrics": {
@@ -3323,9 +3323,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.012803999416064,
-      "retrieval_time_ms": 0.7865669977036305,
-      "total_query_time_ms": 10.799370997119695
+      "query_embedding_time_ms": 14.578405000065686,
+      "retrieval_time_ms": 1.1400929979572538,
+      "total_query_time_ms": 15.71849799802294
     },
     {
       "query_id": "qasper:1901.03866:efe49829725cfe54de01405c76149a4fe4d18747",
@@ -3361,9 +3361,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 8.980374997918261,
-      "retrieval_time_ms": 0.538665997737553,
-      "total_query_time_ms": 9.519040995655814
+      "query_embedding_time_ms": 18.071431997668697,
+      "retrieval_time_ms": 0.7352280008490197,
+      "total_query_time_ms": 18.806659998517716
     },
     {
       "query_id": "qasper:1901.10826:46bca122a87269b20e252838407a2f88f644ded8",
@@ -3398,9 +3398,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.417633002361981,
-      "retrieval_time_ms": 0.37904299824731424,
-      "total_query_time_ms": 10.796676000609295
+      "query_embedding_time_ms": 17.817054998886306,
+      "retrieval_time_ms": 0.5229289999988396,
+      "total_query_time_ms": 18.339983998885145
     },
     {
       "query_id": "qasper:1902.09087:76377e5bb7d0a374b0aefc54697ac9cd89d2eba8",
@@ -3416,10 +3416,10 @@
         "qasper:1902.09087:11:7",
         "qasper:1902.09087:6:3",
         "qasper:1902.09087:3:3",
+        "qasper:1902.09087:3:0",
         "qasper:1902.09087:10:2",
-        "qasper:1902.09087:0:1",
-        "qasper:1902.09087:0:4",
-        "qasper:1902.09087:4:6"
+        "qasper:1902.09087:3:1",
+        "qasper:1902.09087:11:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -3431,13 +3431,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.0,
-        "precision@10": 0.0,
-        "mrr@10": 0.0
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "mrr@10": 0.14285714285714285
       },
-      "query_embedding_time_ms": 9.780167001736118,
-      "retrieval_time_ms": 0.4704490020230878,
-      "total_query_time_ms": 10.250616003759205
+      "query_embedding_time_ms": 16.144023000379093,
+      "retrieval_time_ms": 0.659680001263041,
+      "total_query_time_ms": 16.803703001642134
     },
     {
       "query_id": "qasper:1902.09087:85aa125b3a15bbb6f99f91656ca2763e8fbdb0ff",
@@ -3456,7 +3456,7 @@
         "qasper:1902.09087:9:3",
         "qasper:1902.09087:2:0",
         "qasper:1902.09087:13:0",
-        "qasper:1902.09087:9:4"
+        "qasper:1902.09087:13:1"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -3472,9 +3472,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.132890998647781,
-      "retrieval_time_ms": 0.5776450016128365,
-      "total_query_time_ms": 10.710536000260618
+      "query_embedding_time_ms": 12.890317997516831,
+      "retrieval_time_ms": 0.6290130004344974,
+      "total_query_time_ms": 13.519330997951329
     },
     {
       "query_id": "qasper:1902.09087:4b128f9e94d242a8e926bdcb240ece279d725729",
@@ -3489,13 +3489,13 @@
         "qasper:1902.09087:10:0",
         "qasper:1902.09087:6:2",
         "qasper:1902.09087:6:1",
+        "qasper:1902.09087:6:0",
         "qasper:1902.09087:10:1",
+        "qasper:1902.09087:8:0",
         "qasper:1902.09087:11:6",
         "qasper:1902.09087:11:8",
         "qasper:1902.09087:11:5",
-        "qasper:1902.09087:11:4",
-        "qasper:1902.09087:4:4",
-        "qasper:1902.09087:7:0"
+        "qasper:1902.09087:0:5"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -3504,16 +3504,16 @@
         "recall@3": 0.6666666666666666,
         "precision@3": 0.6666666666666666,
         "mrr@3": 0.5,
-        "recall@5": 0.6666666666666666,
-        "precision@5": 0.4,
+        "recall@5": 1.0,
+        "precision@5": 0.6,
         "mrr@5": 0.5,
-        "recall@10": 0.6666666666666666,
-        "precision@10": 0.2,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 10.732392001955304,
-      "retrieval_time_ms": 0.5264320025162306,
-      "total_query_time_ms": 11.258824004471535
+      "query_embedding_time_ms": 15.07346200014581,
+      "retrieval_time_ms": 0.5950920021859929,
+      "total_query_time_ms": 15.668554002331803
     },
     {
       "query_id": "qasper:1905.08949:ca4b66ffa4581f9491442dcec78ca556253c8146",
@@ -3531,9 +3531,9 @@
         "qasper:1905.08949:0:3",
         "qasper:1905.08949:14:0",
         "qasper:1905.08949:9:0",
-        "qasper:1905.08949:6:1",
         "qasper:1905.08949:4:2",
-        "qasper:1905.08949:7:3"
+        "qasper:1905.08949:6:1",
+        "qasper:1905.08949:17:3"
       ],
       "metrics": {
         "recall@1": 0.5,
@@ -3549,9 +3549,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.627886000089347,
-      "retrieval_time_ms": 0.47577200166415423,
-      "total_query_time_ms": 10.103658001753502
+      "query_embedding_time_ms": 13.514094000129262,
+      "retrieval_time_ms": 0.6548599994857796,
+      "total_query_time_ms": 14.168953999615042
     },
     {
       "query_id": "qasper:1905.08949:3703433d434f1913307ceb6a8cfb9a07842667dd",
@@ -3571,7 +3571,7 @@
         "qasper:1905.08949:2:2",
         "qasper:1905.08949:7:3",
         "qasper:1905.08949:14:0",
-        "qasper:1905.08949:17:3"
+        "qasper:1905.08949:18:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -3587,9 +3587,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.14285714285714285
       },
-      "query_embedding_time_ms": 9.889580996969016,
-      "retrieval_time_ms": 0.5382470008044038,
-      "total_query_time_ms": 10.42782799777342
+      "query_embedding_time_ms": 15.171936000115238,
+      "retrieval_time_ms": 0.5319740012055263,
+      "total_query_time_ms": 15.703910001320764
     },
     {
       "query_id": "qasper:1905.08949:f7c34b128f8919e658ba4d5f1f3fc604fb7ff793",
@@ -3608,8 +3608,8 @@
         "qasper:1905.08949:2:1",
         "qasper:1905.08949:8:0",
         "qasper:1905.08949:18:0",
-        "qasper:1905.08949:11:1",
-        "qasper:1905.08949:0:0"
+        "qasper:1905.08949:0:0",
+        "qasper:1905.08949:7:3"
       ],
       "metrics": {
         "recall@1": 0.5,
@@ -3625,9 +3625,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 11.718000001565088,
-      "retrieval_time_ms": 0.6078509977669455,
-      "total_query_time_ms": 12.325850999332033
+      "query_embedding_time_ms": 18.014729001151863,
+      "retrieval_time_ms": 0.9099100025196094,
+      "total_query_time_ms": 18.924639003671473
     },
     {
       "query_id": "qasper:1905.10238:4146e1d8f79902c0bc034695998b724515b6ac81",
@@ -3646,7 +3646,7 @@
         "qasper:1905.10238:10:1",
         "qasper:1905.10238:10:3",
         "qasper:1905.10238:4:0",
-        "qasper:1905.10238:8:9"
+        "qasper:1905.10238:8:10"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -3662,9 +3662,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 10.676153000531485,
-      "retrieval_time_ms": 0.4424069993547164,
-      "total_query_time_ms": 11.118559999886202
+      "query_embedding_time_ms": 15.101197001058608,
+      "retrieval_time_ms": 0.6652400006714743,
+      "total_query_time_ms": 15.766437001730083
     },
     {
       "query_id": "qasper:1905.10238:42394c54a950bae8cebecda9de68ee78de69dc0d",
@@ -3680,10 +3680,10 @@
         "qasper:1905.10238:8:12",
         "qasper:1905.10238:12:1",
         "qasper:1905.10238:1:5",
+        "qasper:1905.10238:0:4",
         "qasper:1905.10238:0:2",
-        "qasper:1905.10238:10:0",
-        "qasper:1905.10238:1:3",
-        "qasper:1905.10238:0:3"
+        "qasper:1905.10238:8:10",
+        "qasper:1905.10238:10:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -3699,9 +3699,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.877682001388166,
-      "retrieval_time_ms": 0.5261779988359194,
-      "total_query_time_ms": 10.403860000224086
+      "query_embedding_time_ms": 13.513607998902444,
+      "retrieval_time_ms": 0.7454820006387308,
+      "total_query_time_ms": 14.259089999541175
     },
     {
       "query_id": "qasper:1906.09777:2cfcc5864a30259fd35f1cc035fab956802c1c5b",
@@ -3722,7 +3722,7 @@
         "qasper:1906.09777:9:0",
         "qasper:1906.09777:10:0",
         "qasper:1906.09777:12:0",
-        "qasper:1906.09777:5:9"
+        "qasper:1906.09777:5:5"
       ],
       "metrics": {
         "recall@1": 0.3333333333333333,
@@ -3738,9 +3738,9 @@
         "precision@10": 0.3,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.80494100076612,
-      "retrieval_time_ms": 0.46673200267832726,
-      "total_query_time_ms": 10.271673003444448
+      "query_embedding_time_ms": 15.604362997692078,
+      "retrieval_time_ms": 0.5339750023267698,
+      "total_query_time_ms": 16.138338000018848
     },
     {
       "query_id": "qasper:1907.00758:9ef182b61461d0d8b6feb1d6174796ccde290a15",
@@ -3775,9 +3775,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 11.52716800061171,
-      "retrieval_time_ms": 0.4011130004073493,
-      "total_query_time_ms": 11.928281001019059
+      "query_embedding_time_ms": 17.080764002457727,
+      "retrieval_time_ms": 0.9680509974714369,
+      "total_query_time_ms": 18.048814999929164
     },
     {
       "query_id": "qasper:1907.00758:f6f8054f327a2c084a73faca16cf24a180c094ae",
@@ -3812,9 +3812,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 9.478058000240708,
-      "retrieval_time_ms": 0.4447719984455034,
-      "total_query_time_ms": 9.922829998686211
+      "query_embedding_time_ms": 17.630112000915688,
+      "retrieval_time_ms": 0.7882879981480073,
+      "total_query_time_ms": 18.418399999063695
     },
     {
       "query_id": "qasper:1907.00758:b8f711179a468fec9a0d8a961fb0f51894af4b31",
@@ -3831,9 +3831,9 @@
         "qasper:1907.00758:7:0",
         "qasper:1907.00758:9:0",
         "qasper:1907.00758:5:0",
+        "qasper:1907.00758:3:2",
         "qasper:1907.00758:5:1",
-        "qasper:1907.00758:3:0",
-        "qasper:1907.00758:8:0"
+        "qasper:1907.00758:3:0"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -3849,9 +3849,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.928806997777428,
-      "retrieval_time_ms": 0.5638909970002715,
-      "total_query_time_ms": 10.4926979947777
+      "query_embedding_time_ms": 18.458881000697147,
+      "retrieval_time_ms": 0.7026830026006792,
+      "total_query_time_ms": 19.161564003297826
     },
     {
       "query_id": "qasper:1908.10422:702e2d02c25a2f3f6b1be8ad3d448b502b8ced9c",
@@ -3886,9 +3886,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 11.954374000197276,
-      "retrieval_time_ms": 0.4023870023956988,
-      "total_query_time_ms": 12.356761002592975
+      "query_embedding_time_ms": 17.538268999487627,
+      "retrieval_time_ms": 0.5427979995147325,
+      "total_query_time_ms": 18.08106699900236
     },
     {
       "query_id": "qasper:1908.10422:a83a351539fb0b6acb5bdee32323dd924f4fd1e7",
@@ -3923,9 +3923,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.125
       },
-      "query_embedding_time_ms": 11.071645996707957,
-      "retrieval_time_ms": 0.400553999497788,
-      "total_query_time_ms": 11.472199996205745
+      "query_embedding_time_ms": 19.332866999320686,
+      "retrieval_time_ms": 0.627539000561228,
+      "total_query_time_ms": 19.960405999881914
     },
     {
       "query_id": "qasper:1909.01093:d82ec1003a3db7370994c7522590f7e5151b1f33",
@@ -3960,9 +3960,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 10.174977000133367,
-      "retrieval_time_ms": 0.5428730000858195,
-      "total_query_time_ms": 10.717850000219187
+      "query_embedding_time_ms": 16.129976997035556,
+      "retrieval_time_ms": 0.5687289994966704,
+      "total_query_time_ms": 16.698705996532226
     },
     {
       "query_id": "qasper:1909.01093:58f08d38bbcffb2dd9d660faa8026718d390d64b",
@@ -3997,9 +3997,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.838877998845419,
-      "retrieval_time_ms": 0.34696900183917023,
-      "total_query_time_ms": 10.18584700068459
+      "query_embedding_time_ms": 14.906247000908479,
+      "retrieval_time_ms": 0.4004160000476986,
+      "total_query_time_ms": 15.306663000956178
     },
     {
       "query_id": "qasper:1909.01515:4226a1830266ed5bde1b349205effafe7a0e2337",
@@ -4034,9 +4034,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 9.702938001282746,
-      "retrieval_time_ms": 0.5405410011007916,
-      "total_query_time_ms": 10.243479002383538
+      "query_embedding_time_ms": 12.863970998296281,
+      "retrieval_time_ms": 0.6284740011324175,
+      "total_query_time_ms": 13.492444999428699
     },
     {
       "query_id": "qasper:1909.01515:5fb348b2d7b012123de93e79fd46a7182fd062bd",
@@ -4053,9 +4053,9 @@
         "qasper:1909.01515:12:0",
         "qasper:1909.01515:3:1",
         "qasper:1909.01515:2:1",
+        "qasper:1909.01515:12:1",
         "qasper:1909.01515:12:3",
-        "qasper:1909.01515:13:0",
-        "qasper:1909.01515:10:2"
+        "qasper:1909.01515:13:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -4071,9 +4071,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.160206998989452,
-      "retrieval_time_ms": 0.5623629986075684,
-      "total_query_time_ms": 10.72256999759702
+      "query_embedding_time_ms": 14.448686000832822,
+      "retrieval_time_ms": 0.7636869995621964,
+      "total_query_time_ms": 15.212373000395019
     },
     {
       "query_id": "qasper:1909.02776:49ea25af6f75e2e96318bad5ecf784ce84e4f76b",
@@ -4090,9 +4090,9 @@
         "qasper:1909.02776:21:0",
         "qasper:1909.02776:16:0",
         "qasper:1909.02776:3:0",
+        "qasper:1909.02776:0:0",
         "qasper:1909.02776:13:1",
-        "qasper:1909.02776:1:3",
-        "qasper:1909.02776:17:0"
+        "qasper:1909.02776:1:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -4108,9 +4108,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.16666666666666666
       },
-      "query_embedding_time_ms": 10.370449999754783,
-      "retrieval_time_ms": 0.47423900105059147,
-      "total_query_time_ms": 10.844689000805374
+      "query_embedding_time_ms": 13.29736700063222,
+      "retrieval_time_ms": 0.526536998222582,
+      "total_query_time_ms": 13.823903998854803
     },
     {
       "query_id": "qasper:1909.02776:aecd09a817c38cf7606e2888d0df7f14e5a74b95",
@@ -4159,9 +4159,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 9.396875000675209,
-      "retrieval_time_ms": 0.6170909982756712,
-      "total_query_time_ms": 10.01396599895088
+      "query_embedding_time_ms": 12.693451000814093,
+      "retrieval_time_ms": 0.8644080007798038,
+      "total_query_time_ms": 13.557859001593897
     },
     {
       "query_id": "qasper:1909.02776:7d841b98bcee29aaa9852ef7ceea1213d703deba",
@@ -4174,13 +4174,13 @@
         "qasper:1909.02776:1:1",
         "qasper:1909.02776:14:2",
         "qasper:1909.02776:14:0",
-        "qasper:1909.02776:9:1",
-        "qasper:1909.02776:15:1",
-        "qasper:1909.02776:0:1",
-        "qasper:1909.02776:0:3",
-        "qasper:1909.02776:19:1",
         "qasper:1909.02776:1:3",
-        "qasper:1909.02776:0:4"
+        "qasper:1909.02776:9:1",
+        "qasper:1909.02776:4:0",
+        "qasper:1909.02776:1:6",
+        "qasper:1909.02776:2:1",
+        "qasper:1909.02776:0:4",
+        "qasper:1909.02776:10:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -4196,9 +4196,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.985438999137841,
-      "retrieval_time_ms": 0.5315249982231762,
-      "total_query_time_ms": 10.516963997361017
+      "query_embedding_time_ms": 12.704589000350097,
+      "retrieval_time_ms": 0.884688000951428,
+      "total_query_time_ms": 13.589277001301525
     },
     {
       "query_id": "qasper:1909.04453:479d334b79c1eae3f2aa3701d28aa0d8dd46036a",
@@ -4216,8 +4216,8 @@
         "qasper:1909.04453:14:0",
         "qasper:1909.04453:14:1",
         "qasper:1909.04453:11:0",
-        "qasper:1909.04453:11:6",
-        "qasper:1909.04453:11:13"
+        "qasper:1909.04453:11:4",
+        "qasper:1909.04453:11:6"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -4233,9 +4233,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.724892999860458,
-      "retrieval_time_ms": 0.5500099978235085,
-      "total_query_time_ms": 11.274902997683967
+      "query_embedding_time_ms": 12.769642999046482,
+      "retrieval_time_ms": 0.680998000461841,
+      "total_query_time_ms": 13.450640999508323
     },
     {
       "query_id": "qasper:1909.04453:a035472a5c6cf238bed62b63d28100c546d40bd5",
@@ -4256,9 +4256,9 @@
         "qasper:1909.04453:14:0",
         "qasper:1909.04453:11:1",
         "qasper:1909.04453:9:0",
+        "qasper:1909.04453:16:0",
         "qasper:1909.04453:12:0",
-        "qasper:1909.04453:8:0",
-        "qasper:1909.04453:7:0"
+        "qasper:1909.04453:8:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -4274,9 +4274,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.309260000212817,
-      "retrieval_time_ms": 0.7127159988158382,
-      "total_query_time_ms": 11.021975999028655
+      "query_embedding_time_ms": 14.115575999312568,
+      "retrieval_time_ms": 0.8910990000003949,
+      "total_query_time_ms": 15.006674999312963
     },
     {
       "query_id": "qasper:1909.05438:d7aed39c359fd381495b12996c4dfc1d3da38ed5",
@@ -4311,9 +4311,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.651824999513337,
-      "retrieval_time_ms": 0.36261300192563795,
-      "total_query_time_ms": 11.014438001438975
+      "query_embedding_time_ms": 13.331755002582213,
+      "retrieval_time_ms": 0.40292099947691895,
+      "total_query_time_ms": 13.734676002059132
     },
     {
       "query_id": "qasper:1909.05438:9c423e3b44e3acc2d4b0606688d4ac9d6285ed0f",
@@ -4350,9 +4350,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.1
       },
-      "query_embedding_time_ms": 9.702439998363843,
-      "retrieval_time_ms": 0.34478900124668144,
-      "total_query_time_ms": 10.047228999610525
+      "query_embedding_time_ms": 11.938280000322266,
+      "retrieval_time_ms": 0.49879499783855863,
+      "total_query_time_ms": 12.437074998160824
     },
     {
       "query_id": "qasper:1909.05438:b6fb72437e3779b0e523b9710e36b966c23a2a40",
@@ -4389,9 +4389,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 9.302031998231541,
-      "retrieval_time_ms": 0.34311000126763247,
-      "total_query_time_ms": 9.645141999499174
+      "query_embedding_time_ms": 14.237794999644393,
+      "retrieval_time_ms": 0.3920359995390754,
+      "total_query_time_ms": 14.629830999183469
     },
     {
       "query_id": "qasper:1909.05438:e6469135e0273481cf11a6c737923630bc7ccfca",
@@ -4428,9 +4428,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.16666666666666666
       },
-      "query_embedding_time_ms": 11.106354999355972,
-      "retrieval_time_ms": 0.35645799653138965,
-      "total_query_time_ms": 11.462812995887361
+      "query_embedding_time_ms": 14.092486999288667,
+      "retrieval_time_ms": 0.5141119981999509,
+      "total_query_time_ms": 14.606598997488618
     },
     {
       "query_id": "qasper:1909.08306:e37c32fce68759b2272adc1e44ea91c1a7c47059",
@@ -4449,7 +4449,7 @@
         "qasper:1909.08306:12:0",
         "qasper:1909.08306:18:0",
         "qasper:1909.08306:7:1",
-        "qasper:1909.08306:8:0"
+        "qasper:1909.08306:1:0"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -4465,9 +4465,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.728189001383726,
-      "retrieval_time_ms": 0.449393002782017,
-      "total_query_time_ms": 11.177582004165743
+      "query_embedding_time_ms": 14.923244998499285,
+      "retrieval_time_ms": 0.4250370002409909,
+      "total_query_time_ms": 15.348281998740276
     },
     {
       "query_id": "qasper:1909.09986:56a3c9bd74c6573abce3805177cdebf941db0b71",
@@ -4503,9 +4503,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 9.930419000738766,
-      "retrieval_time_ms": 0.43207099952269346,
-      "total_query_time_ms": 10.36249000026146
+      "query_embedding_time_ms": 12.898780998511938,
+      "retrieval_time_ms": 0.5467250011861324,
+      "total_query_time_ms": 13.44550599969807
     },
     {
       "query_id": "qasper:1909.09986:73cd785d474bae7af974802715ef7ba5468d9139",
@@ -4522,9 +4522,9 @@
         "qasper:1909.09986:1:0",
         "qasper:1909.09986:0:0",
         "qasper:1909.09986:6:1",
+        "qasper:1909.09986:7:0",
         "qasper:1909.09986:19:6",
-        "qasper:1909.09986:0:1",
-        "qasper:1909.09986:5:0"
+        "qasper:1909.09986:0:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -4540,9 +4540,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.988093999709236,
-      "retrieval_time_ms": 0.5209679984545801,
-      "total_query_time_ms": 10.509061998163816
+      "query_embedding_time_ms": 13.312442999449559,
+      "retrieval_time_ms": 0.6945730019651819,
+      "total_query_time_ms": 14.00701600141474
     },
     {
       "query_id": "qasper:1909.09986:65461516098ed63c45a567648e8e47c38ea7e58a",
@@ -4561,7 +4561,7 @@
         "qasper:1909.09986:6:1",
         "qasper:1909.09986:17:0",
         "qasper:1909.09986:2:1",
-        "qasper:1909.09986:1:1"
+        "qasper:1909.09986:8:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -4577,9 +4577,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 9.667574002378387,
-      "retrieval_time_ms": 0.37040399911347777,
-      "total_query_time_ms": 10.037978001491865
+      "query_embedding_time_ms": 17.573900000570575,
+      "retrieval_time_ms": 0.5437840009108186,
+      "total_query_time_ms": 18.117684001481393
     },
     {
       "query_id": "qasper:1909.09986:92d09654011d424cfef5691eec28ee934f88d954",
@@ -4599,7 +4599,7 @@
         "qasper:1909.09986:12:0",
         "qasper:1909.09986:2:0",
         "qasper:1909.09986:2:1",
-        "qasper:1909.09986:2:5"
+        "qasper:1909.09986:0:0"
       ],
       "metrics": {
         "recall@1": 0.5,
@@ -4615,9 +4615,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.539597998809768,
-      "retrieval_time_ms": 0.4382430015539285,
-      "total_query_time_ms": 9.977841000363696
+      "query_embedding_time_ms": 12.059094999131048,
+      "retrieval_time_ms": 0.8734709990676492,
+      "total_query_time_ms": 12.932565998198697
     },
     {
       "query_id": "qasper:1909.09986:8a94766f8251fa0bce0e09e5c69ce05761811a62",
@@ -4652,9 +4652,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.14285714285714285
       },
-      "query_embedding_time_ms": 9.65109000026132,
-      "retrieval_time_ms": 0.38562199915759265,
-      "total_query_time_ms": 10.036711999418912
+      "query_embedding_time_ms": 12.461254998925142,
+      "retrieval_time_ms": 0.48246100050164387,
+      "total_query_time_ms": 12.943715999426786
     },
     {
       "query_id": "qasper:1909.11189:bfa3776c30cb30e0088e185a5908e5172df79236",
@@ -4689,9 +4689,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.371923999628052,
-      "retrieval_time_ms": 0.4429459986567963,
-      "total_query_time_ms": 10.814869998284848
+      "query_embedding_time_ms": 12.701358999038348,
+      "retrieval_time_ms": 0.4181850017630495,
+      "total_query_time_ms": 13.119544000801397
     },
     {
       "query_id": "qasper:1909.11189:a2a66726a5dca53af58aafd8494c4de833a06f14",
@@ -4726,9 +4726,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.364482001226861,
-      "retrieval_time_ms": 0.40712299960432574,
-      "total_query_time_ms": 11.771605000831187
+      "query_embedding_time_ms": 13.219205000496004,
+      "retrieval_time_ms": 0.32306900175171904,
+      "total_query_time_ms": 13.542274002247723
     },
     {
       "query_id": "qasper:1909.11189:ee87608419e4807b9b566681631a8cd72197a71a",
@@ -4763,9 +4763,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 12.177918000816135,
-      "retrieval_time_ms": 0.3133059981337283,
-      "total_query_time_ms": 12.491223998949863
+      "query_embedding_time_ms": 11.7501690001518,
+      "retrieval_time_ms": 0.4928999987896532,
+      "total_query_time_ms": 12.243068998941453
     },
     {
       "query_id": "qasper:1909.13668:dd2f21d60cfca3917a9eb8b192c194f4de85e8b2",
@@ -4800,9 +4800,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 9.90315699891653,
-      "retrieval_time_ms": 1.374887997371843,
-      "total_query_time_ms": 11.278044996288372
+      "query_embedding_time_ms": 13.38284899975406,
+      "retrieval_time_ms": 1.211341001180699,
+      "total_query_time_ms": 14.59419000093476
     },
     {
       "query_id": "qasper:1909.13668:ccf7415b515fe5c59fa92d4a8af5d2437c591615",
@@ -4837,9 +4837,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.1111111111111111
       },
-      "query_embedding_time_ms": 14.64481400034856,
-      "retrieval_time_ms": 0.6233249987417366,
-      "total_query_time_ms": 15.268138999090297
+      "query_embedding_time_ms": 15.58919599847286,
+      "retrieval_time_ms": 0.7990499980223831,
+      "total_query_time_ms": 16.388245996495243
     },
     {
       "query_id": "qasper:1909.13668:fee5aef7ae521ccd1562764a91edefecec34624d",
@@ -4875,9 +4875,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 14.815255999565125,
-      "retrieval_time_ms": 0.5586560000665486,
-      "total_query_time_ms": 15.373911999631673
+      "query_embedding_time_ms": 15.405529997224221,
+      "retrieval_time_ms": 0.644620002276497,
+      "total_query_time_ms": 16.050149999500718
     },
     {
       "query_id": "qasper:1909.13717:090fd9ce9a21438cdec1ea51ed216941d52eb3b6",
@@ -4912,9 +4912,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.847303001355613,
-      "retrieval_time_ms": 0.4058399972564075,
-      "total_query_time_ms": 11.25314299861202
+      "query_embedding_time_ms": 16.2232690017845,
+      "retrieval_time_ms": 0.3760170002351515,
+      "total_query_time_ms": 16.599286002019653
     },
     {
       "query_id": "qasper:1910.01363:0ee20a3a343e1e251b74a804e9aa1393d17b46d6",
@@ -4949,9 +4949,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 11.283051000646083,
-      "retrieval_time_ms": 0.5414190018200316,
-      "total_query_time_ms": 11.824470002466114
+      "query_embedding_time_ms": 15.387701001600362,
+      "retrieval_time_ms": 0.6149100008769892,
+      "total_query_time_ms": 16.00261100247735
     },
     {
       "query_id": "qasper:1910.01363:f0e8f045e2e33a2129e67fb32f356242db1dc280",
@@ -4967,10 +4967,10 @@
         "qasper:1910.01363:9:0",
         "qasper:1910.01363:2:0",
         "qasper:1910.01363:6:1",
+        "qasper:1910.01363:15:1",
+        "qasper:1910.01363:12:0",
         "qasper:1910.01363:16:0",
-        "qasper:1910.01363:21:0",
-        "qasper:1910.01363:0:2",
-        "qasper:1910.01363:15:1"
+        "qasper:1910.01363:15:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -4986,9 +4986,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.614058999635745,
-      "retrieval_time_ms": 0.5450540011224803,
-      "total_query_time_ms": 11.159113000758225
+      "query_embedding_time_ms": 13.173657000152161,
+      "retrieval_time_ms": 0.5721659981645644,
+      "total_query_time_ms": 13.745822998316726
     },
     {
       "query_id": "qasper:1910.01363:b6c235d5986914b380c084d9535a7b01310c0278",
@@ -5008,9 +5008,9 @@
         "qasper:1910.01363:16:0",
         "qasper:1910.01363:5:0",
         "qasper:1910.01363:0:3",
-        "qasper:1910.01363:18:0",
-        "qasper:1910.01363:0:2",
-        "qasper:1910.01363:12:0"
+        "qasper:1910.01363:22:0",
+        "qasper:1910.01363:12:0",
+        "qasper:1910.01363:15:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5026,9 +5026,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 11.518061997776385,
-      "retrieval_time_ms": 0.535993000085,
-      "total_query_time_ms": 12.054054997861385
+      "query_embedding_time_ms": 13.457721001032041,
+      "retrieval_time_ms": 0.5328560000634752,
+      "total_query_time_ms": 13.990577001095517
     },
     {
       "query_id": "qasper:1910.01363:e9b1e8e575809f7b80b1125305cfa76ae4f5bdfb",
@@ -5047,7 +5047,7 @@
         "qasper:1910.01363:7:0",
         "qasper:1910.01363:21:0",
         "qasper:1910.01363:16:0",
-        "qasper:1910.01363:20:0"
+        "qasper:1910.01363:6:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5063,9 +5063,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 10.16532599896891,
-      "retrieval_time_ms": 0.42422399928909726,
-      "total_query_time_ms": 10.589549998258008
+      "query_embedding_time_ms": 14.55059500221978,
+      "retrieval_time_ms": 0.3709400007210206,
+      "total_query_time_ms": 14.9215350029408
     },
     {
       "query_id": "qasper:1910.01363:02ce4c288df14a90a210cb39973c6ac0fb4cec59",
@@ -5083,9 +5083,9 @@
         "qasper:1910.01363:14:0",
         "qasper:1910.01363:16:4",
         "qasper:1910.01363:12:0",
-        "qasper:1910.01363:1:1",
-        "qasper:1910.01363:16:0",
-        "qasper:1910.01363:2:0"
+        "qasper:1910.01363:6:0",
+        "qasper:1910.01363:9:0",
+        "qasper:1910.01363:14:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5101,9 +5101,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.201180000876775,
-      "retrieval_time_ms": 0.46067000221228227,
-      "total_query_time_ms": 10.661850003089057
+      "query_embedding_time_ms": 12.787814997864189,
+      "retrieval_time_ms": 0.6147700005385559,
+      "total_query_time_ms": 13.402584998402745
     },
     {
       "query_id": "qasper:1910.01363:60726d9792d301d5ff8e37fbb31d5104a520dea3",
@@ -5120,9 +5120,9 @@
         "qasper:1910.01363:14:0",
         "qasper:1910.01363:4:1",
         "qasper:1910.01363:1:1",
-        "qasper:1910.01363:1:0",
-        "qasper:1910.01363:14:1",
-        "qasper:1910.01363:6:1"
+        "qasper:1910.01363:6:0",
+        "qasper:1910.01363:0:3",
+        "qasper:1910.01363:1:0"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -5138,9 +5138,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.499310999875888,
-      "retrieval_time_ms": 0.41720500303199515,
-      "total_query_time_ms": 10.916516002907883
+      "query_embedding_time_ms": 12.65926800260786,
+      "retrieval_time_ms": 0.821128000097815,
+      "total_query_time_ms": 13.480396002705675
     },
     {
       "query_id": "qasper:1910.01363:e39d90b8d959697d9780eddce3a343e60543be65",
@@ -5176,9 +5176,9 @@
         "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 13.415085999440635,
-      "retrieval_time_ms": 0.5122080001456197,
-      "total_query_time_ms": 13.927293999586254
+      "query_embedding_time_ms": 17.31281200045487,
+      "retrieval_time_ms": 0.4369790003693197,
+      "total_query_time_ms": 17.74979100082419
     },
     {
       "query_id": "qasper:1910.03891:52f7e42fe8f27d800d1189251dfec7446f0e1d3b",
@@ -5195,9 +5195,9 @@
         "qasper:1910.03891:12:0",
         "qasper:1910.03891:0:8",
         "qasper:1910.03891:9:2",
-        "qasper:1910.03891:5:3",
-        "qasper:1910.03891:0:3",
-        "qasper:1910.03891:0:2"
+        "qasper:1910.03891:9:0",
+        "qasper:1910.03891:9:1",
+        "qasper:1910.03891:5:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5213,9 +5213,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 12.992677999136504,
-      "retrieval_time_ms": 0.6981350015848875,
-      "total_query_time_ms": 13.690813000721391
+      "query_embedding_time_ms": 17.661647998465924,
+      "retrieval_time_ms": 0.8883390000846703,
+      "total_query_time_ms": 18.549986998550594
     },
     {
       "query_id": "qasper:1910.03891:00e6324ecd454f5d4b2a4b27fcf4104855ff8ee2",
@@ -5227,32 +5227,32 @@
       "retrieved_chunks": [
         "qasper:1910.03891:6:11",
         "qasper:1910.03891:6:3",
+        "qasper:1910.03891:12:0",
         "qasper:1910.03891:1:3",
         "qasper:1910.03891:13:0",
         "qasper:1910.03891:0:3",
+        "qasper:1910.03891:1:2",
+        "qasper:1910.03891:7:2",
         "qasper:1910.03891:9:1",
-        "qasper:1910.03891:0:6",
-        "qasper:1910.03891:12:0",
-        "qasper:1910.03891:11:0",
-        "qasper:1910.03891:9:0"
+        "qasper:1910.03891:7:4"
       ],
       "metrics": {
         "recall@1": 0.0,
         "precision@1": 0.0,
         "mrr@1": 0.0,
-        "recall@3": 0.0,
-        "precision@3": 0.0,
-        "mrr@3": 0.0,
-        "recall@5": 0.0,
-        "precision@5": 0.0,
-        "mrr@5": 0.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "mrr@3": 0.3333333333333333,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@5": 0.3333333333333333,
         "recall@10": 1.0,
         "precision@10": 0.1,
-        "mrr@10": 0.125
+        "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 9.049076998053351,
-      "retrieval_time_ms": 0.40202099989983253,
-      "total_query_time_ms": 9.451097997953184
+      "query_embedding_time_ms": 15.025947999674827,
+      "retrieval_time_ms": 0.7873379981901962,
+      "total_query_time_ms": 15.813285997865023
     },
     {
       "query_id": "qasper:1910.03891:aa0d67c2a1bc222d1f2d9e5d51824352da5bb6dc",
@@ -5270,10 +5270,10 @@
         "qasper:1910.03891:0:3",
         "qasper:1910.03891:13:0",
         "qasper:1910.03891:0:5",
+        "qasper:1910.03891:11:0",
         "qasper:1910.03891:0:2",
         "qasper:1910.03891:0:6",
-        "qasper:1910.03891:1:0",
-        "qasper:1910.03891:10:0"
+        "qasper:1910.03891:2:0"
       ],
       "metrics": {
         "recall@1": 0.3333333333333333,
@@ -5289,9 +5289,9 @@
         "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.384532000898616,
-      "retrieval_time_ms": 0.6560750007338356,
-      "total_query_time_ms": 11.040607001632452
+      "query_embedding_time_ms": 13.11590899786097,
+      "retrieval_time_ms": 0.7687489996897057,
+      "total_query_time_ms": 13.884657997550676
     },
     {
       "query_id": "qasper:1910.03891:cf0085c1d7bd9bc9932424e4aba4e6812d27f727",
@@ -5326,9 +5326,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 11.742040001990972,
-      "retrieval_time_ms": 0.5297740026435349,
-      "total_query_time_ms": 12.271814004634507
+      "query_embedding_time_ms": 12.88500300142914,
+      "retrieval_time_ms": 0.6680229998892173,
+      "total_query_time_ms": 13.553026001318358
     },
     {
       "query_id": "qasper:1910.03891:586b7470be91efe246c3507b05e30651ea6b9832",
@@ -5363,9 +5363,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 11.739713001588825,
-      "retrieval_time_ms": 0.692741999955615,
-      "total_query_time_ms": 12.43245500154444
+      "query_embedding_time_ms": 17.951328998606186,
+      "retrieval_time_ms": 0.9952500004146714,
+      "total_query_time_ms": 18.946578999020858
     },
     {
       "query_id": "qasper:1910.03891:31b20a4bab09450267dfa42884227103743e3426",
@@ -5382,9 +5382,9 @@
         "qasper:1910.03891:0:4",
         "qasper:1910.03891:9:1",
         "qasper:1910.03891:0:1",
+        "qasper:1910.03891:11:0",
         "qasper:1910.03891:0:5",
-        "qasper:1910.03891:8:0",
-        "qasper:1910.03891:7:1"
+        "qasper:1910.03891:8:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5400,9 +5400,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.604795999825,
-      "retrieval_time_ms": 0.5230249989836011,
-      "total_query_time_ms": 11.127820998808602
+      "query_embedding_time_ms": 14.719114999024896,
+      "retrieval_time_ms": 0.5700120018445887,
+      "total_query_time_ms": 15.289127000869485
     },
     {
       "query_id": "qasper:1910.06061:439af1232a012fc4d94ef2ffe305dd405bee3888",
@@ -5439,9 +5439,9 @@
         "precision@10": 0.3,
         "mrr@10": 0.16666666666666666
       },
-      "query_embedding_time_ms": 9.558088997437153,
-      "retrieval_time_ms": 0.35036899862461723,
-      "total_query_time_ms": 9.90845799606177
+      "query_embedding_time_ms": 11.902311998710502,
+      "retrieval_time_ms": 0.29845800236216746,
+      "total_query_time_ms": 12.20077000107267
     },
     {
       "query_id": "qasper:1910.06061:b6a6bdca6dee70f8fe6dd1cfe3bb2c5ff03b1605",
@@ -5476,9 +5476,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.164745999645675,
-      "retrieval_time_ms": 0.33512300069560297,
-      "total_query_time_ms": 10.499869000341278
+      "query_embedding_time_ms": 12.618903998372843,
+      "retrieval_time_ms": 0.34029900052701123,
+      "total_query_time_ms": 12.959202998899855
     },
     {
       "query_id": "qasper:1910.06061:8951fde01b1643fcb4b91e51f84e074ce3b69743",
@@ -5493,11 +5493,11 @@
         "qasper:1910.06061:10:0",
         "qasper:1910.06061:0:1",
         "qasper:1910.06061:1:0",
-        "qasper:1910.06061:5:3",
-        "qasper:1910.06061:8:2",
-        "qasper:1910.06061:5:1",
         "qasper:1910.06061:2:3",
-        "qasper:1910.06061:3:4"
+        "qasper:1910.06061:5:2",
+        "qasper:1910.06061:0:2",
+        "qasper:1910.06061:3:0",
+        "qasper:1910.06061:5:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5509,13 +5509,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.0,
-        "precision@10": 0.0,
-        "mrr@10": 0.0
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "mrr@10": 0.125
       },
-      "query_embedding_time_ms": 9.751794001203962,
-      "retrieval_time_ms": 0.2886479996959679,
-      "total_query_time_ms": 10.04044200089993
+      "query_embedding_time_ms": 13.575816999946255,
+      "retrieval_time_ms": 0.3086929973505903,
+      "total_query_time_ms": 13.884509997296846
     },
     {
       "query_id": "qasper:1910.08418:557d1874f736d9d487eb823fe8f6dab4b17c3c42",
@@ -5550,9 +5550,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.900490000291029,
-      "retrieval_time_ms": 0.4502650008362252,
-      "total_query_time_ms": 10.350755001127254
+      "query_embedding_time_ms": 15.014190001238603,
+      "retrieval_time_ms": 0.5815440017613582,
+      "total_query_time_ms": 15.595734002999961
     },
     {
       "query_id": "qasper:1910.08418:f41c401a4c6e1be768f8e68f774af3661c890ffd",
@@ -5567,11 +5567,11 @@
         "qasper:1910.08418:15:2",
         "qasper:1910.08418:12:0",
         "qasper:1910.08418:10:2",
+        "qasper:1910.08418:0:3",
         "qasper:1910.08418:16:1",
         "qasper:1910.08418:14:1",
         "qasper:1910.08418:9:0",
-        "qasper:1910.08418:11:1",
-        "qasper:1910.08418:0:2"
+        "qasper:1910.08418:11:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5587,9 +5587,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.063413999887416,
-      "retrieval_time_ms": 0.4709149980044458,
-      "total_query_time_ms": 10.534328997891862
+      "query_embedding_time_ms": 15.044465999380918,
+      "retrieval_time_ms": 0.5553980008699,
+      "total_query_time_ms": 15.599864000250818
     },
     {
       "query_id": "qasper:1910.08418:09cd7ae01fe97bba230c109d0234fee80a1f013b",
@@ -5603,12 +5603,12 @@
         "qasper:1910.08418:14:1",
         "qasper:1910.08418:16:1",
         "qasper:1910.08418:14:0",
+        "qasper:1910.08418:16:0",
+        "qasper:1910.08418:2:6",
         "qasper:1910.08418:2:4",
-        "qasper:1910.08418:0:1",
-        "qasper:1910.08418:1:0",
-        "qasper:1910.08418:3:1",
-        "qasper:1910.08418:0:3",
-        "qasper:1910.08418:9:0"
+        "qasper:1910.08418:7:1",
+        "qasper:1910.08418:10:4",
+        "qasper:1910.08418:1:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5624,9 +5624,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.714201998576755,
-      "retrieval_time_ms": 0.5636999994749203,
-      "total_query_time_ms": 10.277901998051675
+      "query_embedding_time_ms": 14.213763999578077,
+      "retrieval_time_ms": 0.6857520020275842,
+      "total_query_time_ms": 14.899516001605662
     },
     {
       "query_id": "qasper:1910.08418:be3e020ba84bc53dfb90b8acaf549004b66e31e2",
@@ -5661,9 +5661,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.344410002086079,
-      "retrieval_time_ms": 0.400099997932557,
-      "total_query_time_ms": 9.744510000018636
+      "query_embedding_time_ms": 13.539805000618799,
+      "retrieval_time_ms": 0.5708950011467095,
+      "total_query_time_ms": 14.110700001765508
     },
     {
       "query_id": "qasper:1910.09295:50e3fd6778dadf8ec0ff589aa8b18c61bdcacd41",
@@ -5677,12 +5677,12 @@
         "qasper:1910.09295:8:2",
         "qasper:1910.09295:0:3",
         "qasper:1910.09295:0:4",
-        "qasper:1910.09295:15:1",
-        "qasper:1910.09295:7:2",
-        "qasper:1910.09295:8:1",
-        "qasper:1910.09295:0:6",
+        "qasper:1910.09295:13:3",
         "qasper:1910.09295:22:0",
-        "qasper:1910.09295:7:0"
+        "qasper:1910.09295:19:0",
+        "qasper:1910.09295:15:1",
+        "qasper:1910.09295:19:3",
+        "qasper:1910.09295:23:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5698,9 +5698,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.667825001088204,
-      "retrieval_time_ms": 0.41580299875931814,
-      "total_query_time_ms": 10.083627999847522
+      "query_embedding_time_ms": 13.362716999836266,
+      "retrieval_time_ms": 0.5410440026025753,
+      "total_query_time_ms": 13.903761002438841
     },
     {
       "query_id": "qasper:1910.09295:c5980fe1a0c53bce1502cc674c8a2ed8c311f936",
@@ -5718,8 +5718,8 @@
         "qasper:1910.09295:12:0",
         "qasper:1910.09295:10:1",
         "qasper:1910.09295:7:0",
-        "qasper:1910.09295:4:2",
-        "qasper:1910.09295:10:2"
+        "qasper:1910.09295:10:2",
+        "qasper:1910.09295:11:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5735,9 +5735,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.125
       },
-      "query_embedding_time_ms": 12.526442998932907,
-      "retrieval_time_ms": 0.9617440009606071,
-      "total_query_time_ms": 13.488186999893514
+      "query_embedding_time_ms": 14.558261002093786,
+      "retrieval_time_ms": 0.8831289997033309,
+      "total_query_time_ms": 15.441390001797117
     },
     {
       "query_id": "qasper:1910.09295:7d3c036ec514d9c09c612a214498fc99bf163752",
@@ -5754,9 +5754,9 @@
         "qasper:1910.09295:7:0",
         "qasper:1910.09295:0:3",
         "qasper:1910.09295:0:1",
-        "qasper:1910.09295:7:1",
-        "qasper:1910.09295:8:2",
-        "qasper:1910.09295:13:3"
+        "qasper:1910.09295:4:2",
+        "qasper:1910.09295:19:2",
+        "qasper:1910.09295:3:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5772,9 +5772,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 12.609910998435225,
-      "retrieval_time_ms": 0.6050709998817183,
-      "total_query_time_ms": 13.214981998316944
+      "query_embedding_time_ms": 14.522081997711211,
+      "retrieval_time_ms": 0.7926339967525564,
+      "total_query_time_ms": 15.314715994463768
     },
     {
       "query_id": "qasper:1910.09295:ef7b62a705f887326b7ebacbd62567ee1f2129b3",
@@ -5790,11 +5790,11 @@
         "qasper:1910.09295:18:1",
         "qasper:1910.09295:23:0",
         "qasper:1910.09295:17:0",
+        "qasper:1910.09295:17:2",
         "qasper:1910.09295:13:0",
-        "qasper:1910.09295:18:0",
         "qasper:1910.09295:7:0",
-        "qasper:1910.09295:20:0",
-        "qasper:1910.09295:8:2"
+        "qasper:1910.09295:16:0",
+        "qasper:1910.09295:18:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5810,9 +5810,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 12.13482599996496,
-      "retrieval_time_ms": 0.5589270003838465,
-      "total_query_time_ms": 12.693753000348806
+      "query_embedding_time_ms": 16.616167999018217,
+      "retrieval_time_ms": 0.6487950013251975,
+      "total_query_time_ms": 17.264963000343414
     },
     {
       "query_id": "qasper:1910.11491:be7b375b22d95d1f6c68c48f57ea87bf82c72123",
@@ -5847,9 +5847,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.730016998422798,
-      "retrieval_time_ms": 0.3198019985575229,
-      "total_query_time_ms": 11.04981899698032
+      "query_embedding_time_ms": 14.398449999134755,
+      "retrieval_time_ms": 0.34996399699593894,
+      "total_query_time_ms": 14.748413996130694
     },
     {
       "query_id": "qasper:1910.11491:c4b5cc2988a2b91534394a3a0665b0c769b598bb",
@@ -5868,8 +5868,8 @@
         "qasper:1910.11491:8:0",
         "qasper:1910.11491:1:3",
         "qasper:1910.11491:4:0",
-        "qasper:1910.11491:3:1",
-        "qasper:1910.11491:4:2"
+        "qasper:1910.11491:7:0",
+        "qasper:1910.11491:3:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5885,9 +5885,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.184476999711478,
-      "retrieval_time_ms": 0.36335700133349746,
-      "total_query_time_ms": 10.547834001044976
+      "query_embedding_time_ms": 15.653507001843536,
+      "retrieval_time_ms": 0.3440870023041498,
+      "total_query_time_ms": 15.997594004147686
     },
     {
       "query_id": "qasper:1910.11768:ba61ed892b4f7930430389e80a0c8e3b701c8e5d",
@@ -5905,9 +5905,9 @@
         "qasper:1910.11768:11:1",
         "qasper:1910.11768:11:4",
         "qasper:1910.11768:4:0",
+        "qasper:1910.11768:4:1",
         "qasper:1910.11768:11:3",
-        "qasper:1910.11768:9:3",
-        "qasper:1910.11768:8:3"
+        "qasper:1910.11768:9:3"
       ],
       "metrics": {
         "recall@1": 0.5,
@@ -5923,9 +5923,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.896764000790427,
-      "retrieval_time_ms": 0.5758929983130656,
-      "total_query_time_ms": 11.472656999103492
+      "query_embedding_time_ms": 13.952428998891264,
+      "retrieval_time_ms": 0.4933829986839555,
+      "total_query_time_ms": 14.44581199757522
     },
     {
       "query_id": "qasper:1910.11768:6a566095e25cbb56330456d7a1f3471693817712",
@@ -5942,9 +5942,9 @@
         "qasper:1910.11768:10:1",
         "qasper:1910.11768:2:2",
         "qasper:1910.11768:1:0",
+        "qasper:1910.11768:8:9",
         "qasper:1910.11768:0:4",
-        "qasper:1910.11768:9:0",
-        "qasper:1910.11768:9:3"
+        "qasper:1910.11768:8:11"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5956,13 +5956,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.0,
-        "precision@10": 0.0,
-        "mrr@10": 0.0
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "mrr@10": 0.1
       },
-      "query_embedding_time_ms": 11.63448900115327,
-      "retrieval_time_ms": 0.5485830006364267,
-      "total_query_time_ms": 12.183072001789697
+      "query_embedding_time_ms": 15.224726001179079,
+      "retrieval_time_ms": 0.6183229997986928,
+      "total_query_time_ms": 15.843049000977771
     },
     {
       "query_id": "qasper:1910.11768:56c6ff65c64ca85951fdea54d6b096f28393c128",
@@ -5977,12 +5977,12 @@
         "qasper:1910.11768:0:6",
         "qasper:1910.11768:0:0",
         "qasper:1910.11768:1:1",
-        "qasper:1910.11768:3:5",
-        "qasper:1910.11768:0:4",
-        "qasper:1910.11768:10:6",
-        "qasper:1910.11768:11:5",
         "qasper:1910.11768:1:0",
-        "qasper:1910.11768:10:1"
+        "qasper:1910.11768:9:0",
+        "qasper:1910.11768:0:4",
+        "qasper:1910.11768:9:2",
+        "qasper:1910.11768:11:2",
+        "qasper:1910.11768:4:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -5998,9 +5998,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.809739000047557,
-      "retrieval_time_ms": 0.4720659999293275,
-      "total_query_time_ms": 10.281804999976885
+      "query_embedding_time_ms": 13.46958200156223,
+      "retrieval_time_ms": 0.43040500167990103,
+      "total_query_time_ms": 13.899987003242131
     },
     {
       "query_id": "qasper:1910.11768:356e462f7966e30665a387ed7a9ad2e830479da6",
@@ -6017,10 +6017,10 @@
         "qasper:1910.11768:11:3",
         "qasper:1910.11768:6:0",
         "qasper:1910.11768:1:2",
+        "qasper:1910.11768:9:0",
         "qasper:1910.11768:4:0",
-        "qasper:1910.11768:0:2",
         "qasper:1910.11768:9:2",
-        "qasper:1910.11768:5:0"
+        "qasper:1910.11768:11:4"
       ],
       "metrics": {
         "recall@1": 0.5,
@@ -6036,9 +6036,9 @@
         "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.001280999858864,
-      "retrieval_time_ms": 0.44671200157608837,
-      "total_query_time_ms": 10.447993001434952
+      "query_embedding_time_ms": 13.688579001609469,
+      "retrieval_time_ms": 0.4217989990138449,
+      "total_query_time_ms": 14.110378000623314
     },
     {
       "query_id": "qasper:1911.00069:f6496b8d09911cdf3a9b72aec0b0be6232a6dba1",
@@ -6053,13 +6053,13 @@
         "qasper:1911.00069:6:2",
         "qasper:1911.00069:1:0",
         "qasper:1911.00069:17:8",
+        "qasper:1911.00069:0:2",
         "qasper:1911.00069:21:2",
+        "qasper:1911.00069:20:2",
         "qasper:1911.00069:0:5",
         "qasper:1911.00069:21:1",
         "qasper:1911.00069:21:0",
-        "qasper:1911.00069:17:2",
-        "qasper:1911.00069:0:6",
-        "qasper:1911.00069:20:0"
+        "qasper:1911.00069:17:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -6070,14 +6070,14 @@
         "mrr@3": 0.0,
         "recall@5": 0.3333333333333333,
         "precision@5": 0.2,
-        "mrr@5": 0.25,
+        "mrr@5": 0.2,
         "recall@10": 0.3333333333333333,
         "precision@10": 0.1,
-        "mrr@10": 0.25
+        "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 10.024423001596006,
-      "retrieval_time_ms": 0.6119339996075723,
-      "total_query_time_ms": 10.636357001203578
+      "query_embedding_time_ms": 13.567971000156831,
+      "retrieval_time_ms": 0.758707999921171,
+      "total_query_time_ms": 14.326679000078002
     },
     {
       "query_id": "qasper:1911.00069:5c90e1ed208911dbcae7e760a553e912f8c237a5",
@@ -6092,12 +6092,12 @@
         "qasper:1911.00069:19:0",
         "qasper:1911.00069:17:7",
         "qasper:1911.00069:0:7",
-        "qasper:1911.00069:16:0",
-        "qasper:1911.00069:19:1",
         "qasper:1911.00069:0:8",
-        "qasper:1911.00069:16:1",
-        "qasper:1911.00069:20:1",
-        "qasper:1911.00069:24:0"
+        "qasper:1911.00069:19:1",
+        "qasper:1911.00069:24:0",
+        "qasper:1911.00069:10:0",
+        "qasper:1911.00069:15:0",
+        "qasper:1911.00069:21:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -6106,16 +6106,16 @@
         "recall@3": 0.0,
         "precision@3": 0.0,
         "mrr@3": 0.0,
-        "recall@5": 0.5,
-        "precision@5": 0.2,
-        "mrr@5": 0.2,
-        "recall@10": 1.0,
-        "precision@10": 0.2,
-        "mrr@10": 0.2
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "mrr@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.005996002291795,
-      "retrieval_time_ms": 0.6147439999040216,
-      "total_query_time_ms": 10.620740002195816
+      "query_embedding_time_ms": 14.879610000207322,
+      "retrieval_time_ms": 0.5791119983769022,
+      "total_query_time_ms": 15.458721998584224
     },
     {
       "query_id": "qasper:1911.00069:3c3b4797e2b21e2c31cf117ad9e52f327721790f",
@@ -6133,9 +6133,9 @@
         "qasper:1911.00069:21:2",
         "qasper:1911.00069:6:1",
         "qasper:1911.00069:4:0",
-        "qasper:1911.00069:16:1",
-        "qasper:1911.00069:3:0",
-        "qasper:1911.00069:0:3"
+        "qasper:1911.00069:16:0",
+        "qasper:1911.00069:19:0",
+        "qasper:1911.00069:16:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -6147,13 +6147,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.5,
-        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
         "mrr@10": 0.125
       },
-      "query_embedding_time_ms": 10.814604996994603,
-      "retrieval_time_ms": 0.45967299956828356,
-      "total_query_time_ms": 11.274277996562887
+      "query_embedding_time_ms": 15.365283001301577,
+      "retrieval_time_ms": 0.589717998082051,
+      "total_query_time_ms": 15.955000999383628
     },
     {
       "query_id": "qasper:1911.00069:a7d72f308444616a0befc8db7ad388b3216e2143",
@@ -6169,12 +6169,12 @@
         "qasper:1911.00069:17:5",
         "qasper:1911.00069:10:0",
         "qasper:1911.00069:0:7",
+        "qasper:1911.00069:0:0",
         "qasper:1911.00069:17:7",
         "qasper:1911.00069:0:2",
-        "qasper:1911.00069:16:1",
-        "qasper:1911.00069:16:0",
-        "qasper:1911.00069:0:0",
-        "qasper:1911.00069:15:0"
+        "qasper:1911.00069:21:0",
+        "qasper:1911.00069:24:0",
+        "qasper:1911.00069:19:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -6186,13 +6186,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 1.0,
-        "precision@10": 0.3,
-        "mrr@10": 0.14285714285714285
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.102535998157691,
-      "retrieval_time_ms": 0.4472370019357186,
-      "total_query_time_ms": 10.54977300009341
+      "query_embedding_time_ms": 11.567399000341538,
+      "retrieval_time_ms": 0.6033480021869764,
+      "total_query_time_ms": 12.170747002528515
     },
     {
       "query_id": "qasper:1911.03270:994ac7aa662d16ea64b86510fcf9efa13d17b478",
@@ -6227,9 +6227,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.14285714285714285
       },
-      "query_embedding_time_ms": 11.941274999117013,
-      "retrieval_time_ms": 0.6335920006677043,
-      "total_query_time_ms": 12.574866999784717
+      "query_embedding_time_ms": 14.888720997987548,
+      "retrieval_time_ms": 0.6073430013202596,
+      "total_query_time_ms": 15.496063999307808
     },
     {
       "query_id": "qasper:1911.03270:9282cf80265a914a13053ab23b77d1a8ed71db1b",
@@ -6245,10 +6245,10 @@
         "qasper:1911.03270:0:1",
         "qasper:1911.03270:9:1",
         "qasper:1911.03270:12:1",
-        "qasper:1911.03270:10:4",
-        "qasper:1911.03270:4:12",
         "qasper:1911.03270:8:1",
-        "qasper:1911.03270:3:1"
+        "qasper:1911.03270:16:0",
+        "qasper:1911.03270:4:11",
+        "qasper:1911.03270:10:4"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -6262,11 +6262,11 @@
         "mrr@5": 0.0,
         "recall@10": 1.0,
         "precision@10": 0.1,
-        "mrr@10": 0.1111111111111111
+        "mrr@10": 0.14285714285714285
       },
-      "query_embedding_time_ms": 11.442119997809641,
-      "retrieval_time_ms": 0.6808979997003917,
-      "total_query_time_ms": 12.123017997510033
+      "query_embedding_time_ms": 12.38213200122118,
+      "retrieval_time_ms": 0.9487890019954648,
+      "total_query_time_ms": 13.330921003216645
     },
     {
       "query_id": "qasper:1911.03597:b44ce9aae8b1479820555b99ce234443168dc1fe",
@@ -6301,9 +6301,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.539123002876295,
-      "retrieval_time_ms": 0.5591389999608509,
-      "total_query_time_ms": 12.098262002837146
+      "query_embedding_time_ms": 13.812174001941457,
+      "retrieval_time_ms": 0.6436660005419981,
+      "total_query_time_ms": 14.455840002483455
     },
     {
       "query_id": "qasper:1911.03597:b9c0049a7a5639c33efdb6178c2594b8efdefabb",
@@ -6340,9 +6340,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.96097900174209,
-      "retrieval_time_ms": 0.49107599988928996,
-      "total_query_time_ms": 12.45205500163138
+      "query_embedding_time_ms": 14.29178100079298,
+      "retrieval_time_ms": 0.6741580000380054,
+      "total_query_time_ms": 14.965939000830986
     },
     {
       "query_id": "qasper:1911.07228:f46a907360d75ad566620e7f6bf7746497b6e4a9",
@@ -6362,8 +6362,8 @@
         "qasper:1911.07228:2:1",
         "qasper:1911.07228:5:1",
         "qasper:1911.07228:0:11",
-        "qasper:1911.07228:2:4",
-        "qasper:1911.07228:8:4"
+        "qasper:1911.07228:2:10",
+        "qasper:1911.07228:8:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -6379,9 +6379,9 @@
         "precision@10": 0.3,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 10.505744998226874,
-      "retrieval_time_ms": 0.5528399997274391,
-      "total_query_time_ms": 11.058584997954313
+      "query_embedding_time_ms": 16.687520997948013,
+      "retrieval_time_ms": 0.5452190016512759,
+      "total_query_time_ms": 17.23273999959929
     },
     {
       "query_id": "qasper:1911.07228:79d999bdf8a343ce5b2739db3833661a1deab742",
@@ -6400,7 +6400,7 @@
         "qasper:1911.07228:2:1",
         "qasper:1911.07228:2:11",
         "qasper:1911.07228:2:22",
-        "qasper:1911.07228:2:14"
+        "qasper:1911.07228:0:10"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -6416,9 +6416,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 11.809166997409193,
-      "retrieval_time_ms": 0.8132629991450813,
-      "total_query_time_ms": 12.622429996554274
+      "query_embedding_time_ms": 15.094029000465525,
+      "retrieval_time_ms": 0.8704209976713173,
+      "total_query_time_ms": 15.964449998136843
     },
     {
       "query_id": "qasper:1911.07228:71d59c36225b5ee80af11d3568bdad7425f17b0c",
@@ -6453,9 +6453,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 12.442811999790138,
-      "retrieval_time_ms": 0.7397250010399148,
-      "total_query_time_ms": 13.182537000830052
+      "query_embedding_time_ms": 15.843860001041321,
+      "retrieval_time_ms": 0.7332679997489322,
+      "total_query_time_ms": 16.577128000790253
     },
     {
       "query_id": "qasper:1911.08915:3103502cf07726d3eeda34f31c0bdf1fc0ae964e",
@@ -6490,9 +6490,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.146965000079945,
-      "retrieval_time_ms": 0.48843400145415217,
-      "total_query_time_ms": 11.635399001534097
+      "query_embedding_time_ms": 15.164434000325855,
+      "retrieval_time_ms": 0.7139330009522382,
+      "total_query_time_ms": 15.878367001278093
     },
     {
       "query_id": "qasper:1911.09419:6852217163ea678f2009d4726cb6bd03cf6a8f78",
@@ -6528,9 +6528,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 11.490718999993987,
-      "retrieval_time_ms": 0.5855650015291758,
-      "total_query_time_ms": 12.076284001523163
+      "query_embedding_time_ms": 15.140113999223104,
+      "retrieval_time_ms": 0.9807149981497787,
+      "total_query_time_ms": 16.120828997372882
     },
     {
       "query_id": "qasper:1911.09419:cd1ad7e18d8eef8f67224ce47f3feec02718ea1a",
@@ -6548,8 +6548,8 @@
         "qasper:1911.09419:9:0",
         "qasper:1911.09419:2:4",
         "qasper:1911.09419:2:3",
-        "qasper:1911.09419:0:5",
-        "qasper:1911.09419:0:3"
+        "qasper:1911.09419:10:4",
+        "qasper:1911.09419:15:0"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -6565,9 +6565,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.680444000172429,
-      "retrieval_time_ms": 0.6642020016442984,
-      "total_query_time_ms": 11.344646001816727
+      "query_embedding_time_ms": 13.696943999093492,
+      "retrieval_time_ms": 0.9495330014033243,
+      "total_query_time_ms": 14.646477000496816
     },
     {
       "query_id": "qasper:1911.09419:9c9e90ceaba33242342a5ae7568e89fe660270d5",
@@ -6586,9 +6586,9 @@
         "qasper:1911.09419:12:1",
         "qasper:1911.09419:10:4",
         "qasper:1911.09419:10:2",
-        "qasper:1911.09419:6:14",
-        "qasper:1911.09419:13:1",
-        "qasper:1911.09419:15:0"
+        "qasper:1911.09419:2:5",
+        "qasper:1911.09419:2:4",
+        "qasper:1911.09419:13:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -6604,9 +6604,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.16666666666666666
       },
-      "query_embedding_time_ms": 10.895119998167502,
-      "retrieval_time_ms": 0.8264909993158653,
-      "total_query_time_ms": 11.721610997483367
+      "query_embedding_time_ms": 14.147623998724157,
+      "retrieval_time_ms": 0.9036190022015944,
+      "total_query_time_ms": 15.051243000925751
     },
     {
       "query_id": "qasper:1911.09419:2a058f8f6bd6f8e80e8452e1dba9f8db5e3c7de8",
@@ -6624,8 +6624,8 @@
         "qasper:1911.09419:11:6",
         "qasper:1911.09419:19:0",
         "qasper:1911.09419:12:2",
-        "qasper:1911.09419:6:7",
-        "qasper:1911.09419:3:0"
+        "qasper:1911.09419:11:3",
+        "qasper:1911.09419:2:5"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -6641,9 +6641,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.828933998505818,
-      "retrieval_time_ms": 0.5767259972344618,
-      "total_query_time_ms": 10.40565999574028
+      "query_embedding_time_ms": 12.964295001438586,
+      "retrieval_time_ms": 0.5724129987356719,
+      "total_query_time_ms": 13.536708000174258
     },
     {
       "query_id": "qasper:1911.13087:eb5ed1dd26fd9adb587d29225c7951a476c6ec28",
@@ -6656,13 +6656,13 @@
         "qasper:1911.13087:5:0",
         "qasper:1911.13087:2:0",
         "qasper:1911.13087:6:0",
-        "qasper:1911.13087:2:1",
-        "qasper:1911.13087:5:2",
-        "qasper:1911.13087:5:6",
         "qasper:1911.13087:7:0",
-        "qasper:1911.13087:5:5",
+        "qasper:1911.13087:2:1",
+        "qasper:1911.13087:9:0",
+        "qasper:1911.13087:3:10",
         "qasper:1911.13087:10:0",
-        "qasper:1911.13087:5:3"
+        "qasper:1911.13087:8:0",
+        "qasper:1911.13087:0:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -6674,13 +6674,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.0,
-        "precision@10": 0.0,
-        "mrr@10": 0.0
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "mrr@10": 0.16666666666666666
       },
-      "query_embedding_time_ms": 10.049401000287617,
-      "retrieval_time_ms": 0.4290489996492397,
-      "total_query_time_ms": 10.478449999936856
+      "query_embedding_time_ms": 13.260985997476382,
+      "retrieval_time_ms": 0.4829560020880308,
+      "total_query_time_ms": 13.743941999564413
     },
     {
       "query_id": "qasper:1911.13087:0828cfcf0e9e02834cc5f279a98e277d9138ffd9",
@@ -6715,9 +6715,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 12.2841909978888,
-      "retrieval_time_ms": 0.413440000556875,
-      "total_query_time_ms": 12.697630998445675
+      "query_embedding_time_ms": 16.587622001679847,
+      "retrieval_time_ms": 1.3138369977241382,
+      "total_query_time_ms": 17.901458999403985
     },
     {
       "query_id": "qasper:1911.13087:7b2de0109b68f78afa9e6190c82ca9ffaf62f9bd",
@@ -6752,9 +6752,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 12.90732699999353,
-      "retrieval_time_ms": 0.3719810010807123,
-      "total_query_time_ms": 13.279308001074241
+      "query_embedding_time_ms": 13.98064399836585,
+      "retrieval_time_ms": 1.0167360014747828,
+      "total_query_time_ms": 14.997379999840632
     },
     {
       "query_id": "qasper:1911.13087:3f3c09c1fd542c1d9acf197957c66b79ea1baf6e",
@@ -6789,9 +6789,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 8.887673997378442,
-      "retrieval_time_ms": 0.2694450013223104,
-      "total_query_time_ms": 9.157118998700753
+      "query_embedding_time_ms": 14.12850699853152,
+      "retrieval_time_ms": 0.9617940013413318,
+      "total_query_time_ms": 15.090300999872852
     },
     {
       "query_id": "qasper:1911.13087:0a82534ec6e294ab952103f11f56fd99137adc1f",
@@ -6826,9 +6826,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.1
       },
-      "query_embedding_time_ms": 10.39362300070934,
-      "retrieval_time_ms": 0.37608899947372265,
-      "total_query_time_ms": 10.769712000183063
+      "query_embedding_time_ms": 16.481045000546146,
+      "retrieval_time_ms": 0.372681999579072,
+      "total_query_time_ms": 16.853727000125218
     },
     {
       "query_id": "qasper:1912.02761:2cc42d14c8c927939a6b8d06f4fdee0913042416",
@@ -6863,9 +6863,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.981323997839354,
-      "retrieval_time_ms": 0.4077689991390798,
-      "total_query_time_ms": 11.389092996978434
+      "query_embedding_time_ms": 15.636524000001373,
+      "retrieval_time_ms": 0.4510159997153096,
+      "total_query_time_ms": 16.087539999716682
     },
     {
       "query_id": "qasper:1912.06670:7f452eb145d486c15ac4d1107fc914e48ebba60f",
@@ -6900,9 +6900,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.387095000623958,
-      "retrieval_time_ms": 0.42863499766099267,
-      "total_query_time_ms": 10.81572999828495
+      "query_embedding_time_ms": 17.247812000277918,
+      "retrieval_time_ms": 0.3637080008047633,
+      "total_query_time_ms": 17.61152000108268
     },
     {
       "query_id": "qasper:1912.06670:bb71a638668a21c2d446b44cbf51676c839658f7",
@@ -6938,9 +6938,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 11.65373200274189,
-      "retrieval_time_ms": 0.4330709998612292,
-      "total_query_time_ms": 12.08680300260312
+      "query_embedding_time_ms": 14.456698001595214,
+      "retrieval_time_ms": 0.3877579983964097,
+      "total_query_time_ms": 14.844455999991624
     },
     {
       "query_id": "qasper:1912.06670:5fa464a158dc8abf7cef8ca7d42a7080670c1edd",
@@ -6976,9 +6976,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.71926499955589,
-      "retrieval_time_ms": 0.4276469990145415,
-      "total_query_time_ms": 12.146911998570431
+      "query_embedding_time_ms": 15.265125999576412,
+      "retrieval_time_ms": 0.5483799977810122,
+      "total_query_time_ms": 15.813505997357424
     },
     {
       "query_id": "qasper:1912.07976:10ddac87daf153cf674589cc1c64a795907d5d9a",
@@ -6993,11 +6993,11 @@
         "qasper:1912.07976:18:8",
         "qasper:1912.07976:19:0",
         "qasper:1912.07976:23:1",
+        "qasper:1912.07976:0:8",
         "qasper:1912.07976:22:1",
         "qasper:1912.07976:17:0",
-        "qasper:1912.07976:16:0",
-        "qasper:1912.07976:12:0",
-        "qasper:1912.07976:0:8"
+        "qasper:1912.07976:23:0",
+        "qasper:1912.07976:25:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7013,9 +7013,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 12.195706000056816,
-      "retrieval_time_ms": 1.251080000656657,
-      "total_query_time_ms": 13.446786000713473
+      "query_embedding_time_ms": 19.391426001675427,
+      "retrieval_time_ms": 1.1048630003642756,
+      "total_query_time_ms": 20.496289002039703
     },
     {
       "query_id": "qasper:1912.07976:6cd874c4ae8e70f3c98c7176191c13a7decfbc45",
@@ -7035,7 +7035,7 @@
         "qasper:1912.07976:22:1",
         "qasper:1912.07976:0:9",
         "qasper:1912.07976:25:2",
-        "qasper:1912.07976:22:2"
+        "qasper:1912.07976:26:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7047,13 +7047,13 @@
         "recall@5": 0.5,
         "precision@5": 0.2,
         "mrr@5": 0.5,
-        "recall@10": 1.0,
-        "precision@10": 0.2,
+        "recall@10": 0.5,
+        "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.891271999047603,
-      "retrieval_time_ms": 0.8934280012908857,
-      "total_query_time_ms": 12.78470000033849
+      "query_embedding_time_ms": 17.80183599839802,
+      "retrieval_time_ms": 1.0200040014751721,
+      "total_query_time_ms": 18.82183999987319
     },
     {
       "query_id": "qasper:1912.07976:b807dd3d42251615b881632caa5e331e2203d269",
@@ -7088,9 +7088,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 12.849408001784468,
-      "retrieval_time_ms": 0.91184199845884,
-      "total_query_time_ms": 13.761250000243308
+      "query_embedding_time_ms": 18.7486139984685,
+      "retrieval_time_ms": 1.0553899992373772,
+      "total_query_time_ms": 19.804003997705877
     },
     {
       "query_id": "qasper:1912.07976:d39c911bf2479fdb7af339b59acb32073242fab3",
@@ -7108,8 +7108,8 @@
         "qasper:1912.07976:25:1",
         "qasper:1912.07976:19:0",
         "qasper:1912.07976:25:0",
-        "qasper:1912.07976:13:0",
-        "qasper:1912.07976:25:2"
+        "qasper:1912.07976:26:0",
+        "qasper:1912.07976:18:10"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7125,9 +7125,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 13.929389999248087,
-      "retrieval_time_ms": 0.7549150031991303,
-      "total_query_time_ms": 14.684305002447218
+      "query_embedding_time_ms": 16.450458999315742,
+      "retrieval_time_ms": 1.143479999882402,
+      "total_query_time_ms": 17.593938999198144
     },
     {
       "query_id": "qasper:1912.08320:53807f435d33fe5ce65f5e7bda7f77712194f6ab",
@@ -7147,7 +7147,7 @@
         "qasper:1912.08320:11:0",
         "qasper:1912.08320:9:0",
         "qasper:1912.08320:26:3",
-        "qasper:1912.08320:26:2"
+        "qasper:1912.08320:12:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7163,9 +7163,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 11.431063001509756,
-      "retrieval_time_ms": 1.5777469998283777,
-      "total_query_time_ms": 13.008810001338134
+      "query_embedding_time_ms": 18.019114999333397,
+      "retrieval_time_ms": 1.395626000885386,
+      "total_query_time_ms": 19.414741000218783
     },
     {
       "query_id": "qasper:1912.08320:2ec9c1590c96f17a66c7d4eb95dc5d3a447cb973",
@@ -7200,9 +7200,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.830877999978838,
-      "retrieval_time_ms": 1.0074749989144038,
-      "total_query_time_ms": 11.838352998893242
+      "query_embedding_time_ms": 16.409461000876036,
+      "retrieval_time_ms": 1.2799739997717552,
+      "total_query_time_ms": 17.68943500064779
     },
     {
       "query_id": "qasper:1912.08320:208e667982160cfbce49ef49ad96f6ab094292ac",
@@ -7237,9 +7237,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.4921740021382,
-      "retrieval_time_ms": 1.0013860010076314,
-      "total_query_time_ms": 11.49356000314583
+      "query_embedding_time_ms": 17.06723399911425,
+      "retrieval_time_ms": 1.357008997729281,
+      "total_query_time_ms": 18.42424299684353
     },
     {
       "query_id": "qasper:1912.08320:35eb8464e934a2769debe14148667c61bf1da243",
@@ -7258,8 +7258,8 @@
         "qasper:1912.08320:27:2",
         "qasper:1912.08320:3:0",
         "qasper:1912.08320:32:5",
-        "qasper:1912.08320:9:0",
-        "qasper:1912.08320:26:4"
+        "qasper:1912.08320:32:3",
+        "qasper:1912.08320:26:3"
       ],
       "metrics": {
         "recall@1": 0.5,
@@ -7275,9 +7275,9 @@
         "precision@10": 0.2,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.830050003278302,
-      "retrieval_time_ms": 1.237502001458779,
-      "total_query_time_ms": 12.067552004737081
+      "query_embedding_time_ms": 16.824653001094703,
+      "retrieval_time_ms": 1.7494849998911377,
+      "total_query_time_ms": 18.57413800098584
     },
     {
       "query_id": "qasper:2001.05467:a09633584df1e4b9577876f35e38b37fdd83fa63",
@@ -7312,9 +7312,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 10.171578000154113,
-      "retrieval_time_ms": 0.43232800089754164,
-      "total_query_time_ms": 10.603906001051655
+      "query_embedding_time_ms": 18.75587600079598,
+      "retrieval_time_ms": 0.40650099981576204,
+      "total_query_time_ms": 19.16237700061174
     },
     {
       "query_id": "qasper:2001.05467:58edc6ed7d6966715022179ab63137c782105eaf",
@@ -7349,9 +7349,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.265176002372755,
-      "retrieval_time_ms": 0.4047370020998642,
-      "total_query_time_ms": 9.669913004472619
+      "query_embedding_time_ms": 15.142967997235246,
+      "retrieval_time_ms": 0.4171779983153101,
+      "total_query_time_ms": 15.560145995550556
     },
     {
       "query_id": "qasper:2001.06286:589be705a5cc73a23f30decba23ce58ec39d313b",
@@ -7386,9 +7386,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.16666666666666666
       },
-      "query_embedding_time_ms": 8.2914089980477,
-      "retrieval_time_ms": 0.27669300106936134,
-      "total_query_time_ms": 8.568101999117061
+      "query_embedding_time_ms": 16.106249997392297,
+      "retrieval_time_ms": 0.3770830007852055,
+      "total_query_time_ms": 16.483332998177502
     },
     {
       "query_id": "qasper:2001.06286:6e962f1f23061f738f651177346b38fd440ff480",
@@ -7404,10 +7404,10 @@
         "qasper:2001.06286:5:0",
         "qasper:2001.06286:0:0",
         "qasper:2001.06286:1:2",
+        "qasper:2001.06286:8:0",
         "qasper:2001.06286:1:4",
         "qasper:2001.06286:6:1",
-        "qasper:2001.06286:9:0",
-        "qasper:2001.06286:3:0"
+        "qasper:2001.06286:9:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7423,9 +7423,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 8.608896998339333,
-      "retrieval_time_ms": 0.3339299983053934,
-      "total_query_time_ms": 8.942826996644726
+      "query_embedding_time_ms": 13.318641998921521,
+      "retrieval_time_ms": 0.45286699969437905,
+      "total_query_time_ms": 13.7715089986159
     },
     {
       "query_id": "qasper:2001.06286:594a6bf37eab64a16c6a05c365acc100e38fcff1",
@@ -7460,9 +7460,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 8.504945002641762,
-      "retrieval_time_ms": 0.300539999443572,
-      "total_query_time_ms": 8.805485002085334
+      "query_embedding_time_ms": 13.819130999763729,
+      "retrieval_time_ms": 0.40598000123281963,
+      "total_query_time_ms": 14.225111000996549
     },
     {
       "query_id": "qasper:2001.09899:bf25a202ac713a34e09bf599b3601058d9cace46",
@@ -7479,9 +7479,9 @@
         "qasper:2001.09899:2:19",
         "qasper:2001.09899:2:5",
         "qasper:2001.09899:2:12",
-        "qasper:2001.09899:2:14",
-        "qasper:2001.09899:6:3",
-        "qasper:2001.09899:2:15"
+        "qasper:2001.09899:1:0",
+        "qasper:2001.09899:0:3",
+        "qasper:2001.09899:6:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7497,9 +7497,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 8.643233999464428,
-      "retrieval_time_ms": 0.5615109985228628,
-      "total_query_time_ms": 9.20474499798729
+      "query_embedding_time_ms": 18.310949999431614,
+      "retrieval_time_ms": 0.772624000092037,
+      "total_query_time_ms": 19.08357399952365
     },
     {
       "query_id": "qasper:2001.09899:abebf9c8c9cf70ae222ecb1d3cabf8115b9fc8ac",
@@ -7517,8 +7517,8 @@
         "qasper:2001.09899:5:4",
         "qasper:2001.09899:5:2",
         "qasper:2001.09899:8:2",
-        "qasper:2001.09899:5:0",
-        "qasper:2001.09899:5:3"
+        "qasper:2001.09899:6:0",
+        "qasper:2001.09899:5:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7534,9 +7534,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 8.109147001960082,
-      "retrieval_time_ms": 0.3737940023711417,
-      "total_query_time_ms": 8.482941004331224
+      "query_embedding_time_ms": 11.883477000083076,
+      "retrieval_time_ms": 0.5616710004687775,
+      "total_query_time_ms": 12.445148000551853
     },
     {
       "query_id": "qasper:2001.09899:2df910c9806f0c379d7bb1bc2be2610438e487dc",
@@ -7555,8 +7555,8 @@
         "qasper:2001.09899:5:3",
         "qasper:2001.09899:2:5",
         "qasper:2001.09899:8:3",
-        "qasper:2001.09899:0:2",
-        "qasper:2001.09899:1:1"
+        "qasper:2001.09899:1:1",
+        "qasper:2001.09899:9:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7572,9 +7572,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 9.558393001498189,
-      "retrieval_time_ms": 0.3617049987951759,
-      "total_query_time_ms": 9.920098000293365
+      "query_embedding_time_ms": 12.88007900075172,
+      "retrieval_time_ms": 0.5167310009710491,
+      "total_query_time_ms": 13.39681000172277
     },
     {
       "query_id": "qasper:2001.09899:a2a3af59f3f18a28eb2ca7055e1613948f395052",
@@ -7609,9 +7609,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.746705000201473,
-      "retrieval_time_ms": 0.48505000086151995,
-      "total_query_time_ms": 11.231755001062993
+      "query_embedding_time_ms": 21.653734002029523,
+      "retrieval_time_ms": 0.800498000899097,
+      "total_query_time_ms": 22.45423200292862
     },
     {
       "query_id": "qasper:2001.09899:d92f1c15537b33b32bfc436e6d017ae7d9d6c29a",
@@ -7627,10 +7627,10 @@
         "qasper:2001.09899:2:14",
         "qasper:2001.09899:5:1",
         "qasper:2001.09899:1:1",
+        "qasper:2001.09899:1:3",
         "qasper:2001.09899:2:0",
-        "qasper:2001.09899:6:4",
-        "qasper:2001.09899:2:12",
-        "qasper:2001.09899:9:3"
+        "qasper:2001.09899:8:0",
+        "qasper:2001.09899:6:4"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -7646,9 +7646,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 12.910588000522694,
-      "retrieval_time_ms": 0.4745939986605663,
-      "total_query_time_ms": 13.38518199918326
+      "query_embedding_time_ms": 16.4298929994402,
+      "retrieval_time_ms": 1.0187740008404944,
+      "total_query_time_ms": 17.448667000280693
     },
     {
       "query_id": "qasper:2002.01359:5f0bb32d70ee8e4c4c59dc5c193bc0735fd751cc",
@@ -7664,10 +7664,10 @@
         "qasper:2002.01359:7:0",
         "qasper:2002.01359:7:3",
         "qasper:2002.01359:5:1",
+        "qasper:2002.01359:0:3",
         "qasper:2002.01359:6:0",
         "qasper:2002.01359:1:1",
-        "qasper:2002.01359:4:0",
-        "qasper:2002.01359:11:1"
+        "qasper:2002.01359:4:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7683,9 +7683,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.25
       },
-      "query_embedding_time_ms": 11.525833997438895,
-      "retrieval_time_ms": 0.4827880002267193,
-      "total_query_time_ms": 12.008621997665614
+      "query_embedding_time_ms": 15.623880000930512,
+      "retrieval_time_ms": 0.5547069995373022,
+      "total_query_time_ms": 16.178587000467815
     },
     {
       "query_id": "qasper:2002.01359:a88a454ac1a1230263166fd824e5daebb91cb05a",
@@ -7704,7 +7704,7 @@
         "qasper:2002.01359:5:1",
         "qasper:2002.01359:8:0",
         "qasper:2002.01359:3:1",
-        "qasper:2002.01359:7:0"
+        "qasper:2002.01359:2:0"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -7720,9 +7720,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 11.286713001027238,
-      "retrieval_time_ms": 0.49625699830357917,
-      "total_query_time_ms": 11.782969999330817
+      "query_embedding_time_ms": 17.407253002602374,
+      "retrieval_time_ms": 0.5794559983769432,
+      "total_query_time_ms": 17.986709000979317
     },
     {
       "query_id": "qasper:2002.01359:a6b99b7f32fb79a7db996fef76e9d83def05c64b",
@@ -7741,10 +7741,10 @@
         "qasper:2002.01359:6:0",
         "qasper:2002.01359:5:1",
         "qasper:2002.01359:9:9",
+        "qasper:2002.01359:9:5",
         "qasper:2002.01359:8:3",
         "qasper:2002.01359:8:6",
-        "qasper:2002.01359:8:2",
-        "qasper:2002.01359:9:2",
+        "qasper:2002.01359:8:9",
         "qasper:2002.01359:1:2"
       ],
       "metrics": {
@@ -7757,13 +7757,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.2,
-        "precision@10": 0.1,
-        "mrr@10": 0.1111111111111111
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 11.080702999606729,
-      "retrieval_time_ms": 0.46918900261516683,
-      "total_query_time_ms": 11.549892002221895
+      "query_embedding_time_ms": 14.740218000952154,
+      "retrieval_time_ms": 0.4729850006697234,
+      "total_query_time_ms": 15.213203001621878
     },
     {
       "query_id": "qasper:2002.10832:ed7985e733066cd067b399c36a3f5b09e532c844",
@@ -7781,8 +7781,8 @@
         "qasper:2002.10832:4:1",
         "qasper:2002.10832:14:0",
         "qasper:2002.10832:33:3",
-        "qasper:2002.10832:4:0",
-        "qasper:2002.10832:13:0"
+        "qasper:2002.10832:0:4",
+        "qasper:2002.10832:6:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7798,9 +7798,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.630468001181725,
-      "retrieval_time_ms": 0.6721230020048097,
-      "total_query_time_ms": 11.302591003186535
+      "query_embedding_time_ms": 19.712519999302458,
+      "retrieval_time_ms": 0.7893630026956089,
+      "total_query_time_ms": 20.501883001998067
     },
     {
       "query_id": "qasper:2002.10832:cd8de03eac49fd79b9d4c07b1b41a165197e1adb",
@@ -7835,9 +7835,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 12.513100002252031,
-      "retrieval_time_ms": 0.47324199840659276,
-      "total_query_time_ms": 12.986342000658624
+      "query_embedding_time_ms": 15.458174002560554,
+      "retrieval_time_ms": 0.4665600026783068,
+      "total_query_time_ms": 15.92473400523886
     },
     {
       "query_id": "qasper:2002.11268:9ae084e76095194135cd602b2cdb5fb53f2935c1",
@@ -7853,10 +7853,10 @@
         "qasper:2002.11268:14:0",
         "qasper:2002.11268:8:0",
         "qasper:2002.11268:3:0",
-        "qasper:2002.11268:10:0",
-        "qasper:2002.11268:8:2",
-        "qasper:2002.11268:0:1",
-        "qasper:2002.11268:8:1"
+        "qasper:2002.11268:13:4",
+        "qasper:2002.11268:13:1",
+        "qasper:2002.11268:12:1",
+        "qasper:2002.11268:2:8"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7868,13 +7868,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.0,
-        "precision@10": 0.0,
-        "mrr@10": 0.0
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "mrr@10": 0.125
       },
-      "query_embedding_time_ms": 10.109124003065517,
-      "retrieval_time_ms": 0.5304020014591515,
-      "total_query_time_ms": 10.639526004524669
+      "query_embedding_time_ms": 17.985062000661856,
+      "retrieval_time_ms": 1.2232119988766499,
+      "total_query_time_ms": 19.208273999538505
     },
     {
       "query_id": "qasper:2002.11268:67ee7a53aa57ce0d0bc1a20d41b64cb20303f4b7",
@@ -7893,11 +7893,11 @@
         "qasper:2002.11268:7:0",
         "qasper:2002.11268:12:2",
         "qasper:2002.11268:13:0",
+        "qasper:2002.11268:7:3",
         "qasper:2002.11268:6:1",
+        "qasper:2002.11268:7:4",
         "qasper:2002.11268:13:4",
-        "qasper:2002.11268:10:13",
-        "qasper:2002.11268:8:0",
-        "qasper:2002.11268:0:3"
+        "qasper:2002.11268:10:13"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7909,13 +7909,13 @@
         "recall@5": 0.4,
         "precision@5": 0.4,
         "mrr@5": 0.5,
-        "recall@10": 0.4,
-        "precision@10": 0.2,
+        "recall@10": 0.8,
+        "precision@10": 0.4,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 9.907880001264857,
-      "retrieval_time_ms": 0.622089999524178,
-      "total_query_time_ms": 10.529970000789035
+      "query_embedding_time_ms": 17.633530998864444,
+      "retrieval_time_ms": 0.5217909965722356,
+      "total_query_time_ms": 18.15532199543668
     },
     {
       "query_id": "qasper:2002.11268:7eb3852677e9d1fb25327ba014d2ed292184210c",
@@ -7954,9 +7954,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.159790002944646,
-      "retrieval_time_ms": 0.5481260013766587,
-      "total_query_time_ms": 10.707916004321305
+      "query_embedding_time_ms": 14.145079003355931,
+      "retrieval_time_ms": 0.6905429981998168,
+      "total_query_time_ms": 14.835622001555748
     },
     {
       "query_id": "qasper:2002.11893:2376c170c343e2305dac08ba5f5bda47c370357f",
@@ -7976,10 +7976,10 @@
         "qasper:2002.11893:1:4",
         "qasper:2002.11893:1:0",
         "qasper:2002.11893:0:2",
+        "qasper:2002.11893:17:3",
         "qasper:2002.11893:0:1",
         "qasper:2002.11893:1:2",
-        "qasper:2002.11893:13:2",
-        "qasper:2002.11893:2:3"
+        "qasper:2002.11893:5:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -7991,13 +7991,13 @@
         "recall@5": 0.0,
         "precision@5": 0.0,
         "mrr@5": 0.0,
-        "recall@10": 0.2,
-        "precision@10": 0.1,
-        "mrr@10": 0.1
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.041819998150459,
-      "retrieval_time_ms": 0.5237600016698707,
-      "total_query_time_ms": 10.56557999982033
+      "query_embedding_time_ms": 16.38993899905472,
+      "retrieval_time_ms": 0.5978610024612863,
+      "total_query_time_ms": 16.987800001516007
     },
     {
       "query_id": "qasper:2002.11893:0137ecebd84a03b224eb5ca51d189283abb5f6d9",
@@ -8015,10 +8015,10 @@
         "qasper:2002.11893:11:0",
         "qasper:2002.11893:15:2",
         "qasper:2002.11893:17:5",
-        "qasper:2002.11893:17:4",
-        "qasper:2002.11893:13:0",
-        "qasper:2002.11893:17:7",
-        "qasper:2002.11893:0:0"
+        "qasper:2002.11893:0:0",
+        "qasper:2002.11893:1:4",
+        "qasper:2002.11893:12:2",
+        "qasper:2002.11893:9:8"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -8034,9 +8034,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 9.978294001484755,
-      "retrieval_time_ms": 0.5237990008026827,
-      "total_query_time_ms": 10.502093002287438
+      "query_embedding_time_ms": 14.847051999822725,
+      "retrieval_time_ms": 0.6668759997410234,
+      "total_query_time_ms": 15.513927999563748
     },
     {
       "query_id": "qasper:2002.11893:5f6fbd57cce47f20a0fda27d954543c00c4344c2",
@@ -8051,12 +8051,12 @@
         "qasper:2002.11893:0:6",
         "qasper:2002.11893:17:0",
         "qasper:2002.11893:17:6",
+        "qasper:2002.11893:17:3",
         "qasper:2002.11893:0:4",
         "qasper:2002.11893:15:2",
         "qasper:2002.11893:2:0",
         "qasper:2002.11893:0:1",
-        "qasper:2002.11893:11:0",
-        "qasper:2002.11893:5:0"
+        "qasper:2002.11893:8:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -8072,9 +8072,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 12.73004100221442,
-      "retrieval_time_ms": 0.5830000009154901,
-      "total_query_time_ms": 13.31304100312991
+      "query_embedding_time_ms": 14.739239999471465,
+      "retrieval_time_ms": 0.47298000208684243,
+      "total_query_time_ms": 15.212220001558308
     },
     {
       "query_id": "qasper:2003.04032:269b05b74d5215b09c16e95a91ae50caedd9e2aa",
@@ -8092,8 +8092,8 @@
         "qasper:2003.04032:2:2",
         "qasper:2003.04032:9:1",
         "qasper:2003.04032:1:2",
-        "qasper:2003.04032:8:1",
-        "qasper:2003.04032:11:0"
+        "qasper:2003.04032:10:0",
+        "qasper:2003.04032:0:4"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -8109,9 +8109,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 11.620936998951947,
-      "retrieval_time_ms": 0.6504769989987835,
-      "total_query_time_ms": 12.27141399795073
+      "query_embedding_time_ms": 20.206607001455268,
+      "retrieval_time_ms": 0.7064959972922225,
+      "total_query_time_ms": 20.91310299874749
     },
     {
       "query_id": "qasper:2003.04032:0d7f514f04150468b2d1de9174c12c28e52c5511",
@@ -8146,9 +8146,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 11.017995999281993,
-      "retrieval_time_ms": 0.7385819990304299,
-      "total_query_time_ms": 11.756577998312423
+      "query_embedding_time_ms": 20.281703997170553,
+      "retrieval_time_ms": 0.9374219989695121,
+      "total_query_time_ms": 21.219125996140065
     },
     {
       "query_id": "qasper:2003.04032:4d223225dbf84a80e2235448a4d7ba67bfb12490",
@@ -8183,9 +8183,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.651136002707062,
-      "retrieval_time_ms": 0.7511990006605629,
-      "total_query_time_ms": 11.402335003367625
+      "query_embedding_time_ms": 15.941824000037741,
+      "retrieval_time_ms": 0.7685380005568732,
+      "total_query_time_ms": 16.710362000594614
     },
     {
       "query_id": "qasper:2003.06044:a3a871ca2417b2ada9df1438d282c45e4b4ad668",
@@ -8207,7 +8207,7 @@
         "qasper:2003.06044:5:0",
         "qasper:2003.06044:9:0",
         "qasper:2003.06044:1:1",
-        "qasper:2003.06044:1:0"
+        "qasper:2003.06044:8:0"
       ],
       "metrics": {
         "recall@1": 0.25,
@@ -8219,13 +8219,13 @@
         "recall@5": 0.25,
         "precision@5": 0.2,
         "mrr@5": 1.0,
-        "recall@10": 0.5,
-        "precision@10": 0.2,
+        "recall@10": 0.75,
+        "precision@10": 0.3,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 12.287941997783491,
-      "retrieval_time_ms": 0.5653589978464879,
-      "total_query_time_ms": 12.85330099562998
+      "query_embedding_time_ms": 17.049513997335453,
+      "retrieval_time_ms": 0.7015430019237101,
+      "total_query_time_ms": 17.751056999259163
     },
     {
       "query_id": "qasper:2003.06044:4e841138f307839fd2c212e9f02489e27a5f830c",
@@ -8261,9 +8261,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.3333333333333333
       },
-      "query_embedding_time_ms": 10.091469997860258,
-      "retrieval_time_ms": 0.4461499993340112,
-      "total_query_time_ms": 10.53761999719427
+      "query_embedding_time_ms": 13.107053997373441,
+      "retrieval_time_ms": 0.49744799980544485,
+      "total_query_time_ms": 13.604501997178886
     },
     {
       "query_id": "qasper:2003.08529:b5c3787ab3784214fc35f230ac4926fe184d86ba",
@@ -8279,10 +8279,10 @@
         "qasper:2003.08529:8:1",
         "qasper:2003.08529:8:2",
         "qasper:2003.08529:8:0",
-        "qasper:2003.08529:12:0",
-        "qasper:2003.08529:11:4",
         "qasper:2003.08529:0:3",
-        "qasper:2003.08529:4:5"
+        "qasper:2003.08529:12:0",
+        "qasper:2003.08529:2:3",
+        "qasper:2003.08529:0:4"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -8298,9 +8298,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.65987400195445,
-      "retrieval_time_ms": 0.4456389979168307,
-      "total_query_time_ms": 10.10551299987128
+      "query_embedding_time_ms": 16.48549799938337,
+      "retrieval_time_ms": 0.6059450024622492,
+      "total_query_time_ms": 17.09144300184562
     },
     {
       "query_id": "qasper:2003.08529:9174aded45bc36915f2e2adb6f352f3c7d9ada8b",
@@ -8319,8 +8319,8 @@
         "qasper:2003.08529:14:3",
         "qasper:2003.08529:0:4",
         "qasper:2003.08529:10:2",
-        "qasper:2003.08529:11:4",
-        "qasper:2003.08529:10:4"
+        "qasper:2003.08529:16:0",
+        "qasper:2003.08529:13:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -8336,9 +8336,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 10.158204997424036,
-      "retrieval_time_ms": 0.47184600043692626,
-      "total_query_time_ms": 10.630050997860963
+      "query_embedding_time_ms": 15.964932001224952,
+      "retrieval_time_ms": 0.5578470008913428,
+      "total_query_time_ms": 16.522779002116295
     },
     {
       "query_id": "qasper:2003.09971:95c7b27d192ab0edcdf203a74ce24f4a9a814e6c",
@@ -8374,9 +8374,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 10.249782997561852,
-      "retrieval_time_ms": 0.405396000132896,
-      "total_query_time_ms": 10.655178997694748
+      "query_embedding_time_ms": 16.012607997254236,
+      "retrieval_time_ms": 0.5188579998502973,
+      "total_query_time_ms": 16.531465997104533
     },
     {
       "query_id": "qasper:2004.01670:334972ba967444f98865dea4c2bc0eb9416f2ff7",
@@ -8389,13 +8389,13 @@
         "qasper:2004.01670:10:0",
         "qasper:2004.01670:26:1",
         "qasper:2004.01670:19:2",
-        "qasper:2004.01670:23:0",
-        "qasper:2004.01670:1:8",
-        "qasper:2004.01670:19:3",
-        "qasper:2004.01670:4:1",
         "qasper:2004.01670:1:9",
+        "qasper:2004.01670:19:3",
         "qasper:2004.01670:20:1",
-        "qasper:2004.01670:27:1"
+        "qasper:2004.01670:11:1",
+        "qasper:2004.01670:4:1",
+        "qasper:2004.01670:23:0",
+        "qasper:2004.01670:3:0"
       ],
       "metrics": {
         "recall@1": 1.0,
@@ -8411,9 +8411,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 9.75691300118342,
-      "retrieval_time_ms": 0.8159950011759065,
-      "total_query_time_ms": 10.572908002359327
+      "query_embedding_time_ms": 15.235075003147358,
+      "retrieval_time_ms": 0.8771450011408888,
+      "total_query_time_ms": 16.112220004288247
     },
     {
       "query_id": "qasper:2004.01670:4d4550533edb19c38cb876b1640e62e34e2b88e0",
@@ -8430,9 +8430,9 @@
         "qasper:2004.01670:0:1",
         "qasper:2004.01670:14:0",
         "qasper:2004.01670:22:0",
+        "qasper:2004.01670:1:10",
         "qasper:2004.01670:8:0",
-        "qasper:2004.01670:15:1",
-        "qasper:2004.01670:20:5"
+        "qasper:2004.01670:15:1"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -8448,9 +8448,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 10.11118099995656,
-      "retrieval_time_ms": 0.876412999787135,
-      "total_query_time_ms": 10.987593999743694
+      "query_embedding_time_ms": 15.125944002647884,
+      "retrieval_time_ms": 0.8213210021494888,
+      "total_query_time_ms": 15.947265004797373
     },
     {
       "query_id": "qasper:2004.02083:99760276cfd699e55b827ceeb653b31b043b9ceb",
@@ -8486,9 +8486,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.2
       },
-      "query_embedding_time_ms": 10.582607999822358,
-      "retrieval_time_ms": 0.39322800148511305,
-      "total_query_time_ms": 10.97583600130747
+      "query_embedding_time_ms": 16.560104999371106,
+      "retrieval_time_ms": 0.4758620016218629,
+      "total_query_time_ms": 17.03596700099297
     },
     {
       "query_id": "qasper:2004.02083:79cfd1b82c72d18e2279792c66a042c0e9dfa6b7",
@@ -8509,7 +8509,7 @@
         "qasper:2004.02083:3:0",
         "qasper:2004.02083:0:5",
         "qasper:2004.02083:5:0",
-        "qasper:2004.02083:0:0"
+        "qasper:2004.02083:4:5"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -8525,9 +8525,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 10.650759999407455,
-      "retrieval_time_ms": 0.4260540008544922,
-      "total_query_time_ms": 11.076814000261948
+      "query_embedding_time_ms": 15.304216001823079,
+      "retrieval_time_ms": 0.5159669999557082,
+      "total_query_time_ms": 15.820183001778787
     },
     {
       "query_id": "qasper:2004.02083:9e1bf306658ef2972159643fdaf149c569db524b",
@@ -8562,9 +8562,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.21594000121695,
-      "retrieval_time_ms": 0.3876590017171111,
-      "total_query_time_ms": 10.603599002934061
+      "query_embedding_time_ms": 14.876214998366777,
+      "retrieval_time_ms": 0.49959399984800257,
+      "total_query_time_ms": 15.37580899821478
     },
     {
       "query_id": "qasper:2004.02083:25b24ab1248f14a621686a57555189acc1afd49c",
@@ -8584,8 +8584,8 @@
         "qasper:2004.02083:0:3",
         "qasper:2004.02083:4:6",
         "qasper:2004.02083:4:5",
-        "qasper:2004.02083:8:0",
-        "qasper:2004.02083:0:1"
+        "qasper:2004.02083:1:0",
+        "qasper:2004.02083:8:0"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -8601,9 +8601,9 @@
         "precision@10": 0.2,
         "mrr@10": 0.5
       },
-      "query_embedding_time_ms": 11.536984999111155,
-      "retrieval_time_ms": 0.35312099862494506,
-      "total_query_time_ms": 11.8901059977361
+      "query_embedding_time_ms": 16.107285999169108,
+      "retrieval_time_ms": 0.6308320007519796,
+      "total_query_time_ms": 16.738117999921087
     },
     {
       "query_id": "qasper:2004.02083:8486e06c03f82ebd48c7cfbaffaa76e8b899eea5",
@@ -8642,9 +8642,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 8.896794999600388,
-      "retrieval_time_ms": 0.31477599986828864,
-      "total_query_time_ms": 9.211570999468677
+      "query_embedding_time_ms": 13.568970000051195,
+      "retrieval_time_ms": 0.321438998071244,
+      "total_query_time_ms": 13.890408998122439
     },
     {
       "query_id": "qasper:2004.02929:bbc58b193c08ccb2a1e8235a36273785a3b375fb",
@@ -8679,9 +8679,9 @@
         "precision@10": 0.1,
         "mrr@10": 0.16666666666666666
       },
-      "query_embedding_time_ms": 10.014064999268157,
-      "retrieval_time_ms": 0.5332729997462593,
-      "total_query_time_ms": 10.547337999014417
+      "query_embedding_time_ms": 15.909039000689518,
+      "retrieval_time_ms": 0.5762809996667784,
+      "total_query_time_ms": 16.485320000356296
     },
     {
       "query_id": "qasper:2004.02929:3c34187a248d179856b766e9534075da1aa5d1cf",
@@ -8698,9 +8698,9 @@
         "qasper:2004.02929:7:0",
         "qasper:2004.02929:8:0",
         "qasper:2004.02929:5:1",
-        "qasper:2004.02929:7:2",
-        "qasper:2004.02929:8:4",
-        "qasper:2004.02929:0:3"
+        "qasper:2004.02929:10:0",
+        "qasper:2004.02929:7:14",
+        "qasper:2004.02929:7:2"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -8716,9 +8716,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 10.80358199760667,
-      "retrieval_time_ms": 0.4996349998691585,
-      "total_query_time_ms": 11.303216997475829
+      "query_embedding_time_ms": 15.778608998516575,
+      "retrieval_time_ms": 0.591392999922391,
+      "total_query_time_ms": 16.370001998438966
     },
     {
       "query_id": "qasper:2004.02929:8bfbf78ea7fae0c0b8a510c9a8a49225bbdb5383",
@@ -8737,7 +8737,7 @@
         "qasper:2004.02929:5:1",
         "qasper:2004.02929:8:4",
         "qasper:2004.02929:3:0",
-        "qasper:2004.02929:7:2"
+        "qasper:2004.02929:4:3"
       ],
       "metrics": {
         "recall@1": 0.0,
@@ -8753,9 +8753,9 @@
         "precision@10": 0.0,
         "mrr@10": 0.0
       },
-      "query_embedding_time_ms": 12.251247000676813,
-      "retrieval_time_ms": 0.6412360016838647,
-      "total_query_time_ms": 12.892483002360677
+      "query_embedding_time_ms": 15.459258000191767,
+      "retrieval_time_ms": 0.6898889987496659,
+      "total_query_time_ms": 16.149146998941433
     },
     {
       "query_id": "qasper:2004.02929:97757a69d9fc28b260e68284fd300726fbe358d0",
@@ -8784,7 +8784,7 @@
         "qasper:2004.02929:7:13",
         "qasper:2004.02929:3:0",
         "qasper:2004.02929:6:2",
-        "qasper:2004.02929:6:4"
+        "qasper:2004.02929:4:3"
       ],
       "metrics": {
         "recall@1": 0.09090909090909091,
@@ -8800,9 +8800,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.086876001878409,
-      "retrieval_time_ms": 0.48182400132645853,
-      "total_query_time_ms": 10.568700003204867
+      "query_embedding_time_ms": 19.683362002979266,
+      "retrieval_time_ms": 0.4367200017441064,
+      "total_query_time_ms": 20.120082004723372
     },
     {
       "query_id": "qasper:2004.03329:694dd76a37ad9e8083c546e9bd083c5c3b65695c",
@@ -8837,9 +8837,9 @@
         "precision@10": 0.1,
         "mrr@10": 1.0
       },
-      "query_embedding_time_ms": 10.413724998215912,
-      "retrieval_time_ms": 0.35361299887881614,
-      "total_query_time_ms": 10.767337997094728
+      "query_embedding_time_ms": 16.176997000002302,
+      "retrieval_time_ms": 0.31403899993165396,
+      "total_query_time_ms": 16.491035999933956
     }
   ]
 }

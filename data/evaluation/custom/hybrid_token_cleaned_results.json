@@ -100,7 +100,7 @@
         {
             "query_id": "q4",
             "question": "How does multi-head attention work?",
-            "relevant_chunks": 2,
+            "relevant_chunks": 3,
             "retrieved_chunks": [
                 "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
                 "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
@@ -114,17 +114,17 @@
                 "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5"
             ],
             "metrics": {
-                "recall@1": 0.5,
+                "recall@1": 0.3333333333333333,
                 "precision@1": 1.0,
                 "mrr@1": 1.0,
-                "recall@3": 0.5,
-                "precision@3": 0.3333333333333333,
+                "recall@3": 0.6666666666666666,
+                "precision@3": 0.6666666666666666,
                 "mrr@3": 1.0,
                 "recall@5": 1.0,
-                "precision@5": 0.4,
+                "precision@5": 0.6,
                 "mrr@5": 1.0,
                 "recall@10": 1.0,
-                "precision@10": 0.2,
+                "precision@10": 0.3,
                 "mrr@10": 1.0
             }
         },
@@ -596,7 +596,7 @@
         {
             "query_id": "q20",
             "question": "What syntactic and semantic behaviors do individual attention heads exhibit in the attention visualizations?",
-            "relevant_chunks": 4,
+            "relevant_chunks": 5,
             "retrieved_chunks": [
                 "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
                 "2a9cf0d084196bb2b634a20a06513e8995bff0b3d01c1165d509d872766cffb6",
@@ -610,30 +610,30 @@
                 "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e"
             ],
             "metrics": {
-                "recall@1": 0.25,
+                "recall@1": 0.2,
                 "precision@1": 1.0,
                 "mrr@1": 1.0,
-                "recall@3": 0.75,
+                "recall@3": 0.6,
                 "precision@3": 1.0,
                 "mrr@3": 1.0,
-                "recall@5": 0.75,
-                "precision@5": 0.6,
+                "recall@5": 0.8,
+                "precision@5": 0.8,
                 "mrr@5": 1.0,
                 "recall@10": 1.0,
-                "precision@10": 0.4,
+                "precision@10": 0.5,
                 "mrr@10": 1.0
             }
         }
     ],
     "averages": {
-        "recall@1": 0.2375,
-        "recall@3": 0.5375,
-        "recall@5": 0.6333333333333333,
+        "recall@1": 0.22666666666666666,
+        "recall@3": 0.5383333333333333,
+        "recall@5": 0.6358333333333334,
         "recall@10": 0.7916666666666667,
         "precision@1": 0.5,
-        "precision@3": 0.4333333333333333,
-        "precision@5": 0.31,
-        "precision@10": 0.195,
+        "precision@3": 0.45,
+        "precision@5": 0.33,
+        "precision@10": 0.205,
         "mrr@1": 0.5,
         "mrr@3": 0.6416666666666667,
         "mrr@5": 0.6541666666666667,
