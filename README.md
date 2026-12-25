@@ -10,9 +10,25 @@ An evaluation-driven research assistant built around Retrieval-Augmented Generat
 - **Dense retrieval:** Retrieves chunks using vector similarity.
 - **Sparse retrieval:** Implements BM25 keyword retrieval.
 - **Hybrid retrieval:** Combines dense and sparse rankings using Reciprocal Rank Fusion (RRF).
-- **Reranking:** Supports reranking retrieved candidates.
+- **Reranking:** Uses a Cross-Encoder to rerank candidates using paper title, section name, and chunk text.
 - **Evaluation:** Measures retrieval quality using Recall@K, Precision@K, MRR@K, and nDCG@K.
-- **QASPER evaluation:** Builds and evaluates a research-paper retrieval dataset using QASPER.
+- **QASPER evaluation:** Evaluates paper-scoped retrieval on research-paper questions and evidence annotations.
+
+## Retrieval architecture
+
+The current retrieval pipeline follows:
+
+1. **Dense retrieval:** Retrieves semantically relevant chunks using sentence embeddings.
+2. **Sparse retrieval:** Retrieves keyword-relevant chunks using BM25.
+3. **Hybrid retrieval:** Combines both rankings using Reciprocal Rank Fusion.
+4. **Candidate selection:** Retrieves up to 100 hybrid candidates and selects the initial top 20.
+5. **Cross-Encoder reranking:** Reranks candidates using the question and a formatted passage containing the paper title, section name, and chunk text.
+
+Models:
+- Embedding model: `sentence-transformers/all-MiniLM-L6-v2`
+- Reranker: `cross-encoder/ms-marco-MiniLM-L-6-v2`
+
+The selected reranking configuration uses the Cross-Encoder's ranking directly, without an additional fusion stage.
 
 ## Project structure
 
@@ -76,6 +92,24 @@ python scripts/build_qasper_eval.py --split train --max-papers 100
 
 The generated dataset is saved under `data/evaluation/qasper/`.
 
+### QASPER retrieval results
+
+Evaluation uses paper-scoped retrieval: the paper associated with each question is provided to the retriever. The train, tuning, and development paper sets are disjoint.
+
+The selected configuration was chosen using the tuning set and subsequently evaluated on the train and development sets.
+
+**Hybrid baseline vs. Hybrid + Cross-Encoder reranking**
+
+| Metric | Train baseline | Train reranked | Dev baseline | Dev reranked |
+|---|---:|---:|---:|---:|
+| Recall@10 | 0.6727 | **0.7554** | 0.6788 | **0.7590** |
+| MRR@10 | 0.3921 | **0.4887** | 0.4274 | **0.5446** |
+| nDCG@10 | 0.4308 | **0.5246** | 0.4473 | **0.5547** |
+
+**Development-set reranking latency:** approximately 1,141 ms/query on the evaluation environment.
+
+These results show consistent improvements over the hybrid retrieval baseline across both train and development evaluations.
+
 ## Running evaluations
 
 Evaluation scripts are available under `scripts/`:
@@ -86,8 +120,9 @@ Evaluation scripts are available under `scripts/`:
 - `evaluate_qasper_dense.py`
 - `evaluate_qasper_sparse.py`
 - `evaluate_qasper_hybrid.py`
+- `experiment_rerank.py`
 
-These scripts load local datasets and may download or initialize embedding models. Model-based evaluations can require significant memory and processing time.
+These scripts load local datasets and may download or initialize embedding and reranking models. Model-based evaluations can require significant memory and processing time.
 
 ## Tests and code quality
 
@@ -103,6 +138,18 @@ Run Ruff:
 ruff check .
 ```
 
+## Limitations
+
+- QASPER primarily contains NLP and machine-learning research papers; results may not generalize to other research domains.
+- Evaluation is paper-scoped: the relevant paper is known before retrieval. These metrics do not measure global paper discovery.
+- Retrieval metrics measure evidence retrieval, not answer correctness or citation faithfulness.
+- Some questions require multiple evidence passages, and some evidence annotations may be incomplete or ambiguous.
+- Current reranking latency is measured on CPU and may differ on other hardware.
+
 ## Project status
 
-ResearchPilot is an active development and experimentation project. Current work focuses on improving retrieval quality, evaluating chunking strategies, analyzing retrieval failures, and comparing reranking approaches.
+ResearchPilot is under active development.
+
+**Completed:** PDF ingestion, token-aware chunking, dense and sparse retrieval, hybrid retrieval, Cross-Encoder reranking, and evaluation-driven retrieval optimization.
+
+**Next:** Grounded answer generation, page-level citations, citation verification, and abstention when retrieved evidence is insufficient.

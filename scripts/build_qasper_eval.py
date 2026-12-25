@@ -288,12 +288,44 @@ def main():
         default=None,
     )
 
+    parser.add_argument(
+        "--exclude-dataset",
+        type=Path,
+        default=None,
+        help="Exclude papers already present in another evaluation dataset",
+    )
+
     args = parser.parse_args()
 
     if args.max_papers is not None and args.max_papers <= 0:
         parser.error("--max-papers must be positive")
 
     papers = load_split(args.split)
+
+    if args.exclude_dataset:
+        if args.output_dir is None:
+            parser.error("--exclude-dataset requires --output-dir")
+
+        chunks_path = args.exclude_dataset / "chunks.jsonl"
+        if not chunks_path.exists():
+            parser.error(f"Chunks file not found: {chunks_path}")
+
+        used_paper_ids = set()
+
+        with chunks_path.open(encoding="utf-8") as file:
+            for line in file:
+                if line.strip():
+                    used_paper_ids.add(json.loads(line)["document_id"])
+
+        original_count = len(papers)
+        papers = {
+            paper_id: paper
+            for paper_id, paper in papers.items()
+            if paper_id not in used_paper_ids
+        }
+
+        print(f"Excluded papers: {original_count - len(papers)}")
+        print(f"Remaining papers: {len(papers)}")
 
     selected_paper_ids = select_papers(
         papers,

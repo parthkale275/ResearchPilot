@@ -23,6 +23,15 @@ class CrossEncoderReranker:
         )
         self.batch_size = batch_size
 
+    @staticmethod
+    def _format_passage(chunk: Chunk) -> str:
+        parts = [
+            chunk.metadata.get("paper_title"),
+            chunk.metadata.get("section_name"),
+            chunk.text,
+        ]
+        return "\n".join(part for part in parts if part)
+
     def rerank(
         self,
         query: str,
@@ -39,7 +48,7 @@ class CrossEncoderReranker:
             return []
 
         pairs = [
-            (query, chunk.text)
+            (query, self._format_passage(chunk))
             for chunk, _ in candidates
         ]
 
