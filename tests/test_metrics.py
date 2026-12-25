@@ -2,6 +2,7 @@
 import pytest
 
 from researchpilot.evaluation.metrics import (
+    candidate_recall,
     mrr_at_k,
     precision_at_k,
     recall_at_k,
@@ -123,3 +124,33 @@ def test_metrics_reject_non_positive_k(metric):
 def test_metrics_reject_empty_relevant_ids(metric):
     with pytest.raises(ValueError):
         metric(["c1", "c2"], set(), 2)
+
+# -------------------------
+# Candidate Recall
+# -------------------------
+
+
+def test_candidate_recall_all_relevant_found():
+    candidates = ["c1", "c2", "c3"]
+    relevant = {"c1", "c3"}
+
+    assert candidate_recall(candidates, relevant) == 1.0
+
+
+def test_candidate_recall_partial():
+    candidates = ["c1", "c2"]
+    relevant = {"c2", "c3", "c4"}
+
+    assert candidate_recall(candidates, relevant) == pytest.approx(1 / 3)
+
+
+def test_candidate_recall_none_found():
+    candidates = ["c1", "c2"]
+    relevant = {"c3", "c4"}
+
+    assert candidate_recall(candidates, relevant) == 0.0
+
+
+def test_candidate_recall_rejects_empty_relevant_ids():
+    with pytest.raises(ValueError, match="relevant_ids"):
+        candidate_recall(["c1"], set())

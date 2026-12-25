@@ -7,10 +7,9 @@ from pathlib import Path
 import numpy as np
 
 from researchpilot.datasets.qasper import load_qasper_dataset
-from researchpilot.evaluation.metrics import (
-    mrr_at_k,
-    precision_at_k,
-    recall_at_k,
+from researchpilot.evaluation.aggregation import (
+    calculate_averages,
+    calculate_metrics,
 )
 from researchpilot.retrieval.sparse import BM25Retriever
 
@@ -28,56 +27,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output", type=Path, default=None)
     return parser.parse_args()
 
-
-def get_chunk_id(result) -> str:
-    if hasattr(result, "chunk_id"):
-        return result.chunk_id
-
-    if isinstance(result, dict):
-        if "chunk_id" in result:
-            return result["chunk_id"]
-        if "chunk" in result:
-            return get_chunk_id(result["chunk"])
-
-    if isinstance(result, tuple):
-        for item in result:
-            try:
-                return get_chunk_id(item)
-            except (AttributeError, KeyError, TypeError):
-                continue
-
-    if hasattr(result, "chunk"):
-        return get_chunk_id(result.chunk)
-
-    raise TypeError(f"Cannot extract chunk ID from result: {type(result)}")
-
-
-def calculate_metrics(
-    retrieved_ids: list[str],
-    relevant_ids: list[str],
-) -> dict[str, float]:
-    metrics = {}
-
-    for k in K_VALUES:
-        metrics[f"recall@{k}"] = recall_at_k(retrieved_ids, relevant_ids, k)
-        metrics[f"precision@{k}"] = precision_at_k(retrieved_ids, relevant_ids, k)
-        metrics[f"mrr@{k}"] = mrr_at_k(retrieved_ids, relevant_ids, k)
-
-    return metrics
-
-
-def calculate_averages(per_query_results: list[dict]) -> dict[str, float]:
-    if not per_query_results:
-        raise ValueError("No query results available")
-
-    metric_names = per_query_results[0]["metrics"].keys()
-
-    return {
-        metric: float(
-            np.mean([result["metrics"][metric] for result in per_query_results])
-        )
-        for metric in metric_names
-    }
 
 
 def main() -> None:
@@ -138,8 +87,15 @@ def main() -> None:
         # also the complete per-query processing time.
         retrieval_times.append(retrieval_time)
 
-        retrieved_ids = [get_chunk_id(result) for result in results]
-        metrics = calculate_metrics(retrieved_ids, relevant_ids)
+        retrieved_ids = [
+            chunk.chunk_id
+            for chunk, _ in results
+        ]
+        metrics = calculate_metrics(
+            retrieved_ids,
+            relevant_ids,
+            K_VALUES,
+        )
 
         per_query_results.append(
             {

@@ -8,10 +8,9 @@ import numpy as np
 
 from researchpilot.datasets.qasper import load_qasper_dataset
 from researchpilot.embeddings import SentenceTransformerEmbedder
-from researchpilot.evaluation.metrics import (
-    mrr_at_k,
-    precision_at_k,
-    recall_at_k,
+from researchpilot.evaluation.aggregation import (
+    calculate_averages,
+    calculate_metrics,
 )
 from researchpilot.retrieval.dense import DenseRetriever
 from researchpilot.retrieval.hybrid import HybridRetriever
@@ -22,7 +21,6 @@ DEFAULT_DATASET_DIR = PROJECT_ROOT / "data/evaluation/qasper/train_100"
 
 K_VALUES = [1, 3, 5, 10]
 RRF_K = 60
-CANDIDATE_K = 20
 
 
 def parse_args() -> argparse.Namespace:
@@ -34,58 +32,14 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--dataset-dir", type=Path, default=DEFAULT_DATASET_DIR)
     parser.add_argument("--output", type=Path, default=None)
+    parser.add_argument(
+        "--candidate-k",
+        type=int,
+        default=20,
+        help="Number of candidates retrieved from each retriever before RRF.",
+    )
     return parser.parse_args()
 
-
-def get_chunk_id(result) -> str:
-    if hasattr(result, "chunk_id"):
-        return result.chunk_id
-
-    if isinstance(result, dict):
-        if "chunk_id" in result:
-            return result["chunk_id"]
-        if "chunk" in result:
-            return get_chunk_id(result["chunk"])
-
-    if isinstance(result, tuple):
-        for item in result:
-            try:
-                return get_chunk_id(item)
-            except (AttributeError, KeyError, TypeError):
-                continue
-
-    if hasattr(result, "chunk"):
-        return get_chunk_id(result.chunk)
-
-    raise TypeError(f"Cannot extract chunk ID from result: {type(result)}")
-
-
-def calculate_metrics(
-    retrieved_ids: list[str],
-    relevant_ids: list[str],
-) -> dict[str, float]:
-    metrics = {}
-
-    for k in K_VALUES:
-        metrics[f"recall@{k}"] = recall_at_k(retrieved_ids, relevant_ids, k)
-        metrics[f"precision@{k}"] = precision_at_k(retrieved_ids, relevant_ids, k)
-        metrics[f"mrr@{k}"] = mrr_at_k(retrieved_ids, relevant_ids, k)
-
-    return metrics
-
-
-def calculate_averages(per_query_results: list[dict]) -> dict[str, float]:
-    if not per_query_results:
-        raise ValueError("No query results available")
-
-    metric_names = per_query_results[0]["metrics"].keys()
-
-    return {
-        metric: float(
-            np.mean([result["metrics"][metric] for result in per_query_results])
-        )
-        for metric in metric_names
-    }
 
 
 def main() -> None:
@@ -150,6 +104,11 @@ def main() -> None:
 
     print(f"Built {len(retrievers_by_paper)} hybrid retrievers")
 
+    if args.candidate_k < max(K_VALUES):
+        raise ValueError(
+            f"--candidate-k must be at least {max(K_VALUES)}"
+        )
+
     print("\n===== Evaluating hybrid retrieval =====")
     per_query_results = []
     retrieval_times = []
@@ -179,7 +138,7 @@ def main() -> None:
             query=question,
             query_embedding=query_embedding,
             top_k=max(K_VALUES),
-            candidate_k=CANDIDATE_K,
+            candidate_k=args.candidate_k,
         )
         retrieval_time = time.perf_counter() - retrieval_start
 
@@ -189,8 +148,15 @@ def main() -> None:
         retrieval_times.append(retrieval_time)
         total_query_times.append(total_query_time)
 
-        retrieved_ids = [get_chunk_id(result) for result in results]
-        metrics = calculate_metrics(retrieved_ids, relevant_ids)
+        retrieved_ids = [
+            chunk.chunk_id
+            for chunk, _ in results
+        ]
+        metrics = calculate_metrics(
+            retrieved_ids,
+            relevant_ids,
+            K_VALUES,
+        )
 
         per_query_results.append(
             {
@@ -229,7 +195,7 @@ def main() -> None:
         "embedding_dimension": int(embeddings.shape[1]),
         "embedding_time_seconds": embedding_time,
         "rrf_k": RRF_K,
-        "candidate_k": CANDIDATE_K,
+        "candidate_k": args.candidate_k,
         "average_query_embedding_time_ms": average_query_embedding_time_ms,
         "average_retrieval_time_ms": average_retrieval_time_ms,
         "average_total_query_time_ms": average_total_query_time_ms,
@@ -249,7 +215,7 @@ def main() -> None:
     print(f"Chunks: {len(chunks)}")
     print(f"Queries: {len(queries)}")
     print(f"RRF k: {RRF_K}")
-    print(f"Candidate k: {CANDIDATE_K}")
+    print(f"Candidate k: {args.candidate_k}")
 
     print("\n===== Macro-Averaged Metrics =====")
     for k in K_VALUES:

@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 
+from researchpilot.evaluation.aggregation import calculate_averages
 from researchpilot.evaluation.metrics import (
     mrr_at_k,
     precision_at_k,
@@ -88,28 +89,6 @@ def evaluate_queries(queries, qrels, retriever):
         })
 
     return per_query_results
-
-
-def calculate_averages(per_query_results):
-    averages = {}
-
-    metric_names = [
-        f"{metric}@{k}"
-        for metric in ["recall", "precision", "mrr"]
-        for k in K_VALUES
-    ]
-
-    total_queries = len(per_query_results)
-
-    for metric_name in metric_names:
-        total = sum(
-            result["metrics"][metric_name]
-            for result in per_query_results
-        )
-
-        averages[metric_name] = total / total_queries
-
-    return averages
 
 
 def save_results(per_query_results, averages):
