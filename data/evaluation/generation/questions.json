@@ -1,0 +1,1610 @@
+{
+  "dataset_name": "attention_generation_eval",
+  "paper_id": "attention_is_all_you_need",
+  "questions": [
+    {
+      "query_id": "q001",
+      "question": "How many identical layers are in the Transformer encoder and decoder stacks in the base model?",
+      "category": "factual",
+      "answerable": true,
+      "expected_answer": "Both the encoder and the decoder consist of a stack of N = 6 identical layers.",
+      "expected_facts": [
+        {
+          "fact_id": "q001_f1",
+          "text": "The encoder is composed of a stack of N = 6 identical layers.",
+          "evidence_ids": [
+            "q001_e1"
+          ]
+        },
+        {
+          "fact_id": "q001_f2",
+          "text": "The decoder is composed of a stack of N = 6 identical layers.",
+          "evidence_ids": [
+            "q001_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q001_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 3,
+          "text": "Encoder: The encoder is composed of a stack of N = 6 identical layers.",
+          "chunk_ids": [
+            "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d"
+          ]
+        },
+        {
+          "evidence_id": "q001_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 3,
+          "text": "Decoder: The decoder is also composed of a stack of N = 6 identical layers.",
+          "chunk_ids": [
+            "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+            "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7"
+          ]
+        }
+      ],
+      "notes": "Section 3.1 Encoder and Decoder Stacks.",
+      "relevant_chunk_ids": [
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d"
+      ],
+      "expected_pages": [
+        3
+      ]
+    },
+    {
+      "query_id": "q002",
+      "question": "What optimizer and hyperparameter values were used to train the Transformer models?",
+      "category": "factual",
+      "answerable": true,
+      "expected_answer": "The authors used the Adam optimizer with beta1 = 0.9, beta2 = 0.98, epsilon = 10^-9, and warmup_steps = 4000.",
+      "expected_facts": [
+        {
+          "fact_id": "q002_f1",
+          "text": "The optimizer used is Adam.",
+          "evidence_ids": [
+            "q002_e1"
+          ]
+        },
+        {
+          "fact_id": "q002_f2",
+          "text": "beta1 = 0.9.",
+          "evidence_ids": [
+            "q002_e1"
+          ]
+        },
+        {
+          "fact_id": "q002_f3",
+          "text": "beta2 = 0.98.",
+          "evidence_ids": [
+            "q002_e1"
+          ]
+        },
+        {
+          "fact_id": "q002_f4",
+          "text": "epsilon = 10^-9.",
+          "evidence_ids": [
+            "q002_e1"
+          ]
+        },
+        {
+          "fact_id": "q002_f5",
+          "text": "warmup_steps = 4000.",
+          "evidence_ids": [
+            "q002_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q002_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "We used the Adam optimizer [20] with β1 = 0.9, β2 = 0.98 and ϵ = 10−9.",
+          "chunk_ids": [
+            "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc"
+          ]
+        },
+        {
+          "evidence_id": "q002_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "We used warmup_steps = 4000.",
+          "chunk_ids": [
+            "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+            "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c"
+          ]
+        }
+      ],
+      "notes": "Section 5.3 Optimizer.",
+      "relevant_chunk_ids": [
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c"
+      ],
+      "expected_pages": [
+        7
+      ]
+    },
+    {
+      "query_id": "q003",
+      "question": "Which tokenization methods and vocabulary sizes were used for the WMT 2014 English-German and English-French datasets?",
+      "category": "factual",
+      "answerable": true,
+      "expected_answer": "English-German used byte-pair encoding with a shared source-target vocabulary of about 37,000 tokens, while English-French used a 32,000 word-piece vocabulary.",
+      "expected_facts": [
+        {
+          "fact_id": "q003_f1",
+          "text": "WMT 2014 English-German used byte-pair encoding (BPE).",
+          "evidence_ids": [
+            "q003_e1"
+          ]
+        },
+        {
+          "fact_id": "q003_f2",
+          "text": "WMT 2014 English-German had a shared source-target vocabulary of about 37,000 tokens.",
+          "evidence_ids": [
+            "q003_e1"
+          ]
+        },
+        {
+          "fact_id": "q003_f3",
+          "text": "WMT 2014 English-French used a 32,000 word-piece vocabulary.",
+          "evidence_ids": [
+            "q003_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q003_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "Sentences were encoded using byte-pair encoding [3], which has a shared source-target vocabulary of about 37000 tokens.",
+          "chunk_ids": [
+            "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9"
+          ]
+        },
+        {
+          "evidence_id": "q003_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38].",
+          "chunk_ids": [
+            "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9"
+          ]
+        }
+      ],
+      "notes": "Section 5.1 Training Data and Batching.",
+      "relevant_chunk_ids": [
+        "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9"
+      ],
+      "expected_pages": [
+        7
+      ]
+    },
+    {
+      "query_id": "q004",
+      "question": "What beam search settings and checkpoint averaging strategy were used during machine translation inference?",
+      "category": "factual",
+      "answerable": true,
+      "expected_answer": "Base models averaged the last 5 checkpoints and big models averaged the last 20 checkpoints (written at 10-minute intervals); inference used beam search with beam size 4, length penalty alpha = 0.6, and maximum output length of input length + 50 with early termination.",
+      "expected_facts": [
+        {
+          "fact_id": "q004_f1",
+          "text": "Base models averaged the last 5 checkpoints written at 10-minute intervals.",
+          "evidence_ids": [
+            "q004_e1"
+          ]
+        },
+        {
+          "fact_id": "q004_f2",
+          "text": "Big models averaged the last 20 checkpoints.",
+          "evidence_ids": [
+            "q004_e1"
+          ]
+        },
+        {
+          "fact_id": "q004_f3",
+          "text": "Beam search used a beam size of 4.",
+          "evidence_ids": [
+            "q004_e2"
+          ]
+        },
+        {
+          "fact_id": "q004_f4",
+          "text": "Length penalty was alpha = 0.6.",
+          "evidence_ids": [
+            "q004_e2"
+          ]
+        },
+        {
+          "fact_id": "q004_f5",
+          "text": "Maximum output length was input length + 50, terminating early when possible.",
+          "evidence_ids": [
+            "q004_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q004_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 8,
+          "text": "For the base models, we used a single model obtained by averaging the last 5 checkpoints, which were written at 10-minute intervals. For the big models, we averaged the last 20 checkpoints.",
+          "chunk_ids": [
+            "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c"
+          ]
+        },
+        {
+          "evidence_id": "q004_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 8,
+          "text": "We used beam search with a beam size of 4 and length penalty α = 0.6 [38]. These hyperparameters were chosen after experimentation on the development set. We set the maximum output length during inference to input length + 50, but terminate early when possible [38].",
+          "chunk_ids": [
+            "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c"
+          ]
+        }
+      ],
+      "notes": "Section 6.1 Machine Translation.",
+      "relevant_chunk_ids": [
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c"
+      ],
+      "expected_pages": [
+        8
+      ]
+    },
+    {
+      "query_id": "q005",
+      "question": "Where do the authors state their training and evaluation code is available, and what future research directions do they propose in the conclusion?",
+      "category": "factual",
+      "answerable": true,
+      "expected_answer": "The code is available at https://github.com/tensorflow/tensor2tensor. Future directions include extending the Transformer to non-text modalities (images, audio, video), investigating local restricted attention for large inputs/outputs, and making generation less sequential.",
+      "expected_facts": [
+        {
+          "fact_id": "q005_f1",
+          "text": "The code is available at https://github.com/tensorflow/tensor2tensor.",
+          "evidence_ids": [
+            "q005_e2"
+          ]
+        },
+        {
+          "fact_id": "q005_f2",
+          "text": "Authors plan to extend the Transformer to non-text input/output modalities.",
+          "evidence_ids": [
+            "q005_e1"
+          ]
+        },
+        {
+          "fact_id": "q005_f3",
+          "text": "Authors plan to investigate local, restricted attention mechanisms for large inputs/outputs such as images, audio, and video.",
+          "evidence_ids": [
+            "q005_e1"
+          ]
+        },
+        {
+          "fact_id": "q005_f4",
+          "text": "Authors aim to make generation less sequential.",
+          "evidence_ids": [
+            "q005_e1"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q005_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 10,
+          "text": "We plan to extend the Transformer to problems involving input and output modalities other than text and to investigate local, restricted attention mechanisms to efficiently handle large inputs and outputs such as images, audio and video. Making generation less sequential is another research goals of ours.",
+          "chunk_ids": [
+            "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f"
+          ]
+        },
+        {
+          "evidence_id": "q005_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 10,
+          "text": "The code we used to train and evaluate our models is available at https://github.com/ tensorflow/tensor2tensor.",
+          "chunk_ids": [
+            "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f"
+          ]
+        }
+      ],
+      "notes": "Section 7 Conclusion.",
+      "relevant_chunk_ids": [
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f"
+      ],
+      "expected_pages": [
+        10
+      ]
+    },
+    {
+      "query_id": "q006",
+      "question": "Why does the inherently sequential nature of recurrent models become a bottleneck during training?",
+      "category": "conceptual",
+      "answerable": true,
+      "expected_answer": "Recurrent models generate hidden state ht as a function of ht-1 and the input at position t, which precludes parallelization within training examples and becomes critical at longer sequence lengths due to memory constraints limiting batching across examples.",
+      "expected_facts": [
+        {
+          "fact_id": "q006_f1",
+          "text": "Recurrent models compute hidden state ht sequentially from ht-1 and the input at position t.",
+          "evidence_ids": [
+            "q006_e1"
+          ]
+        },
+        {
+          "fact_id": "q006_f2",
+          "text": "This sequential dependency precludes parallelization within individual training examples.",
+          "evidence_ids": [
+            "q006_e1"
+          ]
+        },
+        {
+          "fact_id": "q006_f3",
+          "text": "At longer sequence lengths, memory constraints limit batching across examples.",
+          "evidence_ids": [
+            "q006_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q006_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 2,
+          "text": "Aligning the positions to steps in computation time, they generate a sequence of hidden states ht, as a function of the previous hidden state ht−1 and the input for position t. This inherently sequential nature precludes parallelization within training examples, which becomes critical at longer sequence lengths, as",
+          "chunk_ids": [
+            "6597816eb71d66bba4aeffb5fee5df921aab3edaaf7244eea51ad6485c2155e9",
+            "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb"
+          ]
+        },
+        {
+          "evidence_id": "q006_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 2,
+          "text": "memory constraints limit batching across examples.",
+          "chunk_ids": [
+            "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb"
+          ]
+        }
+      ],
+      "notes": "Section 1 Introduction.",
+      "relevant_chunk_ids": [
+        "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb",
+        "6597816eb71d66bba4aeffb5fee5df921aab3edaaf7244eea51ad6485c2155e9"
+      ],
+      "expected_pages": [
+        2
+      ]
+    },
+    {
+      "query_id": "q007",
+      "question": "Why does the Transformer need positional encodings added to its input embeddings?",
+      "category": "conceptual",
+      "answerable": true,
+      "expected_answer": "Because the Transformer contains no recurrence and no convolution, it must inject information about the relative or absolute position of tokens in the sequence so it can make use of token order.",
+      "expected_facts": [
+        {
+          "fact_id": "q007_f1",
+          "text": "The Transformer contains no recurrence and no convolution.",
+          "evidence_ids": [
+            "q007_e1"
+          ]
+        },
+        {
+          "fact_id": "q007_f2",
+          "text": "Positional encodings inject relative or absolute position information so the model can use sequence order.",
+          "evidence_ids": [
+            "q007_e1"
+          ]
+        },
+        {
+          "fact_id": "q007_f3",
+          "text": "Positional encodings have the same dimension dmodel as the input embeddings so they can be summed.",
+          "evidence_ids": [
+            "q007_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q007_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 6,
+          "text": "Since our model contains no recurrence and no convolution, in order for the model to make use of the order of the sequence, we must inject some information about the relative or absolute position of the tokens in the sequence.",
+          "chunk_ids": [
+            "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8"
+          ]
+        },
+        {
+          "evidence_id": "q007_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 6,
+          "text": "The positional encodings have the same dimension dmodel as the embeddings, so that the two can be summed.",
+          "chunk_ids": [
+            "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8"
+          ]
+        }
+      ],
+      "notes": "Section 3.5 Positional Encoding.",
+      "relevant_chunk_ids": [
+        "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8"
+      ],
+      "expected_pages": [
+        6
+      ]
+    },
+    {
+      "query_id": "q008",
+      "question": "Why do the authors scale the dot products by 1/sqrt(dk) in scaled dot-product attention?",
+      "category": "conceptual",
+      "answerable": true,
+      "expected_answer": "For large values of dk, the dot products grow large in magnitude (with variance dk when q and k components have mean 0 and variance 1), pushing the softmax function into regions with extremely small gradients; scaling by 1/sqrt(dk) counteracts this effect.",
+      "expected_facts": [
+        {
+          "fact_id": "q008_f1",
+          "text": "For large values of dk, dot products grow large in magnitude.",
+          "evidence_ids": [
+            "q008_e1"
+          ]
+        },
+        {
+          "fact_id": "q008_f2",
+          "text": "Large dot-product magnitudes push softmax into regions with extremely small gradients.",
+          "evidence_ids": [
+            "q008_e1"
+          ]
+        },
+        {
+          "fact_id": "q008_f3",
+          "text": "Scaling by 1/sqrt(dk) counteracts this effect.",
+          "evidence_ids": [
+            "q008_e1"
+          ]
+        },
+        {
+          "fact_id": "q008_f4",
+          "text": "Assuming independent components with mean 0 and variance 1, q dot k has mean 0 and variance dk.",
+          "evidence_ids": [
+            "q008_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q008_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 4,
+          "text": "We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients 4. To counteract this effect, we scale the dot products by",
+          "chunk_ids": [
+            "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+            "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536"
+          ]
+        },
+        {
+          "evidence_id": "q008_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 4,
+          "text": "assume that the components of q and k are independent random variables with mean 0 and variance 1. Then their dot product, q · k = Pdk i=1 qiki, has mean 0 and variance dk.",
+          "chunk_ids": [
+            "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536"
+          ]
+        }
+      ],
+      "notes": "Section 3.2.1 and Footnote 4.",
+      "relevant_chunk_ids": [
+        "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+        "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709"
+      ],
+      "expected_pages": [
+        4
+      ]
+    },
+    {
+      "query_id": "q009",
+      "question": "Why is multi-head attention beneficial compared to performing a single attention function with full dmodel dimensionality?",
+      "category": "conceptual",
+      "answerable": true,
+      "expected_answer": "Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions, whereas averaging in a single attention head inhibits this; reducing each head's dimension keeps total computational cost similar to single-head attention.",
+      "expected_facts": [
+        {
+          "fact_id": "q009_f1",
+          "text": "Multi-head attention lets the model jointly attend to information from different representation subspaces at different positions.",
+          "evidence_ids": [
+            "q009_e1"
+          ]
+        },
+        {
+          "fact_id": "q009_f2",
+          "text": "In a single attention head, averaging inhibits this capability.",
+          "evidence_ids": [
+            "q009_e1"
+          ]
+        },
+        {
+          "fact_id": "q009_f3",
+          "text": "Because each head has reduced dimension (dk = dv = dmodel/h), total computational cost is similar to full-dimensional single-head attention.",
+          "evidence_ids": [
+            "q009_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q009_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 5,
+          "text": "Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. With a single attention head, averaging inhibits this.",
+          "chunk_ids": [
+            "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293"
+          ]
+        },
+        {
+          "evidence_id": "q009_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 5,
+          "text": "For each of these we use dk = dv = dmodel/h = 64. Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality.",
+          "chunk_ids": [
+            "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293"
+          ]
+        }
+      ],
+      "notes": "Section 3.2.2 Multi-Head Attention.",
+      "relevant_chunk_ids": [
+        "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293"
+      ],
+      "expected_pages": [
+        5
+      ]
+    },
+    {
+      "query_id": "q010",
+      "question": "Why do the authors prefer sinusoidal positional encodings over learned positional embeddings even though they yield nearly identical results?",
+      "category": "conceptual",
+      "answerable": true,
+      "expected_answer": "They hypothesized that sinusoidal functions allow the model to easily attend by relative positions (since PE_{pos+k} is a linear function of PE_{pos}) and may allow the model to extrapolate to sequence lengths longer than those encountered during training.",
+      "expected_facts": [
+        {
+          "fact_id": "q010_f1",
+          "text": "For any fixed offset k, PE_{pos+k} can be represented as a linear function of PE_{pos}.",
+          "evidence_ids": [
+            "q010_e1"
+          ]
+        },
+        {
+          "fact_id": "q010_f2",
+          "text": "Sinusoidal positional encodings may allow extrapolation to sequence lengths longer than those seen during training.",
+          "evidence_ids": [
+            "q010_e2"
+          ]
+        },
+        {
+          "fact_id": "q010_f3",
+          "text": "Learned and sinusoidal positional encodings produced nearly identical results (Table 3 row E).",
+          "evidence_ids": [
+            "q010_e1"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q010_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 6,
+          "text": "We chose this function because we hypothesized it would allow the model to easily learn to attend by relative positions, since for any fixed offset k, PEpos+k can be represented as a linear function of PEpos. We also experimented with using learned positional embeddings [9] instead, and found that the two versions produced nearly identical results (see Table 3 row (E)).",
+          "chunk_ids": [
+            "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0"
+          ]
+        },
+        {
+          "evidence_id": "q010_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 6,
+          "text": "We chose the sinusoidal version because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training.",
+          "chunk_ids": [
+            "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9"
+          ]
+        }
+      ],
+      "notes": "Section 3.5 Positional Encoding.",
+      "relevant_chunk_ids": [
+        "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+        "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9"
+      ],
+      "expected_pages": [
+        6
+      ]
+    },
+    {
+      "query_id": "q011",
+      "question": "How is each encoder layer structured, including its sub-layers, residual connections, and normalization?",
+      "category": "mechanism",
+      "answerable": true,
+      "expected_answer": "Each encoder layer has two sub-layers: a multi-head self-attention mechanism and a position-wise fully connected feed-forward network. Each sub-layer is wrapped in a residual connection followed by layer normalization, producing LayerNorm(x + Sublayer(x)) with output dimension dmodel = 512.",
+      "expected_facts": [
+        {
+          "fact_id": "q011_f1",
+          "text": "First sub-layer is a multi-head self-attention mechanism.",
+          "evidence_ids": [
+            "q011_e1"
+          ]
+        },
+        {
+          "fact_id": "q011_f2",
+          "text": "Second sub-layer is a position-wise fully connected feed-forward network.",
+          "evidence_ids": [
+            "q011_e1"
+          ]
+        },
+        {
+          "fact_id": "q011_f3",
+          "text": "Each sub-layer uses a residual connection followed by layer normalization: LayerNorm(x + Sublayer(x)).",
+          "evidence_ids": [
+            "q011_e1"
+          ]
+        },
+        {
+          "fact_id": "q011_f4",
+          "text": "All sub-layers and embedding layers produce outputs of dimension dmodel = 512.",
+          "evidence_ids": [
+            "q011_e1"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q011_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 3,
+          "text": "Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simple, position-wise fully connected feed-forward network. We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]. That is, the output of each sub-layer is LayerNorm(x + Sublayer(x)), where Sublayer(x) is the function implemented by the sub-layer itself. To facilitate these residual connections, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension dmodel = 512.",
+          "chunk_ids": [
+            "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d"
+          ]
+        }
+      ],
+      "notes": "Section 3.1 Encoder.",
+      "relevant_chunk_ids": [
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d"
+      ],
+      "expected_pages": [
+        3
+      ]
+    },
+    {
+      "query_id": "q012",
+      "question": "In what three ways does the Transformer use multi-head attention across its encoder and decoder?",
+      "category": "mechanism",
+      "answerable": true,
+      "expected_answer": "1) Encoder-decoder attention uses queries from the previous decoder layer and keys/values from the encoder output. 2) Encoder self-attention takes queries, keys, and values from the previous encoder layer so each position attends to all positions in the previous layer. 3) Decoder self-attention lets each position attend only up to and including itself, masking illegal future connections to -infinity before softmax.",
+      "expected_facts": [
+        {
+          "fact_id": "q012_f1",
+          "text": "Encoder-decoder attention: queries from previous decoder layer; keys and values from encoder output.",
+          "evidence_ids": [
+            "q012_e1"
+          ]
+        },
+        {
+          "fact_id": "q012_f2",
+          "text": "Encoder self-attention: queries, keys, and values all come from the previous encoder layer.",
+          "evidence_ids": [
+            "q012_e1"
+          ]
+        },
+        {
+          "fact_id": "q012_f3",
+          "text": "Decoder self-attention: each position attends up to and including itself, masking illegal connections to -infinity before softmax.",
+          "evidence_ids": [
+            "q012_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q012_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 5,
+          "text": "In \"encoder-decoder attention\" layers, the queries come from the previous decoder layer, and the memory keys and values come from the output of the encoder. This allows every position in the decoder to attend over all positions in the input sequence. This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [38, 2, 9]. • The encoder contains self-attention layers. In a self-attention layer all of the keys, values and queries come from the same place, in this case, the output of the previous layer in the encoder.",
+          "chunk_ids": [
+            "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303"
+          ]
+        },
+        {
+          "evidence_id": "q012_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 5,
+          "text": "Similarly, self-attention layers in the decoder allow each position in the decoder to attend to all positions in the decoder up to and including that position. We need to prevent leftward information flow in the decoder to preserve the auto-regressive property. We implement this inside of scaled dot-product attention by masking out (setting to −∞) all values in the input of the softmax which correspond to illegal connections.",
+          "chunk_ids": [
+            "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90"
+          ]
+        }
+      ],
+      "notes": "Section 3.2.3 Applications of Attention in our Model.",
+      "relevant_chunk_ids": [
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90"
+      ],
+      "expected_pages": [
+        5
+      ]
+    },
+    {
+      "query_id": "q013",
+      "question": "How is masking implemented inside the decoder self-attention sub-layer to preserve the auto-regressive property?",
+      "category": "mechanism",
+      "answerable": true,
+      "expected_answer": "Inside scaled dot-product attention, all values in the softmax input corresponding to illegal (future/subsequent) connections are masked out by setting them to -infinity; combined with output embeddings being offset by one position, predictions for position i depend only on known outputs before position i.",
+      "expected_facts": [
+        {
+          "fact_id": "q013_f1",
+          "text": "Masking sets all illegal connection values in the input of the softmax to -infinity inside scaled dot-product attention.",
+          "evidence_ids": [
+            "q013_e2"
+          ]
+        },
+        {
+          "fact_id": "q013_f2",
+          "text": "Output embeddings are offset by one position.",
+          "evidence_ids": [
+            "q013_e1"
+          ]
+        },
+        {
+          "fact_id": "q013_f3",
+          "text": "This ensures predictions for position i depend only on known outputs at positions less than i.",
+          "evidence_ids": [
+            "q013_e1"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q013_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 3,
+          "text": "This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for position i can depend only on the known outputs at positions less than i.",
+          "chunk_ids": [
+            "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7"
+          ]
+        },
+        {
+          "evidence_id": "q013_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 5,
+          "text": "We implement this inside of scaled dot-product attention by masking out (setting to −∞) all values in the input of the softmax which correspond to illegal connections.",
+          "chunk_ids": [
+            "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90"
+          ]
+        }
+      ],
+      "notes": "Section 3.1 Decoder and Section 3.2.3.",
+      "relevant_chunk_ids": [
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90"
+      ],
+      "expected_pages": [
+        3,
+        5
+      ]
+    },
+    {
+      "query_id": "q014",
+      "question": "How does the position-wise feed-forward network transform each position's representation?",
+      "category": "mechanism",
+      "answerable": true,
+      "expected_answer": "It applies two linear transformations with a ReLU activation in between: FFN(x) = max(0, xW1 + b1)W2 + b2, identically and separately to each position (with different parameters per layer), projecting from dmodel = 512 to inner dimension dff = 2048 and back to 512.",
+      "expected_facts": [
+        {
+          "fact_id": "q014_f1",
+          "text": "Consists of two linear transformations with a ReLU activation in between: FFN(x) = max(0, xW1 + b1)W2 + b2.",
+          "evidence_ids": [
+            "q014_e1"
+          ]
+        },
+        {
+          "fact_id": "q014_f2",
+          "text": "Applied separately and identically to each position, using different parameters across layers.",
+          "evidence_ids": [
+            "q014_e1",
+            "q014_e2"
+          ]
+        },
+        {
+          "fact_id": "q014_f3",
+          "text": "Equivalent to two convolutions with kernel size 1.",
+          "evidence_ids": [
+            "q014_e2"
+          ]
+        },
+        {
+          "fact_id": "q014_f4",
+          "text": "Input and output dimensionality is dmodel = 512; inner-layer dimensionality is dff = 2048.",
+          "evidence_ids": [
+            "q014_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q014_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 5,
+          "text": "This consists of two linear transformations with a ReLU activation in between. FFN(x) = max(0, xW1 + b1)W2 + b2 (2)",
+          "chunk_ids": [
+            "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+            "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49"
+          ]
+        },
+        {
+          "evidence_id": "q014_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 5,
+          "text": "While the linear transformations are the same across different positions, they use different parameters from layer to layer. Another way of describing this is as two convolutions with kernel size 1. The dimensionality of input and output is dmodel = 512, and the inner-layer has dimensionality dff = 2048.",
+          "chunk_ids": [
+            "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49"
+          ]
+        }
+      ],
+      "notes": "Section 3.3 Position-wise Feed-Forward Networks.",
+      "relevant_chunk_ids": [
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49"
+      ],
+      "expected_pages": [
+        5
+      ]
+    },
+    {
+      "query_id": "q015",
+      "question": "How does the Transformer share weights between embeddings and the pre-softmax linear layer, and how are embedding weights scaled?",
+      "category": "mechanism",
+      "answerable": true,
+      "expected_answer": "The Transformer shares the same learned weight matrix between the input token embedding layer, output token embedding layer, and the pre-softmax linear transformation, and multiplies those weights by sqrt(dmodel) in the embedding layers.",
+      "expected_facts": [
+        {
+          "fact_id": "q015_f1",
+          "text": "The same weight matrix is shared between the two embedding layers and the pre-softmax linear transformation.",
+          "evidence_ids": [
+            "q015_e1"
+          ]
+        },
+        {
+          "fact_id": "q015_f2",
+          "text": "In the embedding layers, the shared weights are multiplied by sqrt(dmodel).",
+          "evidence_ids": [
+            "q015_e1"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q015_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 5,
+          "text": "In our model, we share the same weight matrix between the two embedding layers and the pre-softmax linear transformation, similar to [30]. In the embedding layers, we multiply those weights by √dmodel.",
+          "chunk_ids": [
+            "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+            "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b"
+          ]
+        }
+      ],
+      "notes": "Section 3.4 Embeddings and Softmax.",
+      "relevant_chunk_ids": [
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49"
+      ],
+      "expected_pages": [
+        5
+      ]
+    },
+    {
+      "query_id": "q016",
+      "question": "How do self-attention and recurrent layers compare in per-layer complexity, minimum sequential operations, and maximum path length?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_answer": "Self-attention has complexity O(n^2 * d), O(1) sequential operations, and O(1) maximum path length; recurrent layers have complexity O(n * d^2), O(n) sequential operations, and O(n) maximum path length. Thus self-attention is faster per layer when sequence length n < d.",
+      "expected_facts": [
+        {
+          "fact_id": "q016_f1",
+          "text": "Self-attention: complexity O(n^2 * d), sequential operations O(1), max path length O(1).",
+          "evidence_ids": [
+            "q016_e1"
+          ]
+        },
+        {
+          "fact_id": "q016_f2",
+          "text": "Recurrent: complexity O(n * d^2), sequential operations O(n), max path length O(n).",
+          "evidence_ids": [
+            "q016_e1"
+          ]
+        },
+        {
+          "fact_id": "q016_f3",
+          "text": "Self-attention is faster than recurrent layers when sequence length n < representation dimension d.",
+          "evidence_ids": [
+            "q016_e2",
+            "q016_e3"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q016_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 6,
+          "text": "Self-Attention O(n2 · d) O(1) O(1) Recurrent O(n · d2) O(n) O(n)",
+          "chunk_ids": [
+            "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b"
+          ]
+        },
+        {
+          "evidence_id": "q016_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 6,
+          "text": "In terms of computational complexity, self-attention layers are faster than recurrent layers when the sequence",
+          "chunk_ids": [
+            "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c"
+          ]
+        },
+        {
+          "evidence_id": "q016_e3",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "length n is smaller than the representation dimensionality d",
+          "chunk_ids": [
+            "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c"
+          ]
+        }
+      ],
+      "notes": "Table 1 and Section 4.",
+      "relevant_chunk_ids": [
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+        "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c"
+      ],
+      "expected_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "query_id": "q017",
+      "question": "How does additive attention compare to dot-product attention in speed, space efficiency, and performance at different key dimensions dk?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_answer": "Although similar in theoretical complexity, dot-product attention is much faster and more space-efficient in practice because it uses optimized matrix multiplication. For small dk the two perform similarly, while for larger dk additive attention outperforms unscaled dot-product attention.",
+      "expected_facts": [
+        {
+          "fact_id": "q017_f1",
+          "text": "Additive and dot-product attention have similar theoretical complexity.",
+          "evidence_ids": [
+            "q017_e1"
+          ]
+        },
+        {
+          "fact_id": "q017_f2",
+          "text": "Dot-product attention is much faster and more space-efficient in practice due to optimized matrix multiplication.",
+          "evidence_ids": [
+            "q017_e1"
+          ]
+        },
+        {
+          "fact_id": "q017_f3",
+          "text": "For small dk both perform similarly, but additive attention outperforms unscaled dot-product attention for larger dk.",
+          "evidence_ids": [
+            "q017_e1"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q017_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 4,
+          "text": "While the two are similar in theoretical complexity, dot-product attention is much faster and more space-efficient in practice, since it can be implemented using highly optimized matrix multiplication code. While for small values of dk the two mechanisms perform similarly, additive attention outperforms dot product attention without scaling for larger values of dk [3].",
+          "chunk_ids": [
+            "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709"
+          ]
+        }
+      ],
+      "notes": "Section 3.2.1 Scaled Dot-Product Attention.",
+      "relevant_chunk_ids": [
+        "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709"
+      ],
+      "expected_pages": [
+        4
+      ]
+    },
+    {
+      "query_id": "q018",
+      "question": "How does the Transformer's maximum path length compare to ConvS2S and ByteNet for connecting arbitrary sequence positions?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_answer": "ConvS2S grows linearly with distance O(n/k) and ByteNet grows logarithmically O(log_k(n)), whereas the Transformer reduces the number of operations/path length to a constant O(1).",
+      "expected_facts": [
+        {
+          "fact_id": "q018_f1",
+          "text": "In ConvS2S (contiguous convolutions), operations/path length grow linearly with distance (O(n/k)).",
+          "evidence_ids": [
+            "q018_e1",
+            "q018_e3"
+          ]
+        },
+        {
+          "fact_id": "q018_f2",
+          "text": "In ByteNet (dilated convolutions), operations/path length grow logarithmically with distance (O(log_k(n))).",
+          "evidence_ids": [
+            "q018_e1",
+            "q018_e3"
+          ]
+        },
+        {
+          "fact_id": "q018_f3",
+          "text": "In the Transformer, operations/path length are constant (O(1)).",
+          "evidence_ids": [
+            "q018_e1",
+            "q018_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q018_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 2,
+          "text": "In these models, the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet. This makes it more difficult to learn dependencies between distant positions [12]. In the Transformer this is reduced to a constant number of operations",
+          "chunk_ids": [
+            "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7"
+          ]
+        },
+        {
+          "evidence_id": "q018_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 6,
+          "text": "Self-Attention O(n2 · d) O(1) O(1)",
+          "chunk_ids": [
+            "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b"
+          ]
+        },
+        {
+          "evidence_id": "q018_e3",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "Doing so requires a stack of O(n/k) convolutional layers in the case of contiguous kernels, or O(logk(n)) in the case of dilated convolutions [18]",
+          "chunk_ids": [
+            "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b"
+          ]
+        }
+      ],
+      "notes": "Section 2, Table 1, and Section 4.",
+      "relevant_chunk_ids": [
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+        "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7"
+      ],
+      "expected_pages": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "query_id": "q019",
+      "question": "How did the 4-layer Transformer perform on English constituency parsing (WSJ Section 23 F1) compared to previously reported models?",
+      "category": "comparison",
+      "answerable": true,
+      "expected_answer": "It achieved 91.3 F1 in the WSJ-only discriminative setting (beating Vinyals & Kaiser 88.3, Petrov 90.4, and Zhu 90.4, trailing only Dyer et al. discriminative at 91.7) and 92.7 F1 in the semi-supervised setting (beating Vinyals & Kaiser 92.1 and McClosky 92.1, trailing only Luong 93.0 and Dyer generative RNNG 93.3).",
+      "expected_facts": [
+        {
+          "fact_id": "q019_f1",
+          "text": "Transformer (4 layers) achieved 91.3 F1 on WSJ-only discriminative parsing.",
+          "evidence_ids": [
+            "q019_e1"
+          ]
+        },
+        {
+          "fact_id": "q019_f2",
+          "text": "It outperformed BerkeleyParser/Petrov (90.4), Zhu (90.4), and Vinyals & Kaiser (88.3), trailing Dyer et al. (91.7).",
+          "evidence_ids": [
+            "q019_e1"
+          ]
+        },
+        {
+          "fact_id": "q019_f3",
+          "text": "In the semi-supervised setting it achieved 92.7 F1, outperforming Vinyals & Kaiser (92.1) and McClosky (92.1).",
+          "evidence_ids": [
+            "q019_e2"
+          ]
+        },
+        {
+          "fact_id": "q019_f4",
+          "text": "It trailed only Luong et al. multi-task (93.0) and Dyer et al. generative RNNG (93.3).",
+          "evidence_ids": [
+            "q019_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q019_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 10,
+          "text": "Vinyals & Kaiser el al. (2014) [37] WSJ only, discriminative 88.3 Petrov et al. (2006) [29] WSJ only, discriminative 90.4 Zhu et al. (2013) [40] WSJ only, discriminative 90.4 Dyer et al. (2016) [8] WSJ only, discriminative 91.7 Transformer (4 layers) WSJ only, discriminative 91.3",
+          "chunk_ids": [
+            "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b"
+          ]
+        },
+        {
+          "evidence_id": "q019_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 10,
+          "text": "McClosky et al. (2006) [26] semi-supervised 92.1 Vinyals & Kaiser el al. (2014) [37] semi-supervised 92.1 Transformer (4 layers) semi-supervised 92.7 Luong et al. (2015) [23] multi-task 93.0 Dyer et al. (2016) [8] generative 93.3",
+          "chunk_ids": [
+            "1f2937906d8303ef55d1ab23ebb338cd69d5cbc2b8c3ab91f32a57d8c12003a5"
+          ]
+        }
+      ],
+      "notes": "Table 4 (WSJ Section 23 F1).",
+      "relevant_chunk_ids": [
+        "1f2937906d8303ef55d1ab23ebb338cd69d5cbc2b8c3ab91f32a57d8c12003a5",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b"
+      ],
+      "expected_pages": [
+        10
+      ]
+    },
+    {
+      "query_id": "q020",
+      "question": "What BLEU scores and estimated training FLOPs did the base and big Transformer models achieve on WMT 2014 English-to-German and English-to-French in Table 2?",
+      "category": "numerical",
+      "answerable": true,
+      "expected_answer": "Transformer (base): 27.3 BLEU (EN-DE, 3.3*10^18 FLOPs) and 38.1 BLEU (EN-FR). Transformer (big): 28.4 BLEU (EN-DE, 2.3*10^19 FLOPs) and 41.8 BLEU (EN-FR).",
+      "expected_facts": [
+        {
+          "fact_id": "q020_f1",
+          "text": "Transformer (base): 27.3 EN-DE BLEU, 38.1 EN-FR BLEU, 3.3 * 10^18 EN-DE FLOPs.",
+          "evidence_ids": [
+            "q020_e1"
+          ]
+        },
+        {
+          "fact_id": "q020_f2",
+          "text": "Transformer (big): 28.4 EN-DE BLEU, 41.8 EN-FR BLEU, 2.3 * 10^19 EN-DE FLOPs.",
+          "evidence_ids": [
+            "q020_e1"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q020_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 8,
+          "text": "Transformer (base model) 27.3 38.1 3.3 · 1018 Transformer (big) 28.4 41.8 2.3 · 1019",
+          "chunk_ids": [
+            "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6"
+          ]
+        }
+      ],
+      "notes": "Table 2 (note: Section 6.1 prose reports 41.0 for EN-FR big, while Abstract and Table 2 report 41.8).",
+      "relevant_chunk_ids": [
+        "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6"
+      ],
+      "expected_pages": [
+        8
+      ]
+    },
+    {
+      "query_id": "q021",
+      "question": "What hardware, step time, total training steps, and wall-clock training time were used for the base and big Transformer models?",
+      "category": "numerical",
+      "answerable": true,
+      "expected_answer": "Both models were trained on one machine with 8 NVIDIA P100 GPUs. Base models took ~0.4 s/step for 100,000 steps (12 hours); big models took 1.0 s/step for 300,000 steps (3.5 days).",
+      "expected_facts": [
+        {
+          "fact_id": "q021_f1",
+          "text": "Hardware: one machine with 8 NVIDIA P100 GPUs.",
+          "evidence_ids": [
+            "q021_e1"
+          ]
+        },
+        {
+          "fact_id": "q021_f2",
+          "text": "Base model: ~0.4 seconds per step, 100,000 steps (12 hours).",
+          "evidence_ids": [
+            "q021_e1"
+          ]
+        },
+        {
+          "fact_id": "q021_f3",
+          "text": "Big model: 1.0 second per step, 300,000 steps (3.5 days).",
+          "evidence_ids": [
+            "q021_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q021_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "We trained our models on one machine with 8 NVIDIA P100 GPUs. For our base models using the hyperparameters described throughout the paper, each training step took about 0.4 seconds. We trained the base models for a total of 100,000 steps or 12 hours.",
+          "chunk_ids": [
+            "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9"
+          ]
+        },
+        {
+          "evidence_id": "q021_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "For our big models,(described on the bottom line of table 3), step time was 1.0 seconds. The big models were trained for 300,000 steps (3.5 days).",
+          "chunk_ids": [
+            "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc"
+          ]
+        }
+      ],
+      "notes": "Section 5.2 Hardware and Schedule.",
+      "relevant_chunk_ids": [
+        "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc"
+      ],
+      "expected_pages": [
+        7
+      ]
+    },
+    {
+      "query_id": "q022",
+      "question": "How many parameters do the base and big Transformer models have, and what are their dev BLEU scores on newstest2013 in Table 3?",
+      "category": "numerical",
+      "answerable": true,
+      "expected_answer": "The base model has 65 million parameters with 25.8 dev BLEU (4.92 PPL); the big model has 213 million parameters with 26.4 dev BLEU (4.33 PPL).",
+      "expected_facts": [
+        {
+          "fact_id": "q022_f1",
+          "text": "Base model: 65 * 10^6 parameters, 25.8 dev BLEU, 4.92 PPL on newstest2013.",
+          "evidence_ids": [
+            "q022_e1"
+          ]
+        },
+        {
+          "fact_id": "q022_f2",
+          "text": "Big model: 213 * 10^6 parameters, 26.4 dev BLEU, 4.33 PPL on newstest2013.",
+          "evidence_ids": [
+            "q022_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q022_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 9,
+          "text": "base 6 512 2048 8 64 64 0.1 0.1 100K 4.92 25.8 65",
+          "chunk_ids": [
+            "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5"
+          ]
+        },
+        {
+          "evidence_id": "q022_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 9,
+          "text": "big 6 1024 4096 16 0.3 300K 4.33 26.4 213",
+          "chunk_ids": [
+            "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f"
+          ]
+        }
+      ],
+      "notes": "Table 3.",
+      "relevant_chunk_ids": [
+        "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5"
+      ],
+      "expected_pages": [
+        9
+      ]
+    },
+    {
+      "query_id": "q023",
+      "question": "In Table 3 rows (A), how does changing the number of attention heads from h = 1 to h = 32 affect dev BLEU on newstest2013?",
+      "category": "numerical",
+      "answerable": true,
+      "expected_answer": "With constant compute, h = 1 drops to 24.9 BLEU (0.9 BLEU worse than the base setting h = 8 at 25.8), h = 4 gets 25.5, h = 16 gets 25.8, and h = 32 drops to 25.4 BLEU.",
+      "expected_facts": [
+        {
+          "fact_id": "q023_f1",
+          "text": "h = 1 (dk = dv = 512): 24.9 BLEU (0.9 worse than best).",
+          "evidence_ids": [
+            "q023_e1",
+            "q023_e2"
+          ]
+        },
+        {
+          "fact_id": "q023_f2",
+          "text": "h = 4 (dk = dv = 128): 25.5 BLEU.",
+          "evidence_ids": [
+            "q023_e1"
+          ]
+        },
+        {
+          "fact_id": "q023_f3",
+          "text": "h = 8 base (dk = dv = 64): 25.8 BLEU.",
+          "evidence_ids": [
+            "q023_e1"
+          ]
+        },
+        {
+          "fact_id": "q023_f4",
+          "text": "h = 16 (dk = dv = 32): 25.8 BLEU.",
+          "evidence_ids": [
+            "q023_e1"
+          ]
+        },
+        {
+          "fact_id": "q023_f5",
+          "text": "h = 32 (dk = dv = 16): 25.4 BLEU.",
+          "evidence_ids": [
+            "q023_e1"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q023_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 9,
+          "text": "base 6 512 2048 8 64 64 0.1 0.1 100K 4.92 25.8 65 (A) 1 512 512 5.29 24.9 4 128 128 5.00 25.5 16 32 32 4.91 25.8 32 16 16 5.01 25.4",
+          "chunk_ids": [
+            "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5"
+          ]
+        },
+        {
+          "evidence_id": "q023_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 9,
+          "text": "While single-head attention is 0.9 BLEU worse than the best setting, quality also drops",
+          "chunk_ids": [
+            "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f"
+          ]
+        }
+      ],
+      "notes": "Table 3 rows (A) and Section 6.2.",
+      "relevant_chunk_ids": [
+        "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5"
+      ],
+      "expected_pages": [
+        9
+      ]
+    },
+    {
+      "query_id": "q024",
+      "question": "What are the total parameter count, training step duration, and total training steps for the model that achieved 28.4 BLEU on WMT 2014 English-to-German?",
+      "category": "multi_hop",
+      "answerable": true,
+      "expected_answer": "The 28.4 BLEU score was achieved by Transformer (big), which has 213 million parameters (Table 3) and was trained for 300,000 steps at 1.0 second per step (3.5 days on 8 P100 GPUs).",
+      "expected_facts": [
+        {
+          "fact_id": "q024_f1",
+          "text": "28.4 BLEU on WMT 2014 EN-DE was achieved by Transformer (big).",
+          "evidence_ids": [
+            "q024_e1"
+          ]
+        },
+        {
+          "fact_id": "q024_f2",
+          "text": "Transformer (big) has 213 * 10^6 parameters (Table 3).",
+          "evidence_ids": [
+            "q024_e2"
+          ]
+        },
+        {
+          "fact_id": "q024_f3",
+          "text": "Transformer (big) trained for 300,000 steps at 1.0 second per step (3.5 days on 8 P100 GPUs).",
+          "evidence_ids": [
+            "q024_e3"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q024_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 8,
+          "text": "the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4. The configuration of this model is listed in the bottom line of Table 3. Training took 3.5 days on 8 P100 GPUs.",
+          "chunk_ids": [
+            "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f"
+          ]
+        },
+        {
+          "evidence_id": "q024_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 9,
+          "text": "big 6 1024 4096 16 0.3 300K 4.33 26.4 213",
+          "chunk_ids": [
+            "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f"
+          ]
+        },
+        {
+          "evidence_id": "q024_e3",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "For our big models,(described on the bottom line of table 3), step time was 1.0 seconds. The big models were trained for 300,000 steps (3.5 days).",
+          "chunk_ids": [
+            "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc"
+          ]
+        }
+      ],
+      "notes": "Connects Section 6.1 (28.4 BLEU -> Transformer big) with Table 3 (213M params) and Section 5.2 (300K steps, 1.0s/step).",
+      "relevant_chunk_ids": [
+        "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc"
+      ],
+      "expected_pages": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "query_id": "q025",
+      "question": "How did the dropout rate used for the big Transformer model differ between English-to-German and English-to-French training?",
+      "category": "multi_hop",
+      "answerable": true,
+      "expected_answer": "The big Transformer model used Pdrop = 0.3 for English-to-German (Table 3 bottom row), whereas for English-to-French it used Pdrop = 0.1 (Section 6.1).",
+      "expected_facts": [
+        {
+          "fact_id": "q025_f1",
+          "text": "In Table 3 (English-to-German), Transformer (big) has Pdrop = 0.3.",
+          "evidence_ids": [
+            "q025_e1"
+          ]
+        },
+        {
+          "fact_id": "q025_f2",
+          "text": "In Section 6.1, Transformer (big) trained for English-to-French used Pdrop = 0.1 instead of 0.3.",
+          "evidence_ids": [
+            "q025_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q025_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 9,
+          "text": "big 6 1024 4096 16 0.3 300K 4.33 26.4 213",
+          "chunk_ids": [
+            "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f"
+          ]
+        },
+        {
+          "evidence_id": "q025_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 8,
+          "text": "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3.",
+          "chunk_ids": [
+            "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f"
+          ]
+        }
+      ],
+      "notes": "Requires combining Table 3 big config with Section 6.1 EN-FR note.",
+      "relevant_chunk_ids": [
+        "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f"
+      ],
+      "expected_pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "query_id": "q026",
+      "question": "If the authors restricted self-attention to a neighborhood of size r for very long sequences, what would happen to the per-layer complexity and maximum path length compared to standard self-attention?",
+      "category": "multi_hop",
+      "answerable": true,
+      "expected_answer": "Per-layer complexity would change from O(n^2 * d) to O(r * n * d), while maximum path length would increase from O(1) to O(n/r), keeping sequential operations at O(1).",
+      "expected_facts": [
+        {
+          "fact_id": "q026_f1",
+          "text": "Standard self-attention has complexity O(n^2 * d), sequential ops O(1), and max path length O(1).",
+          "evidence_ids": [
+            "q026_e1"
+          ]
+        },
+        {
+          "fact_id": "q026_f2",
+          "text": "Restricted self-attention reduces complexity to O(r * n * d).",
+          "evidence_ids": [
+            "q026_e1"
+          ]
+        },
+        {
+          "fact_id": "q026_f3",
+          "text": "Restricted self-attention increases max path length to O(n/r) while keeping sequential ops at O(1).",
+          "evidence_ids": [
+            "q026_e1",
+            "q026_e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "q026_e1",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 6,
+          "text": "Self-Attention O(n2 · d) O(1) O(1) Recurrent O(n · d2) O(n) O(n) Convolutional O(k · n · d2) O(1) O(logk(n)) Self-Attention (restricted) O(r · n · d) O(1) O(n/r)",
+          "chunk_ids": [
+            "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b"
+          ]
+        },
+        {
+          "evidence_id": "q026_e2",
+          "document_id": "attention_is_all_you_need",
+          "page_number": 7,
+          "text": "To improve computational performance for tasks involving very long sequences, self-attention could be restricted to considering only a neighborhood of size r in the input sequence centered around the respective output position. This would increase the maximum path length to O(n/r).",
+          "chunk_ids": [
+            "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b"
+          ]
+        }
+      ],
+      "notes": "Combines Table 1 and Section 4 discussion of restricted self-attention.",
+      "relevant_chunk_ids": [
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b"
+      ],
+      "expected_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "query_id": "q027",
+      "question": "How much did the cloud GPU compute cost in US dollars to train the Transformer (big) model for 3.5 days?",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_facts": [],
+      "evidence": [],
+      "notes": "The paper reports hardware (8 NVIDIA P100 GPUs), wall-clock time, and FLOPs, but does not provide monetary compute cost in dollars.",
+      "relevant_chunk_ids": [],
+      "expected_pages": []
+    },
+    {
+      "query_id": "q028",
+      "question": "What exact score did the Transformer achieve on the GLUE benchmark or SQuAD question-answering dataset?",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_facts": [],
+      "evidence": [],
+      "notes": "The paper only evaluates on WMT 2014 EN-DE/EN-FR machine translation and English constituency parsing (WSJ); GLUE and SQuAD are never evaluated.",
+      "relevant_chunk_ids": [],
+      "expected_pages": []
+    },
+    {
+      "query_id": "q029",
+      "question": "What random seed values were used to initialize model weights for reproducibility across the reported experiments?",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_facts": [],
+      "evidence": [],
+      "notes": "The paper does not report random seeds or weight initialization schemes.",
+      "relevant_chunk_ids": [],
+      "expected_pages": []
+    },
+    {
+      "query_id": "q030",
+      "question": "How does the Transformer perform when fine-tuned for English-to-Japanese machine translation?",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_facts": [],
+      "evidence": [],
+      "notes": "The paper does not report any English-to-Japanese translation experiments or results.",
+      "relevant_chunk_ids": [],
+      "expected_pages": []
+    }
+  ]
+}

@@ -22,11 +22,16 @@ def build_chunks(
     )
 
 
+
+
 def load_chunks(catalogue_path: Path) -> list[Chunk]:
     chunks = []
 
     with catalogue_path.open(encoding="utf-8") as file:
         for line in file:
+            if not line.strip():
+                continue
+
             data = json.loads(line)
 
             chunks.append(
@@ -34,6 +39,7 @@ def load_chunks(catalogue_path: Path) -> list[Chunk]:
                     chunk_id=data["chunk_id"],
                     document_id=data["document_id"],
                     text=data["text"],
+                    metadata=data.get("metadata", {}),
                     page_numbers=data["page_numbers"],
                 )
             )

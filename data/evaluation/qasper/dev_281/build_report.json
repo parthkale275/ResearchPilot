@@ -1,0 +1,219 @@
+{
+  "selected_papers": 281,
+  "total_questions": 1005,
+  "included_questions": 888,
+  "excluded_questions": 117,
+  "corpus_paragraphs": 13266,
+  "answerable_annotations": 1601,
+  "unanswerable_annotations": 163,
+  "annotations_with_evidence": 1552,
+  "matched_evidence_items": 2426,
+  "unmatched_evidence_items": 129,
+  "float_evidence_items": 253,
+  "excluded_reasons": {
+    "no_answerable_annotation": 60,
+    "no_matched_text_evidence": 57
+  },
+  "unmatched_examples": [
+    {
+      "query_id": "qasper:1605.06083:26c2e1eb12143d985e4fb50543cf0d1eb4395e67",
+      "question": "What biases are found in the dataset?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 3,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1610.08815:fabf6fdcfb4c4c7affaa1e4336658c1e6635b1bf",
+      "question": "Which benchmark datasets are used?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 7,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1610.09225:3611a72f754de1e256fbd25b012197e1c24e8470",
+      "question": "Do they remove seasonality from the time series?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 1,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 1,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1702.03856:53aa07cc4cc4e7107789ae637dbda8c9f6c1e6aa",
+      "question": "what challenges are identified?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 5,
+      "unmatched_evidence_items": 4,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1704.04452:1522ccedbb1f668958f24cca070f640274bc2549",
+      "question": "What type of evaluation is proposed for this task?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 1,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1704.04452:97466a37525536086ed5d6e5ed143df085682318",
+      "question": "What baseline system is proposed?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 1,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1802.08636:a6d3e57de796172c236e33a6ceb4cca793dc2315",
+      "question": "What are the baselines?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 1,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 1,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1804.07789:1088255980541382a2aa2c0319427702172bbf84",
+      "question": "What is a bifocal attention mechanism?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 4,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1805.07133:1269c5d8f61e821ee0029080c5ba2500421d5fa6",
+      "question": "what methods were used to reduce data sparsity effects?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 4,
+      "unmatched_evidence_items": 2,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1808.03738:27dbbd63c86d6ca82f251d4f2f030ed3e88f58fa",
+      "question": "what NMT models did they compare with?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 2,
+      "unmatched_evidence_items": 2,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1809.02279:c2eb743c9d0baf1781c3c0df9533fab588250af3",
+      "question": "Which models did they experiment with?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 4,
+      "unmatched_evidence_items": 4,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1811.00383:37861be6aecd9242c4fdccdfcd06e48f3f1f8f81",
+      "question": "On how many language pairs do they show that preordering assisting language sentences helps translation quality?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 2,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1811.00383:7e62a53823aba08bc26b2812db016f5ce6159565",
+      "question": "Which dataset(s) do they experiment with?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 2,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1902.09666:290ee79b5e3872e0496a6a0fc9b103ab7d8f6c30",
+      "question": "What are the three layers of the annotation scheme?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 4,
+      "unmatched_evidence_items": 3,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1903.11283:b6f466e0fdcb310ecd212fd90396d9d13e0c0504",
+      "question": "Do they introduce errors in the data or does the data already contain them?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 6,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1904.01548:7d2f812cb345bb3ab91eb8cbbdeefd4b58f65569",
+      "question": "Which two pairs of ERPs from the literature benefit from joint training?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 1,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 1,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1904.01548:bd6dc38a9ac8d329114172194b0820766458dacc",
+      "question": "What datasets are used?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 2,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1906.00790:4aa9b60c0ccd379c6fb089c84a6c7b872ee9ec4f",
+      "question": "What set of approaches to hashtag segmentation are proposed?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 1,
+      "unmatched_evidence_items": 4,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1906.06849:5529f26f72ce47440c2a64248063a6d5892b9fde",
+      "question": "what quantitative analysis is done?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 0,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1906.08593:b14217978ad9c3c9b6b1ce393b1b5c6e7f49ecab",
+      "question": "On which tasks do they test their conflict method?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 0,
+      "unmatched_evidence_items": 4,
+      "float_evidence_items": 0
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "selected_papers": 100,
+  "total_questions": 303,
+  "included_questions": 245,
+  "excluded_questions": 58,
+  "corpus_paragraphs": 5021,
+  "answerable_annotations": 280,
+  "unanswerable_annotations": 34,
+  "annotations_with_evidence": 268,
+  "matched_evidence_items": 420,
+  "unmatched_evidence_items": 11,
+  "float_evidence_items": 42,
+  "excluded_reasons": {
+    "no_matched_text_evidence": 27,
+    "no_answerable_annotation": 31
+  },
+  "unmatched_examples": [
+    {
+      "query_id": "qasper:1903.09588:3554ac92d4f2d00dbf58f7b4ff2b36a852854e95",
+      "question": "How do they generate the auxiliary sentence?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 7,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1904.09545:df79d04cc10a01d433bb558d5f8a51bfad29f46b",
+      "question": "Which languages do they test on?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 1,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1907.11499:427252648173c3ba78c211b86fa89fc9f4406653",
+      "question": "What domains are detected in this paper?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 0,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1911.03243:068dbcc117c93fa84c002d3424bafb071575f431",
+      "question": "How was quality measured?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 3,
+      "unmatched_evidence_items": 3,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:1912.00423:d3bb06d730efbedd30ec226fe8cf828a4773bf5c",
+      "question": "What do FHIR and RDF stand for?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 2,
+      "unmatched_evidence_items": 2,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:2003.08553:f399d5a8dbeec777a858f81dc4dd33a83ba341a2",
+      "question": "What components is the QnAMaker composed of?",
+      "answerable_annotations": 2,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 2,
+      "matched_evidence_items": 12,
+      "unmatched_evidence_items": 1,
+      "float_evidence_items": 0
+    },
+    {
+      "query_id": "qasper:2004.02393:bd7039f81a5417474efa36f703ebddcf51835254",
+      "question": "What are two models' architectures in proposed solution?",
+      "answerable_annotations": 1,
+      "unanswerable_annotations": 0,
+      "annotations_with_evidence": 1,
+      "matched_evidence_items": 2,
+      "unmatched_evidence_items": 2,
+      "float_evidence_items": 0
+    }
+  ]
+}
