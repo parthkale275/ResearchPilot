@@ -1,3 +1,4 @@
+import pytest
 
 from researchpilot.generation.context import ContextItem
 from researchpilot.generation.generator import (
@@ -9,6 +10,7 @@ from researchpilot.generation.verification import (
     CitationStatus,
     ClaimVerification,
 )
+from researchpilot.models import Chunk
 
 
 class FakeRetriever:
@@ -241,4 +243,70 @@ def test_pipeline_validates_retrieval_parameters():
             verifier=FakeVerifier([]),
             top_k=10,
             candidate_k=5,
+        )
+
+
+class RecordingRetriever:
+    def search(self, query, query_embedding, top_k=5, candidate_k=10):
+        self.top_k = top_k
+        chunks = [
+            Chunk(f"c{i}", "paper", f"text {i}", page_numbers=[1]) for i in range(8)
+        ]
+        return [(chunk, 1.0) for chunk in chunks[:top_k]]
+
+
+class ReversingReranker:
+    def rerank(self, query, candidates, top_k=5):
+        self.received = len(candidates)
+        return candidates[::-1][:top_k]
+
+
+class CapturingGenerator:
+    def generate(self, question, context):
+        self.context_ids = [item.chunk_id for item in context]
+        return GeneratedAnswer([], True, "stop here")
+
+
+def run_pipeline(reranker):
+    retriever = RecordingRetriever()
+    generator = CapturingGenerator()
+    AnswerPipeline(
+        retriever=retriever,
+        query_encoder=lambda question: [1.0],
+        generator=generator,
+        verifier=None,
+        top_k=2,
+        candidate_k=10,
+        reranker=reranker,
+        rerank_depth=6,
+    ).answer("question")
+
+    return retriever, generator
+
+
+def test_reranker_sees_all_candidates_and_sets_context_order():
+    reranker = ReversingReranker()
+    retriever, generator = run_pipeline(reranker)
+
+    assert retriever.top_k == 6
+    assert reranker.received == 6
+    assert generator.context_ids == ["c5", "c4"]
+
+
+def test_without_reranker_context_is_retrieval_top_k():
+    retriever, generator = run_pipeline(None)
+
+    assert retriever.top_k == 2
+    assert generator.context_ids == ["c0", "c1"]
+
+
+def test_rerank_depth_cannot_exceed_candidate_k():
+    with pytest.raises(ValueError, match="rerank_depth"):
+        AnswerPipeline(
+            retriever=None,
+            query_encoder=None,
+            generator=None,
+            verifier=None,
+            candidate_k=10,
+            reranker=ReversingReranker(),
         )

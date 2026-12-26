@@ -71,12 +71,17 @@ class AnswerPipeline:
         top_k: int = 5,
         candidate_k: int = 50,
         verify_citations: bool = True,
+        reranker: Any | None = None,
+        rerank_depth: int = 20,
     ) -> None:
         if top_k <= 0:
             raise ValueError("top_k must be positive")
 
         if candidate_k < top_k:
             raise ValueError("candidate_k must be >= top_k")
+
+        if reranker is not None and not top_k <= rerank_depth <= candidate_k:
+            raise ValueError("rerank_depth must be between top_k and candidate_k")
 
         self.retriever = retriever
         self.query_encoder = query_encoder
@@ -88,6 +93,8 @@ class AnswerPipeline:
         self.top_k = top_k
         self.candidate_k = candidate_k
         self.verify_citations = verify_citations
+        self.reranker = reranker
+        self.rerank_depth = rerank_depth
 
     def answer(self, question: str) -> AnswerResult:
         total_start = time.perf_counter()
@@ -106,10 +113,15 @@ class AnswerPipeline:
         retrieved = self.retriever.search(
             question,
             query_embedding,
-            top_k=self.top_k,
+            top_k=self.rerank_depth if self.reranker else self.top_k,
             candidate_k=self.candidate_k,
         )
         timings["retrieval"] = time.perf_counter() - start
+
+        if self.reranker:
+            start = time.perf_counter()
+            retrieved = self.reranker.rerank(question, retrieved, top_k=self.top_k)
+            timings["reranking"] = time.perf_counter() - start
 
         # Context assembly
         start = time.perf_counter()

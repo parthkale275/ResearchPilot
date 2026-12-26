@@ -10,6 +10,7 @@ from researchpilot.generation.verification import CitationVerifier
 from researchpilot.pipeline import load_chunks
 from researchpilot.retrieval.dense import DenseRetriever
 from researchpilot.retrieval.hybrid import HybridRetriever
+from researchpilot.retrieval.reranking import CrossEncoderReranker
 from researchpilot.retrieval.sparse import BM25Retriever
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -26,6 +27,11 @@ def main() -> None:
         "--skip-verification",
         action="store_true",
         help="Skip LLM-based citation verification",
+    )
+    parser.add_argument(
+        "--no-rerank",
+        action="store_true",
+        help="Send the Hybrid top 5 straight to the model",
     )
     parser.add_argument("question", nargs="*")
 
@@ -79,10 +85,12 @@ def main() -> None:
         query_encoder=embedder.embed_query,
         generator=generator,
         verifier=verifier,
-        context_assembler=ContextAssembler(max_chunks=5),
-        top_k=5,
-        candidate_k=20,
+        context_assembler=ContextAssembler(max_chunks=10),
+        top_k=10,
+        candidate_k=100,
         verify_citations=not args.skip_verification,
+        reranker=None if args.no_rerank else CrossEncoderReranker(),
+        rerank_depth=20,
     )
 
     print("\n===== Generating answer =====")
@@ -115,6 +123,9 @@ def main() -> None:
             pages = ", ".join(
                 str(page) for page in citation.page_numbers
             )
+
+            if not citation.page_exact:
+                pages += " (approximate: quote not located)"
 
             print(
                 f"  - Document: {citation.document_id}"

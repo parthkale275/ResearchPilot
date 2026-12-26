@@ -3,6 +3,7 @@ import hashlib
 from collections.abc import Callable
 
 from researchpilot.models import Chunk, Document
+from researchpilot.provenance import build_page_segments
 
 
 def chunk_document(
@@ -80,6 +81,10 @@ def chunk_document(
                     "overlap": overlap,
                     "start_page": page_numbers[0],
                     "end_page": page_numbers[-1],
+                    "page_segments": build_page_segments(
+                        words[start:end],
+                        word_pages[start:end],
+                    ),
                 },
             )
         )

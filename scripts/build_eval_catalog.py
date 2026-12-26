@@ -29,6 +29,7 @@ def main():
                 "document_id": chunk.document_id,
                 "text": chunk.text,
                 "page_numbers": chunk.page_numbers,
+                "metadata": chunk.metadata,
             }
 
             file.write(json.dumps(record, ensure_ascii=False) + "\n")
