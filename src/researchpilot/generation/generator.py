@@ -103,7 +103,7 @@ class AnswerGenerator:
 [DOCUMENT ID: {item.document_id}]
 [SECTION: {item.metadata.get("section_name", "Unknown")}]
 
-{item.text}
+{item.text.replace("·", "*")}
 """.strip()
             )
 
@@ -132,7 +132,7 @@ Rules:
 10. Answer every part of the question. When the evidence gives
     specific numbers, conditions or comparisons that answer it,
     state them instead of summarizing.
-    
+
 USER QUESTION:
 {question}
 

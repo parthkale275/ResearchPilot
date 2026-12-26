@@ -15,8 +15,9 @@ def build_page_segments(words: list[str], word_pages: list[int]) -> list[dict]:
 
 
 def _normalize(text: str) -> str:
-    # NFKC folds ligatures and superscripts, which models often rewrite.
-    return " ".join(unicodedata.normalize("NFKC", text).casefold().split())
+    # NFKC folds ligatures and superscripts; normalize middle dots in formulas.
+    text = unicodedata.normalize("NFKC", text).replace("·", "*")
+    return " ".join(text.casefold().split())
 
 
 def locate_pages(quote: str, segments: list[dict]) -> list[int]:
