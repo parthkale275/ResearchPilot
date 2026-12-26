@@ -129,7 +129,10 @@ Rules:
 9. For every evidence ID in a claim, give at least one quote:
    a short passage copied exactly from that evidence which
    supports the claim.
-
+10. Answer every part of the question. When the evidence gives
+    specific numbers, conditions or comparisons that answer it,
+    state them instead of summarizing.
+    
 USER QUESTION:
 {question}
 
