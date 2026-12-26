@@ -423,12 +423,14 @@
           "page_number": 6,
           "text": "The positional encodings have the same dimension dmodel as the embeddings, so that the two can be summed.",
           "chunk_ids": [
-            "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8"
+            "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+            "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0"
           ]
         }
       ],
       "notes": "Section 3.5 Positional Encoding.",
       "relevant_chunk_ids": [
+        "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
         "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8"
       ],
       "expected_pages": [
@@ -546,13 +548,15 @@
           "page_number": 5,
           "text": "For each of these we use dk = dv = dmodel/h = 64. Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality.",
           "chunk_ids": [
-            "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293"
+            "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+            "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303"
           ]
         }
       ],
       "notes": "Section 3.2.2 Multi-Head Attention.",
       "relevant_chunk_ids": [
-        "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293"
+        "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303"
       ],
       "expected_pages": [
         5
@@ -944,7 +948,8 @@
           "page_number": 6,
           "text": "In terms of computational complexity, self-attention layers are faster than recurrent layers when the sequence",
           "chunk_ids": [
-            "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c"
+            "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c",
+            "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b"
           ]
         },
         {
@@ -953,12 +958,14 @@
           "page_number": 7,
           "text": "length n is smaller than the representation dimensionality d",
           "chunk_ids": [
-            "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c"
+            "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c",
+            "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b"
           ]
         }
       ],
       "notes": "Table 1 and Section 4.",
       "relevant_chunk_ids": [
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
         "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
         "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c"
       ],
@@ -1072,7 +1079,8 @@
           "page_number": 7,
           "text": "Doing so requires a stack of O(n/k) convolutional layers in the case of contiguous kernels, or O(logk(n)) in the case of dilated convolutions [18]",
           "chunk_ids": [
-            "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b"
+            "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+            "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5"
           ]
         }
       ],
@@ -1080,7 +1088,8 @@
       "relevant_chunk_ids": [
         "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
         "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
-        "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7"
+        "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+        "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5"
       ],
       "expected_pages": [
         2,
@@ -1182,12 +1191,14 @@
           "page_number": 8,
           "text": "Transformer (base model) 27.3 38.1 3.3 · 1018 Transformer (big) 28.4 41.8 2.3 · 1019",
           "chunk_ids": [
-            "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6"
+            "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6",
+            "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf"
           ]
         }
       ],
       "notes": "Table 2 (note: Section 6.1 prose reports 41.0 for EN-FR big, while Abstract and Table 2 report 41.8).",
       "relevant_chunk_ids": [
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
         "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6"
       ],
       "expected_pages": [
@@ -1363,13 +1374,15 @@
           "page_number": 9,
           "text": "While single-head attention is 0.9 BLEU worse than the best setting, quality also drops",
           "chunk_ids": [
-            "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f"
+            "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+            "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e"
           ]
         }
       ],
       "notes": "Table 3 rows (A) and Section 6.2.",
       "relevant_chunk_ids": [
         "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
         "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5"
       ],
       "expected_pages": [
@@ -1484,13 +1497,15 @@
           "page_number": 8,
           "text": "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3.",
           "chunk_ids": [
-            "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f"
+            "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+            "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c"
           ]
         }
       ],
       "notes": "Requires combining Table 3 big config with Section 6.1 EN-FR note.",
       "relevant_chunk_ids": [
         "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
         "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f"
       ],
       "expected_pages": [

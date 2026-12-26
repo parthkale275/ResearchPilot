@@ -1,0 +1,229 @@
+{
+  "config": {
+    "model": "gemini-3.5-flash-lite",
+    "top_k": 10,
+    "candidate_k": 100,
+    "rerank_depth": 20
+  },
+  "results": {
+    "q001": {
+      "query_id": "q001",
+      "category": "factual",
+      "question": "How many identical layers are in the Transformer encoder and decoder stacks in the base model?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The encoder is composed of a stack of 6 identical layers, and the decoder is also composed of a stack of 6 identical layers.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that the encoder is composed of a stack of N = 6 identical layers and the decoder is also composed of a stack of N = 6 identical layers.",
+          "citations": [
+            {
+              "evidence_id": "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                3
+              ],
+              "page_exact": true,
+              "quotes": [
+                "The encoder is composed of a stack of N = 6 identical layers."
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                3
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Decoder: The decoder is also composed of a stack of N = 6 identical layers."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+        "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49"
+      ],
+      "facts_in_context": [
+        "q001_f1",
+        "q001_f2"
+      ],
+      "timings": {
+        "query_encoding": 0.049539006999111734,
+        "retrieval": 0.0012177980024716817,
+        "reranking": 1.1601458210061537,
+        "context_assembly": 4.9396003305446357e-05,
+        "generation": 4.682222286995966,
+        "citation_resolution": 0.0001325510020251386,
+        "verification": 2.9936821029987186,
+        "total": 8.887017451001157
+      }
+    },
+    "q002": {
+      "query_id": "q002",
+      "category": "factual",
+      "question": "What optimizer and hyperparameter values were used to train the Transformer models?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The Transformer models used the Adam optimizer with hyperparameter values beta_1 = 0.9, beta_2 = 0.98, and epsilon = 10^-9.",
+          "status": "SUPPORTED",
+          "rationale": "The evidence explicitly states that the Adam optimizer was used with beta_1 = 0.9, beta_2 = 0.98, and epsilon = 10^-9.",
+          "citations": [
+            {
+              "evidence_id": "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We used the Adam optimizer [20] with \u03b21 = 0.9, \u03b22 = 0.98 and \u03f5 = 10\u22129."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "The learning rate was varied over the course of training using a formula that involved warmup_steps = 4000.",
+          "status": "SUPPORTED",
+          "rationale": "The evidence states that the learning rate was varied according to a formula involving warmup_steps and that warmup_steps = 4000 was used.",
+          "citations": [
+            {
+              "evidence_id": "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We used warmup_steps = 4000."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54"
+      ],
+      "facts_in_context": [
+        "q002_f1",
+        "q002_f2",
+        "q002_f3",
+        "q002_f4",
+        "q002_f5"
+      ],
+      "timings": {
+        "query_encoding": 0.1061272330043721,
+        "retrieval": 0.0008331130011356436,
+        "reranking": 0.9836903039977187,
+        "context_assembly": 5.5675001931376755e-05,
+        "generation": 6.961119683001016,
+        "citation_resolution": 0.00021005700546083972,
+        "verification": 1.2484686669995426,
+        "total": 9.30053100400255
+      }
+    },
+    "q003": {
+      "query_id": "q003",
+      "category": "factual",
+      "question": "Which tokenization methods and vocabulary sizes were used for the WMT 2014 English-German and English-French datasets?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "For the WMT 2014 English-German dataset, sentences were encoded using byte-pair encoding with a shared source-target vocabulary of about 37,000 tokens.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that for the WMT 2014 English-German dataset, sentences were encoded using byte-pair encoding with a shared source-target vocabulary of about 37000 tokens.",
+          "citations": [
+            {
+              "evidence_id": "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Sentences were encoded using byte-pair encoding [3], which has a shared source-target vocabulary of about 37000 tokens."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "For the WMT 2014 English-French dataset, tokens were split into a 32,000 word-piece vocabulary.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that for the WMT 2014 English-French dataset, they split tokens into a 32000 word-piece vocabulary.",
+          "citations": [
+            {
+              "evidence_id": "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38]."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c"
+      ],
+      "facts_in_context": [
+        "q003_f1",
+        "q003_f2",
+        "q003_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.15093170500040287,
+        "retrieval": 0.0010759080032585189,
+        "reranking": 1.022587505998672,
+        "context_assembly": 4.777899448527023e-05,
+        "generation": 2.157858231999853,
+        "citation_resolution": 0.00012355099897831678,
+        "verification": 1.5512486690058722,
+        "total": 4.883900022003218
+      }
+    }
+  }
+}

@@ -1,0 +1,2346 @@
+{
+  "config": {
+    "model": "gemini-3.5-flash-lite",
+    "top_k": 10,
+    "candidate_k": 100,
+    "rerank_depth": 20
+  },
+  "results": {
+    "q001": {
+      "query_id": "q001",
+      "category": "factual",
+      "question": "How many identical layers are in the Transformer encoder and decoder stacks in the base model?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The encoder is composed of a stack of 6 identical layers.",
+          "status": "SUPPORTED",
+          "rationale": "The evidence explicitly states that the encoder is composed of a stack of N = 6 identical layers.",
+          "citations": [
+            {
+              "evidence_id": "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                3
+              ],
+              "page_exact": true,
+              "quotes": [
+                "The encoder is composed of a stack of N = 6 identical layers."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "The decoder is also composed of a stack of 6 identical layers.",
+          "status": "SUPPORTED",
+          "rationale": "The evidence explicitly states that the decoder is also composed of a stack of N = 6 identical layers.",
+          "citations": [
+            {
+              "evidence_id": "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                3
+              ],
+              "page_exact": true,
+              "quotes": [
+                "The decoder is also composed of a stack of N = 6 identical layers."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+        "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49"
+      ],
+      "facts_in_context": [
+        "q001_f1",
+        "q001_f2"
+      ],
+      "timings": {
+        "query_encoding": 0.16641199700097786,
+        "retrieval": 0.0019097580006928183,
+        "reranking": 1.0544121759958216,
+        "context_assembly": 7.014199945842847e-05,
+        "generation": 2.4143460359991877,
+        "citation_resolution": 0.00015963400073815137,
+        "verification": 1.02675370000361,
+        "total": 4.664110473000619
+      }
+    },
+    "q002": {
+      "query_id": "q002",
+      "category": "factual",
+      "question": "What optimizer and hyperparameter values were used to train the Transformer models?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The Transformer models were trained using the Adam optimizer with hyperparameter values beta_1 = 0.9, beta_2 = 0.98, and epsilon = 10^-9.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that the Adam optimizer was used with beta_1 = 0.9, beta_2 = 0.98, and epsilon = 10^-9.",
+          "citations": [
+            {
+              "evidence_id": "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We used the Adam optimizer [20] with β1 = 0.9, β2 = 0.98 and ϵ = 10−9."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "The learning rate was varied over the course of training using a formula that increased it linearly for the first 4,000 warmup steps and decreased it thereafter proportionally to the inverse square root of the step number.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence confirms that the learning rate was varied according to the described formula, increasing linearly for the first warmup_steps (set to 4,000) and decreasing thereafter proportionally to the inverse square root of the step number.",
+          "citations": [
+            {
+              "evidence_id": "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We varied the learning rate over the course of training, according to the formula: lrate = d−0.5 model · min(step_num−0.5, step_num · warmup_steps−1.5) (3) This corresponds to increasing the learning rate linearly for the first warmup_steps training steps, and decreasing it thereafter proportionally to the inverse square root of the step number. We used warmup_steps = 4000."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54"
+      ],
+      "facts_in_context": [
+        "q002_f1",
+        "q002_f2",
+        "q002_f3",
+        "q002_f4",
+        "q002_f5"
+      ],
+      "timings": {
+        "query_encoding": 0.15262822699878598,
+        "retrieval": 0.0011860440063173883,
+        "reranking": 1.002579670996056,
+        "context_assembly": 8.188300125766546e-05,
+        "generation": 3.2902896480009076,
+        "citation_resolution": 0.0002897489976021461,
+        "verification": 1.6756886360017234,
+        "total": 6.122792884001683
+      }
+    },
+    "q003": {
+      "query_id": "q003",
+      "category": "factual",
+      "question": "Which tokenization methods and vocabulary sizes were used for the WMT 2014 English-German and English-French datasets?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "For the WMT 2014 English-German dataset, sentences were encoded using byte-pair encoding with a shared source-target vocabulary of about 37000 tokens.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that for the WMT 2014 English-German dataset, sentences were encoded using byte-pair encoding with a shared source-target vocabulary of about 37000 tokens.",
+          "citations": [
+            {
+              "evidence_id": "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Sentences were encoded using byte-pair encoding [3], which has a shared source-target vocabulary of about 37000 tokens."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "For the WMT 2014 English-French dataset, tokens were split into a 32000 word-piece vocabulary.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that for the English-French dataset, tokens were split into a 32000 word-piece vocabulary.",
+          "citations": [
+            {
+              "evidence_id": "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38]."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c"
+      ],
+      "facts_in_context": [
+        "q003_f1",
+        "q003_f2",
+        "q003_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.1878781519990298,
+        "retrieval": 0.0010302519949618727,
+        "reranking": 1.033935498999199,
+        "context_assembly": 4.295799590181559e-05,
+        "generation": 4.259296488999098,
+        "citation_resolution": 0.0001188850001199171,
+        "verification": 1.4438587670010747,
+        "total": 6.926203474999056
+      }
+    },
+    "q004": {
+      "query_id": "q004",
+      "category": "factual",
+      "question": "What beam search settings and checkpoint averaging strategy were used during machine translation inference?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "For the base models in machine translation, a checkpoint averaging strategy was used where a single model was obtained by averaging the last 5 checkpoints written at 10-minute intervals.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that for the base models, they used a single model obtained by averaging the last 5 checkpoints, which were written at 10-minute intervals.",
+          "citations": [
+            {
+              "evidence_id": "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "For the base models, we used a single model obtained by averaging the last 5 checkpoints, which were written at 10-minute intervals."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "For the big models in machine translation, the last 20 checkpoints were averaged.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that for the big models, they averaged the last 20 checkpoints.",
+          "citations": [
+            {
+              "evidence_id": "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "For the big models, we averaged the last 20 checkpoints."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "Beam search was used during machine translation inference with a beam size of 4 and a length penalty of alpha = 0.6.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that they used beam search with a beam size of 4 and length penalty alpha = 0.6.",
+          "citations": [
+            {
+              "evidence_id": "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We used beam search with a beam size of 4 and length penalty α = 0.6 [38]."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "48251b1c86d6c4585d8b097811a90a7a4eac3a1cb836eb0c2a2deeb18bed0072",
+        "ddaec0f065213deab099c411d159227e0d51b1938cfe038803a6fdd1b48a963a",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "c60092eecffbf92b0b996e281f351e96ab9f800a758ce6e336239787e8999802"
+      ],
+      "facts_in_context": [
+        "q004_f1",
+        "q004_f2",
+        "q004_f3",
+        "q004_f4",
+        "q004_f5"
+      ],
+      "timings": {
+        "query_encoding": 0.12447615199926076,
+        "retrieval": 0.0010699729973566718,
+        "reranking": 0.9886672249995172,
+        "context_assembly": 5.618399882223457e-05,
+        "generation": 2.2931324489982217,
+        "citation_resolution": 0.0004165279970038682,
+        "verification": 1.4549041989957914,
+        "total": 4.862761256998056
+      }
+    },
+    "q005": {
+      "query_id": "q005",
+      "category": "factual",
+      "question": "Where do the authors state their training and evaluation code is available, and what future research directions do they propose in the conclusion?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The authors state that the code used to train and evaluate their models is available at https://github.com/tensorflow/tensor2tensor.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that the code used to train and evaluate their models is available at the provided URL.",
+          "citations": [
+            {
+              "evidence_id": "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                10
+              ],
+              "page_exact": true,
+              "quotes": [
+                "The code we used to train and evaluate our models is available at https://github.com/ tensorflow/tensor2tensor."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "In the conclusion, the authors propose future research directions which include applying attention-based models to other tasks, extending the Transformer to problems involving input and output modalities other than text, investigating local and restricted attention mechanisms to efficiently handle large inputs and outputs such as images, audio, and video, and making generation less sequential.",
+          "status": "SUPPORTED",
+          "rationale": "The cited text directly lists all the mentioned future research directions, including applying attention-based models to other tasks, extending the Transformer to other modalities, investigating local and restricted attention mechanisms for large inputs/outputs, and making generation less sequential.",
+          "citations": [
+            {
+              "evidence_id": "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                10
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We are excited about the future of attention-based models and plan to apply them to other tasks. We plan to extend the Transformer to problems involving input and output modalities other than text and to investigate local, restricted attention mechanisms to efficiently handle large inputs and outputs such as images, audio and video. Making generation less sequential is another research goals of ours."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+        "6597816eb71d66bba4aeffb5fee5df921aab3edaaf7244eea51ad6485c2155e9",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb",
+        "4965f793c08197c2cfaae085ccf749f27faf1914604f36fbe1bebe562c8cfe23",
+        "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9"
+      ],
+      "facts_in_context": [
+        "q005_f1",
+        "q005_f2",
+        "q005_f3",
+        "q005_f4"
+      ],
+      "timings": {
+        "query_encoding": 0.1426877680059988,
+        "retrieval": 0.0012246359983691946,
+        "reranking": 1.013979064002342,
+        "context_assembly": 4.04070015065372e-05,
+        "generation": 2.7118752719979966,
+        "citation_resolution": 9.503200271865353e-05,
+        "verification": 1.9128797100056545,
+        "total": 5.7828112639981555
+      }
+    },
+    "q006": {
+      "query_id": "q006",
+      "category": "conceptual",
+      "question": "Why does the inherently sequential nature of recurrent models become a bottleneck during training?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "Recurrent models factor computation along the symbol positions of the input and output sequences, generating hidden states as a function of the previous hidden state and the current input.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that recurrent models typically factor computation along symbol positions and generate a sequence of hidden states ht as a function of the previous hidden state ht-1 and the input for position t.",
+          "citations": [
+            {
+              "evidence_id": "6597816eb71d66bba4aeffb5fee5df921aab3edaaf7244eea51ad6485c2155e9",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                2
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Recurrent models typically factor computation along the symbol positions of the input and output sequences. Aligning the positions to steps in computation time, they generate a sequence of hidden states ht, as a function of the previous hidden state ht−1 and the input for position t."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "The inherently sequential nature of recurrent models precludes parallelization within training examples.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that this inherently sequential nature precludes parallelization within training examples.",
+          "citations": [
+            {
+              "evidence_id": "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                2
+              ],
+              "page_exact": true,
+              "quotes": [
+                "This inherently sequential nature precludes parallelization within training examples"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "The lack of parallelization within training examples becomes critical at longer sequence lengths, as memory constraints limit batching across examples.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that this inherently sequential nature becomes critical at longer sequence lengths, as memory constraints limit batching across examples.",
+          "citations": [
+            {
+              "evidence_id": "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                2
+              ],
+              "page_exact": true,
+              "quotes": [
+                "which becomes critical at longer sequence lengths, as memory constraints limit batching across examples."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb",
+        "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+        "6597816eb71d66bba4aeffb5fee5df921aab3edaaf7244eea51ad6485c2155e9",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
+        "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "2bf535dd14c09932d62fad642a7d0600aab051c17b3c02ed7f403d8040cfd9f2",
+        "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087"
+      ],
+      "facts_in_context": [
+        "q006_f1",
+        "q006_f2",
+        "q006_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.19757924399891635,
+        "retrieval": 0.0010649100004229695,
+        "reranking": 0.9931853050002246,
+        "context_assembly": 4.781699681188911e-05,
+        "generation": 2.961786198000482,
+        "citation_resolution": 0.0002466100049787201,
+        "verification": 1.6608049589995062,
+        "total": 5.814742660004413
+      }
+    },
+    "q007": {
+      "query_id": "q007",
+      "category": "conceptual",
+      "question": "Why does the Transformer need positional encodings added to its input embeddings?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "Because the Transformer model contains no recurrence and no convolution, positional encodings are added to the input embeddings to inject information about the relative or absolute position of tokens in the sequence, allowing the model to make use of the sequence order.",
+          "status": "SUPPORTED",
+          "rationale": "The cited text explicitly states that since the model contains no recurrence and no convolution, they must inject information about relative or absolute position of tokens by adding positional encodings to the input embeddings so the model can make use of the order of the sequence.",
+          "citations": [
+            {
+              "evidence_id": "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                6
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Since our model contains no recurrence and no convolution, in order for the model to make use of the order of the sequence, we must inject some information about the relative or absolute position of the tokens in the sequence. To this end, we add \"positional encodings\" to the input embeddings at the bottoms of the encoder and decoder stacks."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+        "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+        "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303"
+      ],
+      "facts_in_context": [
+        "q007_f1",
+        "q007_f2",
+        "q007_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.13588291499763727,
+        "retrieval": 0.0009527950023766607,
+        "reranking": 1.0110166690064943,
+        "context_assembly": 4.8640999011695385e-05,
+        "generation": 2.255592929002887,
+        "citation_resolution": 0.00013891600247006863,
+        "verification": 1.1465167869973811,
+        "total": 4.550180015998194
+      }
+    },
+    "q008": {
+      "query_id": "q008",
+      "category": "conceptual",
+      "question": "Why do the authors scale the dot products by 1/sqrt(dk) in scaled dot-product attention?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The authors scale the dot products by 1 divided by the square root of dk because they suspect that for large values of dk, the dot products grow large in magnitude, which pushes the softmax function into regions with extremely small gradients.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that the authors suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions with extremely small gradients, and that they scale the dot products by 1 / sqrt(dk) to counteract this effect.",
+          "citations": [
+            {
+              "evidence_id": "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                4
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients 4. To counteract this effect, we scale the dot products by 1 √dk ."
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                4
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+        "1e2a24df78ab9ae8350c7d123b0c115df6aace25cea2982212b3813917fd2db0",
+        "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+        "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8"
+      ],
+      "facts_in_context": [
+        "q008_f1",
+        "q008_f2",
+        "q008_f3",
+        "q008_f4"
+      ],
+      "timings": {
+        "query_encoding": 0.0928281149972463,
+        "retrieval": 0.0013575090051745065,
+        "reranking": 1.0310810859955382,
+        "context_assembly": 4.0781000279821455e-05,
+        "generation": 2.380169834003027,
+        "citation_resolution": 0.00024101899907691404,
+        "verification": 1.0464081370009808,
+        "total": 4.552158825004881
+      }
+    },
+    "q009": {
+      "query_id": "q009",
+      "category": "conceptual",
+      "question": "Why is multi-head attention beneficial compared to performing a single attention function with full dmodel dimensionality?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions, whereas averaging inhibits this with a single attention head.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions, and that with a single attention head, averaging inhibits this.",
+          "citations": [
+            {
+              "evidence_id": "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. With a single attention head, averaging inhibits this."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+        "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "1e2a24df78ab9ae8350c7d123b0c115df6aace25cea2982212b3813917fd2db0",
+        "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087",
+        "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b"
+      ],
+      "facts_in_context": [
+        "q009_f1",
+        "q009_f2",
+        "q009_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.10637268800201127,
+        "retrieval": 0.0008786699982010759,
+        "reranking": 1.0004433680005604,
+        "context_assembly": 4.405099753057584e-05,
+        "generation": 2.2650200269999914,
+        "citation_resolution": 0.00020853200112469494,
+        "verification": 3.5823612960011815,
+        "total": 6.955352049000794
+      }
+    },
+    "q010": {
+      "query_id": "q010",
+      "category": "conceptual",
+      "question": "Why do the authors prefer sinusoidal positional encodings over learned positional embeddings even though they yield nearly identical results?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The authors chose the sinusoidal version of positional encodings because they hypothesized it may allow the model to extrapolate to sequence lengths longer than those encountered during training.",
+          "status": "SUPPORTED",
+          "rationale": "The evidence explicitly states that the authors chose the sinusoidal version because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training.",
+          "citations": [
+            {
+              "evidence_id": "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                6
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We chose the sinusoidal version because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+        "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+        "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
+        "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+        "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b"
+      ],
+      "facts_in_context": [
+        "q010_f1",
+        "q010_f2",
+        "q010_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.175921064997965,
+        "retrieval": 0.0010750849978649057,
+        "reranking": 1.0519257039995864,
+        "context_assembly": 4.327100032242015e-05,
+        "generation": 4.2591111220026505,
+        "citation_resolution": 0.00011782199726440012,
+        "verification": 1.6755288150015986,
+        "total": 7.1637543460019515
+      }
+    },
+    "q011": {
+      "query_id": "q011",
+      "category": "mechanism",
+      "question": "How is each encoder layer structured, including its sub-layers, residual connections, and normalization?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The encoder is composed of a stack of N = 6 identical layers.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that the encoder is composed of a stack of N = 6 identical layers.",
+          "citations": [
+            {
+              "evidence_id": "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                3
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Encoder: The encoder is composed of a stack of N = 6 identical layers."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "Each encoder layer contains two sub-layers: a multi-head self-attention mechanism followed by a simple, position-wise fully connected feed-forward network.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence confirms that each layer has two sub-layers: a multi-head self-attention mechanism and a simple, position-wise fully connected feed-forward network.",
+          "citations": [
+            {
+              "evidence_id": "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                3
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simple, position-wise fully connected feed-forward network."
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "In addition to attention sub-layers, each of the layers in our encoder and decoder contains a fully connected feed-forward network, which is applied to each position separately and identically."
+              ],
+              "on_annotated_page": false
+            }
+          ]
+        },
+        {
+          "text": "Residual connections are employed around each of the two sub-layers, followed by layer normalization, yielding the output formula LayerNorm(x + Sublayer(x)).",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that residual connections are employed around each of the two sub-layers followed by layer normalization, with the output formula LayerNorm(x + Sublayer(x)).",
+          "citations": [
+            {
+              "evidence_id": "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                3
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]. That is, the output of each sub-layer is LayerNorm(x + Sublayer(x)), where Sublayer(x) is the function implemented by the sub-layer itself."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "Dropout is applied to the output of each sub-layer before it is added to the sub-layer input and normalized.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that dropout is applied to the output of each sub-layer before it is added to the sub-layer input and normalized.",
+          "citations": [
+            {
+              "evidence_id": "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We apply dropout [33] to the output of each sub-layer, before it is added to the sub-layer input and normalized."
+              ],
+              "on_annotated_page": false
+            }
+          ]
+        },
+        {
+          "text": "To facilitate these residual connections, all sub-layers and embedding layers produce outputs of dimension dmodel = 512.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that to facilitate these residual connections, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension dmodel = 512.",
+          "citations": [
+            {
+              "evidence_id": "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                3
+              ],
+              "page_exact": true,
+              "quotes": [
+                "To facilitate these residual connections, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension dmodel = 512."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6",
+        "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+        "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+        "e3f2058da425cb05deb84b1a6de06ca97bb38c131122271d2efac39697a253c1",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49"
+      ],
+      "facts_in_context": [
+        "q011_f1",
+        "q011_f2",
+        "q011_f3",
+        "q011_f4"
+      ],
+      "timings": {
+        "query_encoding": 0.17823032500018599,
+        "retrieval": 0.0010277649998897687,
+        "reranking": 1.016208180997637,
+        "context_assembly": 4.491400613915175e-05,
+        "generation": 6.388948007996078,
+        "citation_resolution": 0.00039918300171848387,
+        "verification": 2.093206454999745,
+        "total": 9.678102391997527
+      }
+    },
+    "q012": {
+      "query_id": "q012",
+      "category": "mechanism",
+      "question": "In what three ways does the Transformer use multi-head attention across its encoder and decoder?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The Transformer uses multi-head attention in three different ways: first, in \"encoder-decoder attention\" layers where queries come from the previous decoder layer and memory keys and values come from the encoder output; second, via self-attention layers in the encoder where keys, values, and queries all come from the output of the previous layer in the encoder; and third, via self-attention layers in the decoder that allow each position to attend to all positions in the decoder up to and including that position.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly lists the three different ways the Transformer uses multi-head attention: encoder-decoder attention, self-attention layers in the encoder, and self-attention layers in the decoder allowing attendance up to and including the current position.",
+          "citations": [
+            {
+              "evidence_id": "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "The Transformer uses multi-head attention in three different ways: • In \"encoder-decoder attention\" layers, the queries come from the previous decoder layer, and the memory keys and values come from the output of the encoder. This allows every position in the decoder to attend over all positions in the input sequence. This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [38, 2, 9]. • The encoder contains self-attention layers. In a self-attention layer all of the keys, values and queries come from the same place, in this case, the output of the previous layer in the encoder. Each position in the encoder can attend to all positions in the previous layer of the encoder. • Similarly, self-attention layers in the decoder allow each position"
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Similarly, self-attention layers in the decoder allow each position in the decoder to attend to all positions in the decoder up to and including that position."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54"
+      ],
+      "facts_in_context": [
+        "q012_f1",
+        "q012_f2",
+        "q012_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.1864261780065135,
+        "retrieval": 0.0009711859966046177,
+        "reranking": 1.0346750030003022,
+        "context_assembly": 4.664099833462387e-05,
+        "generation": 2.6024923309960286,
+        "citation_resolution": 0.00021696899784728885,
+        "verification": 4.397599247000471,
+        "total": 8.222454187001858
+      }
+    },
+    "q013": {
+      "query_id": "q013",
+      "category": "mechanism",
+      "question": "How is masking implemented inside the decoder self-attention sub-layer to preserve the auto-regressive property?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The decoder self-attention sub-layer is modified to prevent positions from attending to subsequent positions, which preserves the auto-regressive property.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that the self-attention sub-layer in the decoder stack is modified to prevent positions from attending to subsequent positions, and that this prevents leftward information flow to preserve the auto-regressive property.",
+          "citations": [
+            {
+              "evidence_id": "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We need to prevent leftward information flow in the decoder to preserve the auto-regressive property."
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                3
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We also modify the self-attention sub-layer in the decoder stack to prevent positions from attending to subsequent positions."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "Masking is implemented inside of scaled dot-product attention by setting all values in the input of the softmax corresponding to illegal connections to minus infinity (-inf).",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that masking is implemented inside of scaled dot-product attention by masking out, or setting to negative infinity, all values in the input of the softmax corresponding to illegal connections.",
+          "citations": [
+            {
+              "evidence_id": "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "We implement this inside of scaled dot-product attention by masking out (setting to −∞) all values in the input of the softmax which correspond to illegal connections."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "32cac76bce17481864ecc355bfd55e02e95df71be8958ab7abc24760c6b419d5",
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+        "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555"
+      ],
+      "facts_in_context": [
+        "q013_f1",
+        "q013_f2",
+        "q013_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.12696605599921895,
+        "retrieval": 0.0011063299971283413,
+        "reranking": 1.0188910490032868,
+        "context_assembly": 4.4198000978212804e-05,
+        "generation": 4.4370256699985475,
+        "citation_resolution": 0.00024681799550307915,
+        "verification": 2.984620727998845,
+        "total": 8.568925866005884
+      }
+    },
+    "q015": {
+      "query_id": "q015",
+      "category": "mechanism",
+      "question": "How does the Transformer share weights between embeddings and the pre-softmax linear layer, and how are embedding weights scaled?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The Transformer shares the same weight matrix between the two embedding layers and the pre-softmax linear transformation.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that 'we share the same weight matrix between the two embedding layers and the pre-softmax linear transformation'.",
+          "citations": [
+            {
+              "evidence_id": "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "we share the same weight matrix between the two embedding layers and the pre-softmax linear transformation"
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "we share the same weight matrix between the two embedding layers and the pre-softmax linear transformation"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "In the embedding layers, the embedding weights are scaled by multiplying them by the square root of the model dimension (sqrt(d_model)).",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that 'In the embedding layers, we multiply those weights by ∑dmodel' (where ∑dmodel represents the square root of the model dimension).",
+          "citations": [
+            {
+              "evidence_id": "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "In the embedding layers, we multiply those weights by √dmodel."
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "In the embedding layers, we multiply those weights by √dmodel."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+        "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+        "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+        "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536"
+      ],
+      "facts_in_context": [
+        "q015_f1",
+        "q015_f2"
+      ],
+      "timings": {
+        "query_encoding": 0.15966037299949676,
+        "retrieval": 0.0020308180028223433,
+        "reranking": 1.0416460979977273,
+        "context_assembly": 4.6423003368545324e-05,
+        "generation": 2.403351875000226,
+        "citation_resolution": 0.0003467479982646182,
+        "verification": 3.9844544529987616,
+        "total": 7.5915709670007345
+      }
+    },
+    "q016": {
+      "query_id": "q016",
+      "category": "comparison",
+      "question": "How do self-attention and recurrent layers compare in per-layer complexity, minimum sequential operations, and maximum path length?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "Regarding per-layer complexity, self-attention layers have a complexity of O(n^2 * d) while recurrent layers have a complexity of O(n * d^2).",
+          "status": "SUPPORTED",
+          "rationale": "Table 1 in the cited evidence explicitly shows self-attention layer complexity as O(n2 · d) and recurrent layer complexity as O(n · d2).",
+          "citations": [
+            {
+              "evidence_id": "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                6
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Self-Attention O(n2 · d)",
+                "Recurrent O(n · d2)"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "For the minimum number of sequential operations, self-attention layers require O(1) operations, whereas recurrent layers require O(n) sequential operations.",
+          "status": "SUPPORTED",
+          "rationale": "Table 1 and the surrounding text in the cited evidence explicitly state that self-attention requires O(1) sequential operations, while recurrent layers require O(n) sequential operations.",
+          "citations": [
+            {
+              "evidence_id": "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                6
+              ],
+              "page_exact": true,
+              "quotes": [
+                "executed operations, whereas a recurrent layer requires O(n) sequential operations."
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5,
+                6
+              ],
+              "page_exact": false,
+              "quotes": [
+                "Self-Attention ... O(1)",
+                "Recurrent ... O(n)"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "In terms of maximum path length, self-attention has a maximum path length of O(1) while recurrent layers have a maximum path length of O(n).",
+          "status": "SUPPORTED",
+          "rationale": "Table 1 in the cited evidence explicitly lists the maximum path length for self-attention as O(1) and for recurrent layers as O(n).",
+          "citations": [
+            {
+              "evidence_id": "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5,
+                6
+              ],
+              "page_exact": false,
+              "quotes": [
+                "Self-Attention ... O(1) O(1)",
+                "Recurrent ... O(n) O(n)"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+        "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c",
+        "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+        "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
+        "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555"
+      ],
+      "facts_in_context": [
+        "q016_f1",
+        "q016_f2",
+        "q016_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.12654232399654575,
+        "retrieval": 0.0013224700014689006,
+        "reranking": 1.031486132000282,
+        "context_assembly": 4.1967003198806196e-05,
+        "generation": 6.10859223499574,
+        "citation_resolution": 0.0004916350007988513,
+        "verification": 3.8695759080001153,
+        "total": 11.138082586003293
+      }
+    },
+    "q017": {
+      "query_id": "q017",
+      "category": "comparison",
+      "question": "How does additive attention compare to dot-product attention in speed, space efficiency, and performance at different key dimensions dk?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "Additive attention and dot-product attention have similar theoretical complexity.",
+          "status": "SUPPORTED",
+          "rationale": "The evidence explicitly states that additive attention and dot-product attention are similar in theoretical complexity.",
+          "citations": [
+            {
+              "evidence_id": "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                4
+              ],
+              "page_exact": true,
+              "quotes": [
+                "While the two are similar in theoretical complexity, dot-product attention is much faster and more space-efficient in practice, since it can be implemented using highly optimized matrix multiplication code."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "In practice, dot-product attention is much faster and more space-efficient than additive attention because it can be implemented using highly optimized matrix multiplication code.",
+          "status": "SUPPORTED",
+          "rationale": "The evidence explicitly states that dot-product attention is much faster and more space-efficient in practice because it can be implemented using highly optimized matrix multiplication code.",
+          "citations": [
+            {
+              "evidence_id": "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                4
+              ],
+              "page_exact": true,
+              "quotes": [
+                "dot-product attention is much faster and more space-efficient in practice, since it can be implemented using highly optimized matrix multiplication code."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "For small values of dk, additive attention and dot-product attention perform similarly.",
+          "status": "SUPPORTED",
+          "rationale": "The evidence explicitly states that for small values of dk the two mechanisms perform similarly.",
+          "citations": [
+            {
+              "evidence_id": "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                4
+              ],
+              "page_exact": true,
+              "quotes": [
+                "While for small values of dk the two mechanisms perform similarly, additive attention outperforms dot product attention without scaling for larger values of dk [3]."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "For larger values of dk, additive attention outperforms dot-product attention without scaling.",
+          "status": "SUPPORTED",
+          "rationale": "The evidence explicitly states that additive attention outperforms dot product attention without scaling for larger values of dk.",
+          "citations": [
+            {
+              "evidence_id": "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                4
+              ],
+              "page_exact": true,
+              "quotes": [
+                "additive attention outperforms dot product attention without scaling for larger values of dk [3]."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709",
+        "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+        "1e2a24df78ab9ae8350c7d123b0c115df6aace25cea2982212b3813917fd2db0",
+        "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
+        "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b"
+      ],
+      "facts_in_context": [
+        "q017_f1",
+        "q017_f2",
+        "q017_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.12480662699817913,
+        "retrieval": 0.001647404998948332,
+        "reranking": 1.0982389230048284,
+        "context_assembly": 7.747999916318804e-05,
+        "generation": 4.618337459003669,
+        "citation_resolution": 0.00036097699921811,
+        "verification": 4.251848329004133,
+        "total": 10.095428970002104
+      }
+    },
+    "q018": {
+      "query_id": "q018",
+      "category": "comparison",
+      "question": "How does the Transformer's maximum path length compare to ConvS2S and ByteNet for connecting arbitrary sequence positions?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "For ConvS2S and ByteNet, the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, specifically linearly for ConvS2S and logarithmically for ByteNet.",
+          "status": "SUPPORTED",
+          "rationale": "The cited text explicitly states that for ConvS2S and ByteNet, the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet.",
+          "citations": [
+            {
+              "evidence_id": "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                2
+              ],
+              "page_exact": true,
+              "quotes": [
+                "In these models, the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "In the Transformer, the number of operations required to relate signals from two arbitrary positions is reduced to a constant number.",
+          "status": "SUPPORTED",
+          "rationale": "The cited text explicitly states that in the Transformer this is reduced to a constant number of operations.",
+          "citations": [
+            {
+              "evidence_id": "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                2
+              ],
+              "page_exact": true,
+              "quotes": [
+                "In the Transformer this is reduced to a constant number of operations"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+        "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c",
+        "99877a69b61aa80e5fcc64993c789c6606dc6be40e177e064f3e827b22ed96f6",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303"
+      ],
+      "facts_in_context": [
+        "q018_f1",
+        "q018_f2",
+        "q018_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.10492844399414025,
+        "retrieval": 0.0014364439994096756,
+        "reranking": 1.0576519790047314,
+        "context_assembly": 5.034700006945059e-05,
+        "generation": 3.1955813630047487,
+        "citation_resolution": 0.0001334509943262674,
+        "verification": 2.335120204996201,
+        "total": 6.694931678997818
+      }
+    },
+    "q020": {
+      "query_id": "q020",
+      "category": "numerical",
+      "question": "What BLEU scores and estimated training FLOPs did the base and big Transformer models achieve on WMT 2014 English-to-German and English-to-French in Table 2?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "According to Table 2, the Transformer base model achieved a BLEU score of 27.3 on WMT 2014 English-to-German and 38.1 on English-to-French, with an estimated training cost of 3.3 * 10^18 FLOPs for English-to-German.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence from Table 2 shows Transformer (base model) with BLEU scores of 27.3 and 38.1, and a training cost of 3.3 * 10^18 FLOPs.",
+          "citations": [
+            {
+              "evidence_id": "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Transformer (base model) 27.3 38.1 3.3 · 1018"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "According to Table 2, the Transformer big model achieved a BLEU score of 28.4 on WMT 2014 English-to-German and 41.8 on English-to-French, with an estimated training cost of 2.3 * 10^19 FLOPs for English-to-German.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence from Table 2 shows Transformer (big) with BLEU scores of 28.4 and 41.8, and a training cost of 2.3 * 10^19 FLOPs.",
+          "citations": [
+            {
+              "evidence_id": "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Transformer (big) 28.4 41.8 2.3 · 1019"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8"
+      ],
+      "facts_in_context": [
+        "q020_f1",
+        "q020_f2"
+      ],
+      "timings": {
+        "query_encoding": 0.20658989099320024,
+        "retrieval": 0.001349220001429785,
+        "reranking": 1.239831883001898,
+        "context_assembly": 5.4071999329607934e-05,
+        "generation": 3.832220607997442,
+        "citation_resolution": 0.0002983599988510832,
+        "verification": 1.6168967920020805,
+        "total": 6.897265940999205
+      }
+    },
+    "q021": {
+      "query_id": "q021",
+      "category": "numerical",
+      "question": "What hardware, step time, total training steps, and wall-clock training time were used for the base and big Transformer models?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "Both the base and big Transformer models were trained on one machine equipped with 8 NVIDIA P100 GPUs.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that 'models on one machine with 8 NVIDIA P100 GPUs' were used, and later describes the training details for both base and big models.",
+          "citations": [
+            {
+              "evidence_id": "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "models on one machine with 8 NVIDIA P100 GPUs."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "For the base Transformer models, each training step took about 0.4 seconds, the total training steps were 100,000, and the wall-clock training time was 12 hours.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly mentions that for base models, each training step took about 0.4 seconds, and they were trained for a total of 100,000 steps or 12 hours.",
+          "citations": [
+            {
+              "evidence_id": "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "For our base models using the hyperparameters described throughout the paper, each training step took about 0.4 seconds. We trained the base models for a total of 100,000 steps or 12 hours."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "For the big Transformer models, each training step took 1.0 second, the total training steps were 300,000, and the wall-clock training time was 3.5 days.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that for big models, step time was 1.0 second, and they were trained for 300,000 steps (3.5 days).",
+          "citations": [
+            {
+              "evidence_id": "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "For our big models,(described on the bottom line of table 3), step time was 1.0 seconds. The big models were trained for 300,000 steps (3.5 days)."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8"
+      ],
+      "facts_in_context": [
+        "q021_f1",
+        "q021_f2",
+        "q021_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.19118112099386053,
+        "retrieval": 0.0010734190000221133,
+        "reranking": 1.1461615000007441,
+        "context_assembly": 5.467599839903414e-05,
+        "generation": 3.403839170001447,
+        "citation_resolution": 0.00043468499643495306,
+        "verification": 1.6796162910031853,
+        "total": 6.422389092993399
+      }
+    },
+    "q022": {
+      "query_id": "q022",
+      "category": "numerical",
+      "question": "How many parameters do the base and big Transformer models have, and what are their dev BLEU scores on newstest2013 in Table 3?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The base Transformer model has 65 million parameters (65 \u0005 10^6) and achieves a dev BLEU score of 25.8 on newstest2013 in Table 3.",
+          "status": "SUPPORTED",
+          "rationale": "Table 3 in the cited evidence explicitly lists the base model with 65 (times 10^6) parameters and a dev BLEU score of 25.8 on newstest2013.",
+          "citations": [
+            {
+              "evidence_id": "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                9
+              ],
+              "page_exact": true,
+              "quotes": [
+                "base 6 512 2048 8 64 64 0.1 0.1 100K 4.92"
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                9
+              ],
+              "page_exact": true,
+              "quotes": [
+                "base 6 512 2048 8 64 64 0.1 0.1 100K 4.92 25.8 65"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "The provided evidence does not list the number of parameters or the dev BLEU score for the big Transformer model in Table 3.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence snippet shows only the table header and the base model row, confirming that the big Transformer model's parameters and dev BLEU score are not listed in this specific excerpt.",
+          "citations": [
+            {
+              "evidence_id": "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                9
+              ],
+              "page_exact": true,
+              "quotes": [
+                "base 6 512 2048 8 64 64 0.1 0.1 100K 4.92"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+        "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8"
+      ],
+      "facts_in_context": [
+        "q022_f1"
+      ],
+      "timings": {
+        "query_encoding": 0.1746675510003115,
+        "retrieval": 0.001272089997655712,
+        "reranking": 1.1246109710045857,
+        "context_assembly": 3.804099833359942e-05,
+        "generation": 3.7513094219975756,
+        "citation_resolution": 0.00027302600210532546,
+        "verification": 1.4442557549991761,
+        "total": 6.496474007995857
+      }
+    },
+    "q023": {
+      "query_id": "q023",
+      "category": "numerical",
+      "question": "In Table 3 rows (A), how does changing the number of attention heads from h = 1 to h = 32 affect dev BLEU on newstest2013?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "In Table 3 rows (A), changing the number of attention heads from h = 1 to h = 32 results in dev BLEU scores of 24.9 for h = 1, 25.5 for h = 4, 25.8 for h = 16, and 25.4 for h = 32 on newstest2013.",
+          "status": "SUPPORTED",
+          "rationale": "The cited table explicitly lists the BLEU scores for Table 3 rows (A) as 24.9 for h = 1, 25.5 for h = 4, 25.8 for h = 16, and 25.4 for h = 32 on the newstest2013 development set.",
+          "citations": [
+            {
+              "evidence_id": "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                9
+              ],
+              "page_exact": true,
+              "quotes": [
+                "(A) 1 512 512 5.29 24.9 4 128 128 5.00 25.5 16 32 32 4.91 25.8 32 16 16 5.01 25.4"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "While single-head attention (h = 1) is 0.9 BLEU worse than the best setting, quality also drops off with too many heads.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states: 'While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads.'",
+          "citations": [
+            {
+              "evidence_id": "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                9
+              ],
+              "page_exact": true,
+              "quotes": [
+                "While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "2299b9318186ba20afe22ac524465129ac5ff4a92fae0d895d48f4ea56384293",
+        "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+        "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5",
+        "1e2a24df78ab9ae8350c7d123b0c115df6aace25cea2982212b3813917fd2db0",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "01a4bc097b39588d300f6453adf093eb34c5fc902c5a0e986aabc766e0a745e7",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f"
+      ],
+      "facts_in_context": [
+        "q023_f1",
+        "q023_f2",
+        "q023_f3",
+        "q023_f4",
+        "q023_f5"
+      ],
+      "timings": {
+        "query_encoding": 0.1697480429938878,
+        "retrieval": 0.001827068001148291,
+        "reranking": 1.0899599280019174,
+        "context_assembly": 8.0336001701653e-05,
+        "generation": 2.4203997860022355,
+        "citation_resolution": 0.0001627930032555014,
+        "verification": 1.260567118995823,
+        "total": 4.94281917099579
+      }
+    },
+    "q024": {
+      "query_id": "q024",
+      "category": "multi_hop",
+      "question": "What are the total parameter count, training step duration, and total training steps for the model that achieved 28.4 BLEU on WMT 2014 English-to-German?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The model that achieved 28.4 BLEU on the WMT 2014 English-to-German translation task is the big transformer model (Transformer (big)).",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that on the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big)) achieved a BLEU score of 28.4.",
+          "citations": [
+            {
+              "evidence_id": "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                1
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task"
+              ],
+              "on_annotated_page": false
+            },
+            {
+              "evidence_id": "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "For the big models, each training step took 1.0 seconds.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that for the big models, step time was 1.0 seconds.",
+          "citations": [
+            {
+              "evidence_id": "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "For our big models,(described on the bottom line of table 3), step time was 1.0 seconds."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "The big models were trained for a total of 300,000 steps.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that the big models were trained for 300,000 steps.",
+          "citations": [
+            {
+              "evidence_id": "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "The big models were trained for 300,000 steps (3.5 days)."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "The provided evidence does not state the total parameter count for the big model that achieved 28.4 BLEU.",
+          "status": "SUPPORTED",
+          "rationale": "The provided text and table snippets mention configuration details and step counts, but do not contain the total parameter count for the big model, making the claim accurate according to the evidence.",
+          "citations": [
+            {
+              "evidence_id": "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "The configuration of this model is listed in the bottom line of Table 3."
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                9
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Table 3: Variations on the Transformer architecture."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "b462b81d48bd9b2b21d0ba985d245de18aa1655a009736fa4d8e698f2cea8be9",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "d9041597ccfbb247701cb046d3fe555c9351c1cc7efdd4d6c4eddc0dd03bd8d5"
+      ],
+      "facts_in_context": [
+        "q024_f1",
+        "q024_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.17497016299603274,
+        "retrieval": 0.002000025000597816,
+        "reranking": 1.0713373199978378,
+        "context_assembly": 0.00010807799844769761,
+        "generation": 3.6374584049990517,
+        "citation_resolution": 0.0004940020007779822,
+        "verification": 1.6712160289971507,
+        "total": 6.557610499003204
+      }
+    },
+    "q025": {
+      "query_id": "q025",
+      "category": "multi_hop",
+      "question": "How did the dropout rate used for the big Transformer model differ between English-to-German and English-to-French training?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The Transformer (big) model trained for English-to-French used a dropout rate of Pdrop = 0.1 instead of 0.3.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that 'The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3.'",
+          "citations": [
+            {
+              "evidence_id": "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3."
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                8
+              ],
+              "page_exact": true,
+              "quotes": [
+                "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8"
+      ],
+      "facts_in_context": [
+        "q025_f2"
+      ],
+      "timings": {
+        "query_encoding": 0.17453230899991468,
+        "retrieval": 0.001267626001208555,
+        "reranking": 1.0327923439981532,
+        "context_assembly": 4.396300209918991e-05,
+        "generation": 2.2314004830041085,
+        "citation_resolution": 0.00019372799579286948,
+        "verification": 0.8836527700041188,
+        "total": 4.3239101660001324
+      }
+    },
+    "q026": {
+      "query_id": "q026",
+      "category": "multi_hop",
+      "question": "If the authors restricted self-attention to a neighborhood of size r for very long sequences, what would happen to the per-layer complexity and maximum path length compared to standard self-attention?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "Restricting self-attention to a neighborhood of size r for very long sequences changes the per-layer complexity to O(r * n * d).",
+          "status": "SUPPORTED",
+          "rationale": "Table 1 in the cited evidence explicitly states that the per-layer complexity for restricted self-attention is O(r * n * d), where n is sequence length, d is representation dimension, and r is the neighborhood size.",
+          "citations": [
+            {
+              "evidence_id": "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                6
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Self-Attention (restricted) O(r · n · d)"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "Restricting self-attention to a neighborhood of size r increases the maximum path length to O(n/r).",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that restricting self-attention to a neighborhood of size r would increase the maximum path length to O(n/r).",
+          "citations": [
+            {
+              "evidence_id": "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                7
+              ],
+              "page_exact": true,
+              "quotes": [
+                "This would increase the maximum path length to O(n/r)."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "1d200cc66f3ba44d6690ed5b5e067cf22b051499a412c288ee25d6219344396b",
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+        "97783a8f532e4feae8e2812f0babc1f9fdebe84bb3545db84c7307972eaae31c",
+        "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+        "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087",
+        "9e1f8eb9dc40ff07d902ea6a7e25b179bb46713a26e6de0e380486688bbc3ac8",
+        "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
+        "29b39801c473b9df58c01192d872d1a0158bfcfaa9a1d24170320308dca27303",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "983ef69362fb1e5f32a8e12a4db0529f03f57864d91787e4d2fec2ee1dc2f37e"
+      ],
+      "facts_in_context": [
+        "q026_f1",
+        "q026_f2",
+        "q026_f3"
+      ],
+      "timings": {
+        "query_encoding": 0.15041090199520113,
+        "retrieval": 0.0019038380050915293,
+        "reranking": 1.08107883699995,
+        "context_assembly": 3.192900476278737e-05,
+        "generation": 2.1359186049958225,
+        "citation_resolution": 0.0002599020008346997,
+        "verification": 1.0433920700015733,
+        "total": 4.413030750998587
+      }
+    },
+    "q027": {
+      "query_id": "q027",
+      "category": "unanswerable",
+      "question": "How much did the cloud GPU compute cost in US dollars to train the Transformer (big) model for 3.5 days?",
+      "answerable": false,
+      "abstained": true,
+      "abstention_reason": "The provided evidence does not contain information about the US dollar cost of cloud GPU compute to train the Transformer (big) model.",
+      "claims": [],
+      "context_chunk_ids": [
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "bcf38c8f803f5fac63e80abf00a2c1de134c4c64857afbf8a2a0fd142b01a4cc",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "a6f0c9d0b2a6b7beb61baaa5b6c06502ca48673a0057940f3f8a1095dba723c7",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54"
+      ],
+      "facts_in_context": [],
+      "timings": {
+        "query_encoding": 0.14852410800085636,
+        "retrieval": 0.0029232949964352883,
+        "reranking": 1.0457895510044182,
+        "context_assembly": 7.045199890853837e-05,
+        "generation": 1.6035300669973367,
+        "total": 2.800878741996712
+      }
+    },
+    "q028": {
+      "query_id": "q028",
+      "category": "unanswerable",
+      "question": "What exact score did the Transformer achieve on the GLUE benchmark or SQuAD question-answering dataset?",
+      "answerable": false,
+      "abstained": true,
+      "abstention_reason": "The provided evidence does not contain any information about the GLUE benchmark or the SQuAD question-answering dataset.",
+      "claims": [],
+      "context_chunk_ids": [
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "c35f014fd693a3fef0fd5bb4368f96fd178e907eb332f80006104b39167d431c",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+        "1f2937906d8303ef55d1ab23ebb338cd69d5cbc2b8c3ab91f32a57d8c12003a5"
+      ],
+      "facts_in_context": [],
+      "timings": {
+        "query_encoding": 0.18524839499877999,
+        "retrieval": 0.0017778900000848807,
+        "reranking": 1.016339270005119,
+        "context_assembly": 3.519500023685396e-05,
+        "generation": 1.8293212489952566,
+        "total": 3.032737035995524
+      }
+    },
+    "q029": {
+      "query_id": "q029",
+      "category": "unanswerable",
+      "question": "What random seed values were used to initialize model weights for reproducibility across the reported experiments?",
+      "answerable": false,
+      "abstained": true,
+      "abstention_reason": "The provided evidence does not contain information about the random seed values used to initialize model weights.",
+      "claims": [],
+      "context_chunk_ids": [
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "222487b69835d8816425f3cebe82cc47cc3ca5db24bf99220dcb1afc91e35536",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "5e96fa8a8eabdb204150063e599a08db051040f4496153204507138f5ceede3b",
+        "0a4a098f7bed659693404b52bdb4ff0a427079bbb1e3369035bda82fcbb4443f",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6"
+      ],
+      "facts_in_context": [],
+      "timings": {
+        "query_encoding": 0.1212354180024704,
+        "retrieval": 0.0008698419987922534,
+        "reranking": 0.9955198219977319,
+        "context_assembly": 3.968099917983636e-05,
+        "generation": 1.425105367001379,
+        "total": 2.542784852004843
+      }
+    },
+    "q030": {
+      "query_id": "q030",
+      "category": "unanswerable",
+      "question": "How does the Transformer perform when fine-tuned for English-to-Japanese machine translation?",
+      "answerable": false,
+      "abstained": true,
+      "abstention_reason": "The provided evidence does not contain information about the Transformer's performance when fine-tuned for English-to-Japanese machine translation.",
+      "claims": [],
+      "context_chunk_ids": [
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+        "3c141ddb2bb268a93ee0757cefbbb36941d0083a23d173d2e00b3fecf52a4b64",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf"
+      ],
+      "facts_in_context": [],
+      "timings": {
+        "query_encoding": 0.08841472699714359,
+        "retrieval": 0.0021668640038114972,
+        "reranking": 1.0212961310026003,
+        "context_assembly": 7.492499571526423e-05,
+        "generation": 1.6385733470015111,
+        "total": 2.7505389340003603
+      }
+    },
+    "q014": {
+      "query_id": "q014",
+      "category": "mechanism",
+      "question": "How does the position-wise feed-forward network transform each position's representation?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "The position-wise feed-forward network is applied separately and identically to each position, consisting of two linear transformations with a ReLU activation in between.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that each layer contains a fully connected feed-forward network which is applied to each position separately and identically, consisting of two linear transformations with a ReLU activation in between.",
+          "citations": [
+            {
+              "evidence_id": "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "connected feed-forward network, which is applied to each position separately and identically. This consists of two linear transformations with a ReLU activation in between."
+              ],
+              "on_annotated_page": true
+            },
+            {
+              "evidence_id": "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "fully connected feed-forward network, which is applied to each position separately and identically. This consists of two linear transformations with a ReLU activation in between."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "The operation of the position-wise feed-forward network is mathematically defined as FFN(x) = max(0, xW1 + b1)W2 + b2.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly defines the formula as FFN(x) = max(0, xW1 + b1)W2 + b2.",
+          "citations": [
+            {
+              "evidence_id": "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "FFN(x) = max(0, xW1 + b1)W2 + b2 (2)"
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "While the linear transformations are the same across different positions, they use different parameters from layer to layer.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that while the linear transformations are the same across different positions, they use different parameters from layer to layer.",
+          "citations": [
+            {
+              "evidence_id": "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "While the linear transformations are the same across different positions, they use different parameters from layer to layer."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        },
+        {
+          "text": "Alternatively, the transformation can be described as two convolutions with a kernel size of 1.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence states that another way of describing this is as two convolutions with kernel size 1.",
+          "citations": [
+            {
+              "evidence_id": "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                5
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Another way of describing this is as two convolutions with kernel size 1."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "e43940259a49d2373555260631da7a1dc23a4ae137b7020eafd474c97de52b49",
+        "b58135d1221ef027f4d3348fbef0ddce0dde7ec57fcb59a6933d30f1335e9e90",
+        "37c69faf5d8ff668f649f73f7f7677f8cdbd6fc386bbae39d60d84589ee39a1d",
+        "e1a92ded459d144312579ab51fe3d17b8d83a51e024882f71bc93dbfd1f3b8a5",
+        "85355a58294c7fe352e60ae0c1b1305f34922ac6ab5bc4b838321db54c54b087",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+        "698bdce2999b155fe22a5b8a5430a82b5a9095050a7fe592b62061cfe08bd6a0",
+        "536fab1885fb0ff8ccfd7713be0a90485ab300a9a502c10fa094fff530e3f8eb",
+        "9f0e3d807658d21430ce12740da3c168ca611801560df32a7fe562842ffcb0f9",
+        "e953d10e9a7cd218e7fe0559777e66eee0e1561ded393fe73b2140c48d97c709"
+      ],
+      "facts_in_context": [
+        "q014_f1",
+        "q014_f2",
+        "q014_f3",
+        "q014_f4"
+      ],
+      "timings": {
+        "query_encoding": 0.1684594609978376,
+        "retrieval": 0.00127735199930612,
+        "reranking": 1.0631354599972838,
+        "context_assembly": 5.445999704534188e-05,
+        "generation": 5.828758129006019,
+        "citation_resolution": 0.00043622800149023533,
+        "verification": 1.7130021780030802,
+        "total": 8.775166741004796
+      }
+    },
+    "q019": {
+      "query_id": "q019",
+      "category": "comparison",
+      "question": "How did the 4-layer Transformer perform on English constituency parsing (WSJ Section 23 F1) compared to previously reported models?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_reason": "",
+      "claims": [
+        {
+          "text": "Despite a lack of task-specific tuning, the 4-layer Transformer performs surprisingly well on English constituency parsing (WSJ Section 23 F1), yielding better results than all previously reported models except for the Recurrent Neural Network Grammar.",
+          "status": "SUPPORTED",
+          "rationale": "The cited evidence explicitly states that despite the lack of task-specific tuning, their model performs surprisingly well on English constituency parsing and yields better results than all previously reported models with the exception of the Recurrent Neural Network Grammar.",
+          "citations": [
+            {
+              "evidence_id": "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+              "document_id": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+              "page_numbers": [
+                10
+              ],
+              "page_exact": true,
+              "quotes": [
+                "Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding better results than all previously reported models with the exception of the Recurrent Neural Network Grammar [8]."
+              ],
+              "on_annotated_page": true
+            }
+          ]
+        }
+      ],
+      "context_chunk_ids": [
+        "d1a2a0c2578002b101ac305ef441fcf21c50c6e32191fb2a8eb3088c7c57f3b8",
+        "58a7cc84fa97cb7d956b16912266beeede21c56a1e99be332a0ab0e4694b629b",
+        "95c6391630203978c11f135d49f4ee1d01d74daae570e04a2782e1958cfef555",
+        "0a6248ae9ef97c7645c78db7593d229aeb68acdc35a1fee9dd7ebe65322ebf54",
+        "1f2937906d8303ef55d1ab23ebb338cd69d5cbc2b8c3ab91f32a57d8c12003a5",
+        "25a771f4e2177a82bace242fe8fa5a10917aae3c70cd5ae90546cca95f3a051f",
+        "aaa5f3e9386d0e4899b9ca3d5728253510bc5811953da92127402278aee58a4f",
+        "a9e339e2d0d71945020ee9f931ac919cdbec035c376d3c911b8c693595662da6",
+        "53da362add76e4b9acd5c860bb053eda297a233a3381c35f0810094ca9dd6dbf",
+        "12a88323b850bc414591c78ff93d8c71b27e16b9d1002ea2ae843357d5e2f44c"
+      ],
+      "facts_in_context": [
+        "q019_f1",
+        "q019_f2",
+        "q019_f3",
+        "q019_f4"
+      ],
+      "timings": {
+        "query_encoding": 0.14346186900365865,
+        "retrieval": 0.0015243379966705106,
+        "reranking": 1.073921846000303,
+        "context_assembly": 5.441599932964891e-05,
+        "generation": 4.9626722910034005,
+        "citation_resolution": 0.00018811900372384116,
+        "verification": 3.766475463999086,
+        "total": 9.948329986000317
+      }
+    }
+  }
+}
